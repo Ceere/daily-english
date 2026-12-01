@@ -61,6 +61,8 @@ python scripts/export_words.py                     # 刷新生词总表与快照
 
 依赖：Python 3.9+、`pip install edge-tts`、可联网（有道词典取释义、Edge TTS 合成语音、云数据库读写生词）。
 
+新电脑第一次构建会为全部历史补齐语音（十分钟内），之后每期只合成当期新增的句子，通常一两秒。`site/audio/` 是音频缓存，别手动删。
+
 ---
 
 ## 生词本
@@ -93,8 +95,14 @@ python scripts/export_words.py                     # 刷新生词总表与快照
 
 <!-- WORDS:BEGIN -->
 
-共 **61** 个词，按课程日期倒序。这一节由 `scripts/export_words.py` 自动生成，不需要手动维护。
+共 **62** 个词，按课程日期倒序。这一节由 `scripts/export_words.py` 自动生成，不需要手动维护。
 
+
+**2026-12-01**（1 词）
+
+| 词 | 音标 | 释义 |
+|---|---|---|
+| ottawa | /ˈɒtəwə/ | 渥太华 |
 
 **2026-11-30**（8 词）
 
