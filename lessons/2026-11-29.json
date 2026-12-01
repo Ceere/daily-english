@@ -1,0 +1,525 @@
+{
+ "title": "学区跟谷歌翻脸：洛杉矶悄悄关掉搜索里的 AI 摘要",
+ "date": "2026-11-29",
+ "topic": "科技与社会 Technology & Society",
+ "source": "AP · 2026-11-27",
+ "keywords": [
+  "workaround",
+  "pitting",
+  "embedded",
+  "sideline",
+  "disabled",
+  "summaries",
+  "permanent",
+  "entirely"
+ ],
+ "phrases": [
+  {
+   "t": "taking steps to",
+   "phone": "",
+   "senses": [
+    "采取措施去做（take steps to do sth，steps 是「步骤、措施」，不是「脚步」）"
+   ],
+   "audio": {
+    "us": "audio/2026-11-29/c5ac024d6226.mp3",
+    "uk": "audio/2026-11-29/4d69f704b139.mp3"
+   }
+  },
+  {
+   "t": "known as",
+   "phone": "",
+   "senses": [
+    "被称为、即（be known as 被称作；这里作插入语补充名字）"
+   ],
+   "audio": {
+    "us": "audio/2026-11-29/70bf5e334748.mp3",
+    "uk": "audio/2026-11-29/cfeb9e2afb93.mp3"
+   }
+  },
+  {
+   "t": "pitting them against",
+   "phone": "",
+   "senses": [
+    "使他们与……对立（pit A against B 让 A 和 B 相互对抗，常用于竞争、诉讼、比赛）"
+   ],
+   "audio": {
+    "us": "audio/2026-11-29/b7677d549f6a.mp3",
+    "uk": "audio/2026-11-29/9ebea24fe632.mp3"
+   }
+  }
+ ],
+ "glosses": {
+  "workaround": {
+   "phone": "ˈwɜːkəraʊnd",
+   "senses": [
+    "n. 变通办法、绕过限制的方案（work + around 复合词；此处指「永久屏蔽 AI 又能用搜索」的办法）"
+   ],
+   "lemma": ""
+  },
+  "pitting": {
+   "phone": "ˈpɪtɪŋ",
+   "senses": [
+    "v. 使……对立、使相斗（pit 的现在分词；pit A against B 让 A 与 B 对抗）"
+   ],
+   "lemma": "pit"
+  },
+  "embedded": {
+   "phone": "ɪmˈbedɪd",
+   "senses": [
+    "adj. 深深嵌入的（be embedded in 深深扎根于、离不开；此处说谷歌产品已渗进课堂）"
+   ],
+   "lemma": "embed"
+  },
+  "sideline": {
+   "phone": "ˈsaɪdlaɪn",
+   "senses": [
+    "v. 把……排除在外、弃用（原意「边线」，动词义是让某人某物靠边站）"
+   ],
+   "lemma": ""
+  },
+  "disabled": {
+   "phone": "dɪsˈeɪbld",
+   "senses": [
+    "v. 关闭、使失效（disable 的过去分词，指功能被停用；不是「残疾」那个义项）"
+   ],
+   "lemma": "disable"
+  },
+  "summaries": {
+   "phone": "ˈsʌməriz",
+   "senses": [
+    "n. 摘要、概要（summary 的复数；此处指搜索页顶部由 AI 生成的答案摘要）"
+   ],
+   "lemma": "summary"
+  },
+  "permanent": {
+   "phone": "ˈpɜːmənənt",
+   "senses": [
+    "adj. 永久的、长期的（与 temporary 相对；a permanent solution 一劳永逸的办法）"
+   ],
+   "lemma": ""
+  },
+  "entirely": {
+   "phone": "ɪnˈtaɪəli",
+   "senses": [
+    "adv. 完全地、彻底地（drop sth entirely 彻底弃用某物）"
+   ],
+   "lemma": ""
+  },
+  "google": {
+   "phone": "ˈɡuːɡl",
+   "senses": [
+    "n. 谷歌（美国科技公司，Chromebook 与 Classroom 在美国中小学占主导）"
+   ],
+   "lemma": ""
+  },
+  "google's": {
+   "phone": "ˈɡuːɡlz",
+   "senses": [
+    "n. 谷歌的（Google 加所有格 -'s）"
+   ],
+   "lemma": ""
+  },
+  "chromebook": {
+   "phone": "ˈkrəʊmbʊk",
+   "senses": [
+    "n. Chromebook（谷歌推出的低价笔记本，美国学生用得最多的机型）"
+   ],
+   "lemma": ""
+  },
+  "chromebooks": {
+   "phone": "ˈkrəʊmbʊks",
+   "senses": [
+    "n. Chromebook 笔记本（复数）"
+   ],
+   "lemma": "chromebook"
+  },
+  "los": {
+   "phone": "lɒs",
+   "senses": [
+    "n. 洛杉矶（Los Angeles 的前半，西班牙语「天使」之意）"
+   ],
+   "lemma": ""
+  },
+  "angeles": {
+   "phone": "ˈændʒəliːz",
+   "senses": [
+    "n. 洛杉矶（Los Angeles 的后半，美国第二大城市）"
+   ],
+   "lemma": ""
+  },
+  "unified": {
+   "phone": "ˈjuːnɪfaɪd",
+   "senses": [
+    "n. 联合学区（Los Angeles Unified 即洛杉矶联合学区，全美学区人数最多）"
+   ],
+   "lemma": ""
+  },
+  "america's": {
+   "phone": "əˈmerɪkəz",
+   "senses": [
+    "n. 美国的（America 加所有格 -'s）"
+   ],
+   "lemma": ""
+  },
+  "ai": {
+   "phone": "ˌeɪ ˈaɪ",
+   "senses": [
+    "abbr. 人工智能（artificial intelligence 的缩写）"
+   ],
+   "lemma": ""
+  },
+  "ai-generated": {
+   "phone": "ˌeɪ aɪ ˈdʒenəreɪtɪd",
+   "senses": [
+    "adj. AI 生成的（AI + 过去分词构成的复合形容词，修饰后面的名词）"
+   ],
+   "lemma": ""
+  },
+  "school-issued": {
+   "phone": "skuːl ˈɪʃuːd",
+   "senses": [
+    "adj. 学校配发的（名词 + 过去分词构成的复合形容词；issue 发放）"
+   ],
+   "lemma": ""
+  },
+  "overview": {
+   "phone": "ˈəʊvəvjuː",
+   "senses": [
+    "n. 概览、总览（AI Overview 是谷歌搜索顶部那段 AI 摘要的名字）"
+   ],
+   "lemma": ""
+  },
+  "district": {
+   "phone": "ˈdɪstrɪkt",
+   "senses": [
+    "n. 学区（美国地方教育管理单位，管一片区域的公立学校；不是「地区」泛称）"
+   ],
+   "lemma": ""
+  },
+  "districts": {
+   "phone": "ˈdɪstrɪkts",
+   "senses": [
+    "n. 学区（district 的复数）"
+   ],
+   "lemma": "district"
+  },
+  "block": {
+   "phone": "blɒk",
+   "senses": [
+    "v. 屏蔽、封锁（网络语境指不让某项功能出现；不是「街区」）"
+   ],
+   "lemma": ""
+  },
+  "giant": {
+   "phone": "ˈdʒaɪənt",
+   "senses": [
+    "n. 巨头（the tech giant 科技巨头，媒体常用说法）"
+   ],
+   "lemma": ""
+  },
+  "tech": {
+   "phone": "tek",
+   "senses": [
+    "n. 科技（technology 的口语缩略；tech giant 科技巨头）"
+   ],
+   "lemma": ""
+  },
+  "features": {
+   "phone": "ˈfiːtʃəz",
+   "senses": [
+    "n. 功能、特性（feature 的复数；此处指软件功能，不是「特征」）"
+   ],
+   "lemma": "feature"
+  },
+  "searches": {
+   "phone": "ˈsɜːtʃɪz",
+   "senses": [
+    "n. 搜索（search 的复数；in Google searches 在谷歌搜索里）"
+   ],
+   "lemma": "search"
+  },
+  "devices": {
+   "phone": "dɪˈvaɪsɪz",
+   "senses": [
+    "n. 设备（device 的复数）"
+   ],
+   "lemma": "device"
+  },
+  "quietly": {
+   "phone": "ˈkwaɪətli",
+   "senses": [
+    "adv. 悄悄地、不声张地（此处指没有发公告）"
+   ],
+   "lemma": ""
+  },
+  "separate": {
+   "phone": "ˈsepəreɪt",
+   "senses": [
+    "v. 分开、拆开（separate A from B 把 A 从 B 里分离；此处重音在第一节，是动词）"
+   ],
+   "lemma": ""
+  }
+ },
+ "sentences": [
+  {
+   "en": "School districts are taking steps to block Google's artificial intelligence features and are considering dropping Google products entirely unless the company gives them a permanent AI workaround, pitting them against the tech giant whose Chromebook computers and learning tools are deeply embedded in America's classrooms.",
+   "zh": "各学区正在采取措施屏蔽谷歌的人工智能功能，并考虑彻底弃用谷歌产品——除非该公司给它们一个能永久屏蔽 AI 的变通办法。这让学区和这位科技巨头站到了对立面，而谷歌的 Chromebook 电脑与教学工具早已深深嵌入美国的课堂。",
+   "grammar": "<b>主干</b>：School districts（主语）+ are taking（谓语）+ steps（宾语）。<br><b>并列谓语</b>：and are considering… 与 are taking 并列，共用同一个主语；两个都用<b>现在进行时</b>，表示「眼下正在做、尚未做完」的事。<br><b>to block…</b>：<b>不定式短语</b>说明 steps 的内容，take steps to do sth 就是「采取措施做某事」；block 后面带自己的宾语 Google's artificial intelligence features。<br><b>unless…</b>：<b>条件状语从句</b>，相当于 if… not，「除非」；从句用<b>一般现在时</b> gives 表示将来，是「主将从现」的类推用法。<br><b>dropping…</b>：consider 后接<b>动名词</b>作宾语（consider doing sth），不能换成不定式。<br><b>pitting them against…</b>：<b>现在分词短语作结果状语</b>，逻辑主语是前面那一连串动作；pit A against B 意为「使 A 与 B 对立」。<br><b>whose Chromebook computers and learning tools</b>：<b>whose 引导的定语从句</b>修饰 the tech giant，whose 在从句里作定语；从句谓语 are deeply embedded 用<b>被动语态</b>，be embedded in 是「深深嵌入」。",
+   "parse": [
+    {
+     "t": "School districts ",
+     "r": "s",
+     "g": 0
+    },
+    {
+     "t": "are taking ",
+     "r": "v",
+     "g": 1
+    },
+    {
+     "t": "steps ",
+     "r": "o",
+     "g": 2
+    },
+    {
+     "t": "to block ",
+     "r": "m",
+     "g": 3
+    },
+    {
+     "t": "Google's artificial intelligence features ",
+     "r": "m",
+     "g": 3
+    },
+    {
+     "t": "and ",
+     "r": "v",
+     "g": 4
+    },
+    {
+     "t": "are considering ",
+     "r": "v",
+     "g": 4
+    },
+    {
+     "t": "dropping ",
+     "r": "o",
+     "g": 5
+    },
+    {
+     "t": "Google products ",
+     "r": "o",
+     "g": 5
+    },
+    {
+     "t": "entirely ",
+     "r": "m",
+     "g": 6
+    },
+    {
+     "t": "unless ",
+     "r": "c",
+     "g": 7
+    },
+    {
+     "t": "the company ",
+     "r": "cs",
+     "g": 8
+    },
+    {
+     "t": "gives ",
+     "r": "cv",
+     "g": 9
+    },
+    {
+     "t": "them ",
+     "r": "co",
+     "g": 10
+    },
+    {
+     "t": "a permanent AI workaround, ",
+     "r": "co",
+     "g": 10
+    },
+    {
+     "t": "pitting ",
+     "r": "m",
+     "g": 11
+    },
+    {
+     "t": "them ",
+     "r": "m",
+     "g": 11
+    },
+    {
+     "t": "against ",
+     "r": "m",
+     "g": 12
+    },
+    {
+     "t": "the tech giant ",
+     "r": "m",
+     "g": 12
+    },
+    {
+     "t": "whose ",
+     "r": "c",
+     "g": 13
+    },
+    {
+     "t": "Chromebook computers ",
+     "r": "cs",
+     "g": 14
+    },
+    {
+     "t": "and ",
+     "r": "cs",
+     "g": 14
+    },
+    {
+     "t": "learning tools ",
+     "r": "cs",
+     "g": 14
+    },
+    {
+     "t": "are deeply embedded ",
+     "r": "cv",
+     "g": 15
+    },
+    {
+     "t": "in ",
+     "r": "m",
+     "g": 16
+    },
+    {
+     "t": "America's classrooms.",
+     "r": "m",
+     "g": 16
+    }
+   ],
+   "audio": {
+    "us": "audio/2026-11-29/61ccd46d8d4e.mp3"
+   }
+  },
+  {
+   "en": "In a major step, Los Angeles school officials have quietly disabled AI-generated summaries, known as AI Overview, in Google searches on school-issued devices.",
+   "zh": "作为一个重大动作，洛杉矶的学校官员已在学区配发的设备上，悄悄关掉了谷歌搜索里由 AI 生成的摘要——也就是所谓的「AI 概览」。",
+   "grammar": "<b>主干</b>：Los Angeles school officials（主语）+ have quietly disabled（谓语）+ AI-generated summaries（宾语）。<br><b>In a major step</b>：介词短语作状语放在句首，给这件事定性——「一大步」。<br><b>have disabled</b>：<b>现在完成时</b>，强调动作已完成、结果延续到现在（学生今天打开电脑就看不到摘要）；quietly 夹在助动词和过去分词之间，是副词最常见的位置。<br><b>known as AI Overview</b>：<b>过去分词短语作后置定语</b>，等于 which is known as…，用逗号隔开作补充说明，告诉读者这串摘要的正式名字。<br><b>in Google searches on school-issued devices</b>：两个介词短语由大到小限定范围——先「在谷歌搜索里」，再「在学区发的设备上」；school-issued 是「名词 + 过去分词」构成的复合形容词。<br><b>AI-generated</b>：同样是复合形容词，AI + 过去分词，意为「由 AI 生成的」。",
+   "parse": [
+    {
+     "t": "In a major step, ",
+     "r": "m",
+     "g": 0
+    },
+    {
+     "t": "Los Angeles school officials ",
+     "r": "s",
+     "g": 1
+    },
+    {
+     "t": "have quietly disabled ",
+     "r": "v",
+     "g": 2
+    },
+    {
+     "t": "AI-generated summaries, ",
+     "r": "o",
+     "g": 3
+    },
+    {
+     "t": "known as ",
+     "r": "m",
+     "g": 4
+    },
+    {
+     "t": "AI Overview, ",
+     "r": "m",
+     "g": 4
+    },
+    {
+     "t": "in Google searches ",
+     "r": "m",
+     "g": 5
+    },
+    {
+     "t": "on school-issued devices.",
+     "r": "m",
+     "g": 6
+    }
+   ],
+   "audio": {
+    "us": "audio/2026-11-29/d1a9de24bd32.mp3"
+   }
+  },
+  {
+   "en": "The move makes Los Angeles Unified the largest district to sideline the company, which has said it will not separate its search product from AI tools for education.",
+   "zh": "这一举动使洛杉矶联合学区成为把谷歌排除在外的规模最大的学区；谷歌则表示，不会把搜索产品与面向教育的 AI 工具分开。",
+   "grammar": "<b>主干</b>：The move（主语）+ makes（谓语）+ Los Angeles Unified（宾语）+ the largest district（宾语补足语）。<br><b>make + 宾语 + 宾补</b>：make sb/sth + 名词，表示「使……成为……」，宾补说明宾语的身份，所以这里的标签用「表」（说明它是什么）。<br><b>to sideline the company</b>：<b>不定式作定语</b>修饰 district，说明是「哪一个」最大的学区；sideline 本义「边线」，动词义是「让……靠边、弃用」。<br><b>which has said…</b>：<b>非限制性定语从句</b>，先行词是 the company；前面有逗号，只作补充信息，删掉后主句依然完整。<br><b>it will not separate…</b>：<b>省略 that 的宾语从句</b>作 has said 的宾语；用<b>一般将来时</b>的否定，表明谷歌对今后的态度。<br><b>separate A from B</b>：把 A 从 B 中分离出来，正是学区最不满的一点——AI 和搜索被绑死了。",
+   "parse": [
+    {
+     "t": "The move ",
+     "r": "s",
+     "g": 0
+    },
+    {
+     "t": "makes ",
+     "r": "v",
+     "g": 1
+    },
+    {
+     "t": "Los Angeles Unified ",
+     "r": "o",
+     "g": 2
+    },
+    {
+     "t": "the largest district ",
+     "r": "p",
+     "g": 3
+    },
+    {
+     "t": "to sideline ",
+     "r": "m",
+     "g": 4
+    },
+    {
+     "t": "the company, ",
+     "r": "m",
+     "g": 4
+    },
+    {
+     "t": "which ",
+     "r": "cs",
+     "g": 5
+    },
+    {
+     "t": "has said ",
+     "r": "cv",
+     "g": 6
+    },
+    {
+     "t": "it will not separate ",
+     "r": "co",
+     "g": 7
+    },
+    {
+     "t": "its search product ",
+     "r": "co",
+     "g": 7
+    },
+    {
+     "t": "from AI tools ",
+     "r": "co",
+     "g": 7
+    },
+    {
+     "t": "for education.",
+     "r": "co",
+     "g": 7
+    }
+   ],
+   "audio": {
+    "us": "audio/2026-11-29/6dee91fe947c.mp3"
+   }
+  }
+ ]
+}

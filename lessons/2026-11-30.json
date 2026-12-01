@@ -1,0 +1,235 @@
+{
+ "title": "黑五线上花钱创纪录、进店的人更少：涨价解释不了全部增长",
+ "date": "2026-11-30",
+ "topic": "经济 Economy",
+ "source": "AP · 2026-11-28",
+ "keywords": [
+  "record",
+  "brick-and-mortar",
+  "preliminary",
+  "e-commerce",
+  "retail",
+  "purchases",
+  "forecast",
+  "frustration"
+ ],
+ "phrases": [
+  {
+   "t": "in person",
+   "phone": "",
+   "senses": [
+    "亲自、本人到场（此处指线下到店购物，与前面的 online 相对）"
+   ]
+  },
+  {
+   "t": "according to",
+   "phone": "",
+   "senses": [
+    "根据、据……所说（引出消息或数据来源，后面直接跟名词，不能接句子）"
+   ]
+  },
+  {
+   "t": "compared with",
+   "phone": "",
+   "senses": [
+    "与……相比（引出比较的基准，财经报道里常用来交代同比；with 强调并列比较）"
+   ]
+  },
+  {
+   "t": "account for",
+   "phone": "",
+   "senses": [
+    "解释、说明（是……的原因）；另有「占（比例）」之义，要看宾语——此处接 all the sales growth，是「解释全部增长」"
+   ]
+  }
+ ],
+ "glosses": {
+  "record": {
+   "phone": "ˈrekɔːd",
+   "senses": [
+    "adj. 创纪录的（a record high 历史新高；此处是形容词用法，不是名词「记录」，重音在前）"
+   ],
+   "lemma": ""
+  },
+  "brick-and-mortar": {
+   "phone": "ˌbrɪk ən ˈmɔːtə",
+   "senses": [
+    "adj. 实体的、有店面的（brick 砖 + mortar 灰泥，指看得见摸得着的实体店，与线上电商相对）"
+   ],
+   "lemma": ""
+  },
+  "preliminary": {
+   "phone": "prɪˈlɪmɪnəri",
+   "senses": [
+    "adj. 初步的、初步统计的（preliminary figures 初步数据，之后还可能修正）"
+   ],
+   "lemma": ""
+  },
+  "e-commerce": {
+   "phone": "ˈiː kɒmɜːs",
+   "senses": [
+    "n. 电子商务（electronic commerce 的缩写，指线上买卖；track e-commerce 就是统计网购数据）"
+   ],
+   "lemma": ""
+  },
+  "retail": {
+   "phone": "ˈriːteɪl",
+   "senses": [
+    "n./adj. 零售（retail sales 零售额，指卖给最终消费者那一段的销售额，不含批发）"
+   ],
+   "lemma": ""
+  },
+  "purchases": {
+   "phone": "ˈpɜːtʃɪsɪz",
+   "senses": [
+    "n. 购买（purchase 的复数；purchases of gasoline 指买汽油这项支出）"
+   ],
+   "lemma": "purchase"
+  },
+  "forecast": {
+   "phone": "ˈfɔːkɑːst",
+   "senses": [
+    "n. 预测、预估（财经语境里指机构事先给出的销售或业绩预期；动词同形）"
+   ],
+   "lemma": ""
+  },
+  "frustration": {
+   "phone": "frʌˈstreɪʃn",
+   "senses": [
+    "n. 不满、沮丧（express frustration with sth 对某事表达不满）"
+   ],
+   "lemma": ""
+  },
+  "mastercard": {
+   "phone": "ˈmɑːstəkɑːd",
+   "senses": [
+    "n. 万事达卡（美国支付技术公司；Mastercard SpendingPulse 是其发布的消费支出追踪报告）"
+   ],
+   "lemma": ""
+  },
+  "spendingpulse": {
+   "phone": "ˈspendɪŋ pʌls",
+   "senses": [
+    "n. 消费脉动（万事达卡的支出追踪指标；它把现金、借记卡、信用卡等所有支付方式都算进来，所以口径比只看刷卡数据更全）"
+   ],
+   "lemma": ""
+  },
+  "adobe": {
+   "phone": "əˈdəʊbi",
+   "senses": [
+    "n. 奥多比（美国软件公司；Adobe Analytics 是其旗下做网购数据统计的部门）"
+   ],
+   "lemma": ""
+  },
+  "analytics": {
+   "phone": "ˌænəˈlɪtɪks",
+   "senses": [
+    "n. 数据分析（对海量数据做统计与解读的学科或业务；Adobe Analytics 是网购数据的主要统计方之一）"
+   ],
+   "lemma": ""
+  },
+  "iran": {
+   "phone": "ɪˈrɑːn",
+   "senses": [
+    "n. 伊朗（西亚国家；此处 Iran war 指仍在进行的伊朗战事，推高了汽油价格）"
+   ],
+   "lemma": ""
+  },
+  "day's": {
+   "phone": "deɪz",
+   "senses": [
+    "n. 当天的（day 加所有格 -'s；the day's online sales 当天线上销售额）"
+   ],
+   "lemma": "day"
+  }
+ },
+ "sentences": [
+  {
+   "en": "Consumers spent a record high amount online on Black Friday, and fewer people shopped in person on the single busiest day for brick-and-mortar stores, according to preliminary figures released Saturday.",
+   "zh": "消费者在「黑五」当天的网购金额创下历史新高；而在实体店一年中最忙的这一天，到店购物的人反而更少——据周六公布的初步数据。",
+   "grammar": "<b>主干</b>：Consumers（主语）+ spent（谓语）+ a record high amount（宾语）——「消费者花了创纪录的一笔钱」。<br><b>并列分句</b>：and 后面换了主语、也换了谓语（fewer people shopped…），是两个并列的独立分句，中间用逗号加 and 连接。<br><b>时态</b>：两个谓语都用<b>一般过去时</b>，只叙述周六当天发生的事，不带「至今仍在」的意味。<br><b>record high</b>：record 这里是<b>形容词</b>「创纪录的」，record high amount 即「创纪录的金额」，不是名词「记录」；重音在前。<br><b>online / in person / on Black Friday</b>：三个<b>状语</b>分别交代途径、方式和时间；in person 是固定说法「亲自到场、线下」。<br><b>on the single busiest day for brick-and-mortar stores</b>：介词短语作状语，single 强调「唯一的一天」；busiest 是 busy 的<b>最高级</b>；brick-and-mortar 是「砖＋灰泥」构成的复合形容词，指实体店。<br><b>according to…</b>：<b>介词短语作状语</b>，交代数据来源；figures 后的 <b>released Saturday</b> 是<b>过去分词短语作后置定语</b>，等于 which were released Saturday，同时暗示这还只是初步数。",
+   "parse": [
+    {"t": "Consumers ", "r": "s", "g": 0},
+    {"t": "spent ", "r": "v", "g": 1},
+    {"t": "a record high amount ", "r": "o", "g": 2},
+    {"t": "online ", "r": "m", "g": 3},
+    {"t": "on Black Friday, ", "r": "m", "g": 4},
+    {"t": "and ", "r": "cc", "g": 5},
+    {"t": "fewer people ", "r": "s", "g": 6},
+    {"t": "shopped ", "r": "v", "g": 7},
+    {"t": "in person ", "r": "m", "g": 8},
+    {"t": "on the single busiest day ", "r": "m", "g": 9},
+    {"t": "for brick-and-mortar stores, ", "r": "m", "g": 9},
+    {"t": "according to ", "r": "m", "g": 10},
+    {"t": "preliminary figures ", "r": "m", "g": 10},
+    {"t": "released Saturday.", "r": "m", "g": 10}
+   ]
+  },
+  {
+   "en": "Excluding purchases of gasoline and automobiles, retail sales both in stores and online were up 5.8% compared with last year's Black Friday, according to Mastercard SpendingPulse, which tracks all payment forms including cash.",
+   "zh": "剔除汽油和汽车的购买之后，实体店与线上的零售总额比去年「黑五」高出 5.8%——这来自万事达卡 SpendingPulse 的统计，它把现金在内的所有支付方式都算了进去。",
+   "grammar": "<b>主干</b>：retail sales（主语）+ were up（谓语，be up 是财经报道常用的「上涨」）+ 5.8%（程度状语）。<br><b>Excluding purchases of gasoline and automobiles</b>：<b>现在分词短语作状语</b>，逻辑主语是后面的 retail sales，等于 If we exclude…，交代统计口径——把汽油和汽车剔出去，因为这两项波动大、会掩盖真实的消费趋势。<br><b>both in stores and online</b>：both … and 并列两个地点状语，作 sales 的后置修饰；把 both 提到前面是为了强调「两头都算」。<br><b>compared with last year's Black Friday</b>：<b>过去分词短语作状语</b>，表比较基准，等于 when it is compared with…；last year's 是所有格，指「去年那场黑五」。<br><b>according to Mastercard SpendingPulse</b>：介词短语作状语，交代数据来源。<br><b>which tracks all payment forms including cash</b>：<b>非限制性定语从句</b>，先行词是 Mastercard SpendingPulse，用<b>一般现在时</b>说明它长期的做法；这句实际在解释「它的口径为什么更全」——连现金交易都算，所以和只看刷卡的数据不是一回事。",
+   "parse": [
+    {"t": "Excluding ", "r": "m", "g": 0},
+    {"t": "purchases ", "r": "m", "g": 0},
+    {"t": "of gasoline ", "r": "m", "g": 0},
+    {"t": "and ", "r": "cc", "g": 1},
+    {"t": "automobiles, ", "r": "m", "g": 2},
+    {"t": "retail sales ", "r": "s", "g": 3},
+    {"t": "both in stores ", "r": "m", "g": 4},
+    {"t": "and ", "r": "cc", "g": 5},
+    {"t": "online ", "r": "m", "g": 6},
+    {"t": "were up ", "r": "v", "g": 7},
+    {"t": "5.8% ", "r": "m", "g": 8},
+    {"t": "compared with ", "r": "m", "g": 9},
+    {"t": "last year's Black Friday, ", "r": "m", "g": 9},
+    {"t": "according to ", "r": "m", "g": 10},
+    {"t": "Mastercard SpendingPulse, ", "r": "m", "g": 10},
+    {"t": "which ", "r": "c", "g": 11},
+    {"t": "tracks ", "r": "cv", "g": 12},
+    {"t": "all payment forms ", "r": "co", "g": 13},
+    {"t": "including cash.", "r": "co", "g": 13}
+   ]
+  },
+  {
+   "en": "Adobe Analytics, which tracks e-commerce, said the day's online sales total of $13.1 billion exceeded its forecast and was up 11% from a year ago.",
+   "zh": "追踪电商数据的 Adobe Analytics 表示，当天 131 亿美元的线上销售总额超过了它的预测，比一年前高出 11%。",
+   "grammar": "<b>主干</b>：Adobe Analytics（主语）+ said（谓语）+ 宾语从句。<br><b>which tracks e-commerce</b>：<b>非限制性定语从句</b>，用逗号隔开，只作补充说明，告诉读者这家机构是干什么的；tracks 用<b>一般现在时</b>，因为这是它长期的工作。<br><b>省略 that 的宾语从句</b>：said 后面 the day's online sales total … was up 11% from a year ago 整块都是宾语，that 被省略。<br><b>从句主语</b>：the day's online sales total，后面的 of $13.1 billion 是它的<b>后置定语</b>，说明总额是多少。<br><b>exceeded … and was up</b>：从句里两个<b>并列谓语</b>共用一个主语，都是<b>一般过去时</b>；be up 11% 是「上涨 11%」的口语说法，比 rose 11% 更常见于财经报道。<br><b>from a year ago</b>：状语交代比较基准，即「与一年前相比」，也就是同比。",
+   "parse": [
+    {"t": "Adobe Analytics, ", "r": "s", "g": 0},
+    {"t": "which ", "r": "c", "g": 1},
+    {"t": "tracks ", "r": "cv", "g": 2},
+    {"t": "e-commerce, ", "r": "co", "g": 3},
+    {"t": "said ", "r": "v", "g": 4},
+    {"t": "the day's online sales total ", "r": "cs", "g": 5},
+    {"t": "of $13.1 billion ", "r": "cs", "g": 5},
+    {"t": "exceeded ", "r": "cv", "g": 6},
+    {"t": "its forecast ", "r": "co", "g": 7},
+    {"t": "and ", "r": "cc", "g": 8},
+    {"t": "was up ", "r": "cv", "g": 9},
+    {"t": "11% ", "r": "m", "g": 10},
+    {"t": "from a year ago.", "r": "m", "g": 10}
+   ]
+  },
+  {
+   "en": "Higher prices, which Americans have expressed frustration with as the Iran war affects gasoline and some consumer goods, did not account for all the sales growth.",
+   "zh": "更高的物价——随着伊朗战事推高汽油和部分消费品价格，美国人对物价一直颇有怨言——并不能解释全部的增长。",
+   "grammar": "<b>主干</b>：Higher prices（主语）+ did not account for（谓语，一般过去时的否定）+ all the sales growth（宾语）。谓语被一个很长的定语从句隔在主语后面，读的时候先跳过逗号里那一大块，抓住「Higher prices … did not account for …」这条主干。<br><b>account for</b>：固定搭配，这里意为「解释、构成……的原因」；它另有一个「占（比例）」的意思，要看宾语——接 all the sales growth 就是「解释全部的增长」。<br><b>which Americans have expressed frustration with</b>：<b>非限制性定语从句</b>，先行词是 Higher prices；介词 with 被留到从句末尾（介词后置），which 就是 with 的宾语；用<b>现在完成时</b>表示「一直以来都很不满」，不是某一刻的情绪。<br><b>as the Iran war affects…</b>：<b>时间／原因状语从句</b>，嵌在定语从句内部，as 意为「随着、由于」；从句用<b>一般现在时</b>，说明战事推高油价是持续状态。<br><b>gasoline and some consumer goods</b>：affects 的两个<b>并列宾语</b>；consumer goods 是「消费品」的固定说法。<br><b>句意</b>：销售在涨，但涨价只能解释其中一部分——购买量本身也在增加。",
+   "parse": [
+    {"t": "Higher prices, ", "r": "s", "g": 0},
+    {"t": "which ", "r": "c", "g": 1},
+    {"t": "Americans ", "r": "cs", "g": 2},
+    {"t": "have expressed ", "r": "cv", "g": 3},
+    {"t": "frustration with ", "r": "co", "g": 4},
+    {"t": "as ", "r": "c", "g": 5},
+    {"t": "the Iran war ", "r": "cs", "g": 6},
+    {"t": "affects ", "r": "cv", "g": 7},
+    {"t": "gasoline ", "r": "co", "g": 8},
+    {"t": "and ", "r": "cc", "g": 9},
+    {"t": "some consumer goods, ", "r": "co", "g": 10},
+    {"t": "did not account for ", "r": "v", "g": 11},
+    {"t": "all the sales growth.", "r": "o", "g": 12}
+   ]
+  }
+ ]
+}

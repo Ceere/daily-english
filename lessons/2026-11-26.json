@@ -1,0 +1,352 @@
+{
+  "title": "不跨州、不买整只火鸡：高物价下美国人缩减感恩节开支",
+  "date": "2026-11-26",
+  "topic": "经济 Economy",
+  "source": "CNBC · 2026-11-25",
+  "phrases": [
+    {
+      "t": "extended family",
+      "phone": "",
+      "senses": [
+        "（住在外面的）亲戚、大家庭（指父母子女之外的祖父母、叔伯、表亲等；extended 是「扩展的」，与只含父母孩子的 nuclear family 相对）"
+      ]
+    },
+    {
+      "t": "instead of",
+      "phone": "",
+      "senses": [
+        "而不是、代替（介词短语，后面跟名词或动名词；比 rather than 更口语，常用于「本该 A 却用了 B」）"
+      ]
+    },
+    {
+      "t": "a whole bird",
+      "phone": "",
+      "senses": [
+        "一整只（火）鸡（bird 在美式口语里可指「禽类」，感恩节语境下就是烤整只火鸡；whole 强调「整只、没切开的」）"
+      ]
+    },
+    {
+      "t": "holiday season",
+      "phone": "",
+      "senses": [
+        "节日季（美国指从感恩节到新年这一段，是全年零售最旺的时段，新闻里的固定说法）"
+      ]
+    }
+  ],
+  "keywords": [
+    "inflation",
+    "accelerating",
+    "extended",
+    "appetizers",
+    "skipping",
+    "turkey",
+    "instead",
+    "holiday"
+  ],
+  "glosses": {
+    "inflation": {
+      "phone": "ɪnˈfleɪʃn",
+      "senses": [
+        "n. 通货膨胀、物价上涨（inflation accelerating 通胀加速；经济新闻第一高频词）"
+      ],
+      "lemma": ""
+    },
+    "accelerating": {
+      "phone": "əkˈseləreɪtɪŋ",
+      "senses": [
+        "v. 加速（accelerate 的现在分词；此处指物价涨得更快了，不是车速）"
+      ],
+      "lemma": "accelerate"
+    },
+    "extended": {
+      "phone": "ɪkˈstendɪd",
+      "senses": [
+        "adj. 扩展的、延伸的（extended family 指父母子女之外的亲戚，如祖父母、叔伯、表亲）"
+      ],
+      "lemma": ""
+    },
+    "appetizers": {
+      "phone": "ˈæpɪtaɪzəz",
+      "senses": [
+        "n. 餐前开胃小吃（appetizer 的复数；正餐前先上的一小份菜，感恩节大餐里常被第一个砍掉）"
+      ],
+      "lemma": "appetizer"
+    },
+    "skipping": {
+      "phone": "ˈskɪpɪŋ",
+      "senses": [
+        "v. 跳过、省掉（skip 的现在分词；skip a meal 少吃一顿，此处是「不上这道菜」）"
+      ],
+      "lemma": "skip"
+    },
+    "turkey": {
+      "phone": "ˈtɜːki",
+      "senses": [
+        "n. 火鸡（感恩节主菜；turkey breast 火鸡胸肉，比整只便宜又好处理）"
+      ],
+      "lemma": ""
+    },
+    "instead": {
+      "phone": "ɪnˈsted",
+      "senses": [
+        "adv. 代替、反而（instead of sth 用 B 代替 A；单独用 instead 时意为「转而」）"
+      ],
+      "lemma": ""
+    },
+    "bird": {
+      "phone": "bɜːd",
+      "senses": [
+        "n. 禽、鸟（美式口语里 a whole bird 特指「一整只火鸡」，区别于切块卖的 part）"
+      ],
+      "lemma": ""
+    },
+    "holiday": {
+      "phone": "ˈhɒlədeɪ",
+      "senses": [
+        "n. 节日、假日（美式英语里也指「节日季」；holiday season 圣诞新年购物旺季）"
+      ],
+      "lemma": ""
+    },
+    "decided": {
+      "phone": "dɪˈsaɪdɪd",
+      "senses": [
+        "v. 决定（decide 的过去式；decide to do sth 决定做某事）"
+      ],
+      "lemma": "decide"
+    },
+    "wouldn't": {
+      "phone": "ˈwʊdnt",
+      "senses": [
+        "缩略 = would not（would 的否定缩写；此处是过去将来时，表示「当时决定不……」）"
+      ],
+      "lemma": "would not"
+    },
+    "they'll": {
+      "phone": "ðeɪl",
+      "senses": [
+        "缩略 = they will（口语和新闻里大量使用缩写，朗读时读成一个音节）"
+      ],
+      "lemma": "they will"
+    },
+    "year-old": {
+      "phone": "ˌjɪər ˈəʊld",
+      "senses": [
+        "……岁的（the 30-year-old 即「那位 30 岁的人」；年龄作定语时用连字符连成一个词）"
+      ],
+      "lemma": ""
+    },
+    "amanda": {
+      "phone": "əˈmændə",
+      "senses": [
+        "n. 阿曼达（女子名，本文主人公的名字）"
+      ],
+      "lemma": ""
+    },
+    "brecht": {
+      "phone": "brekt",
+      "senses": [
+        "n. 布莱希特（姓氏；文中指 Amanda Brecht，一位住在密歇根州、读研究生的母亲）"
+      ],
+      "lemma": ""
+    },
+    "thanksgiving": {
+      "phone": "ˈθæŋksɡɪvɪŋ",
+      "senses": [
+        "n. 感恩节（美国 11 月第四个星期四，全家聚餐吃火鸡；本文发布时正值节前）"
+      ],
+      "lemma": ""
+    },
+    "michigan": {
+      "phone": "ˈmɪʃɪɡən",
+      "senses": [
+        "n. 密歇根州（美国中北部州，形状像一只手，本文主人公的家乡）"
+      ],
+      "lemma": ""
+    }
+  },
+  "sentences": [
+    {
+      "en": "As Amanda Brecht planned how her family would spend Thanksgiving this year, she had to make some difficult decisions.",
+      "zh": "阿曼达·布莱希特在盘算今年一家人怎么过感恩节时，不得不做一些艰难的决定。",
+      "grammar": "<b>主干</b>：she（主语）+ had to make（谓语）+ some difficult decisions（宾语）。<br><b>As …</b>：as 引导<b>时间状语从句</b>，「当……的时候」；从句放在句首，后面用逗号隔开，从句自己的主谓是 Amanda Brecht（从主）+ planned（从谓）。<br><b>how her family would spend …</b>：<b>宾语从句</b>，作 planned 的宾语，由 how 引导（「怎么、如何」）；从句里 her family 是从主，would spend 是从谓。<br><b>would</b>：<b>过去将来时</b>——站在过去（planned 那一刻）看「将来会怎么过」，所以用 would 而不是 will。<br><b>had to make</b>：had to 是 must 的过去式，「不得不」；decisions 习惯用复数，make a decision 做决定。",
+      "parse": [
+        {
+          "t": "As ",
+          "r": "c"
+        },
+        {
+          "t": "Amanda Brecht ",
+          "r": "cs"
+        },
+        {
+          "t": "planned ",
+          "r": "cv"
+        },
+        {
+          "t": "how ",
+          "r": "c"
+        },
+        {
+          "t": "her family ",
+          "r": "cs"
+        },
+        {
+          "t": "would spend ",
+          "r": "cv"
+        },
+        {
+          "t": "Thanksgiving this year, ",
+          "r": "co"
+        },
+        {
+          "t": "she ",
+          "r": "s"
+        },
+        {
+          "t": "had to make ",
+          "r": "v"
+        },
+        {
+          "t": "some difficult decisions.",
+          "r": "o"
+        }
+      ]
+    },
+    {
+      "en": "Because of high gas prices, the 30-year-old decided she wouldn't drive across her home state of Michigan to celebrate with extended family.",
+      "zh": "因为油价高，这位 30 岁的女士决定不自己开车穿越她所在的密歇根州，去和亲戚们一起过节。",
+      "grammar": "<b>主干</b>：the 30-year-old（主语，指上句的 Amanda Brecht）+ decided（谓语）+ 宾语从句。<br><b>Because of high gas prices</b>：介词短语作<b>原因状语</b>；because of 后面只能跟名词或名词短语，要跟句子就得用 because。<br><b>the 30-year-old</b>：「the + 年龄 + -old」构成名词，指「那位 30 岁的人」，新闻里用来避免重复人名。<br><b>she wouldn't drive …</b>：<b>省略 that 的宾语从句</b>；wouldn't = would not，仍是过去将来时，表示当时「不打算开车」。<br><b>across her home state of Michigan</b>：地点状语；across 是「横穿、穿过」，home state 指「家乡所在的州」。<br><b>to celebrate with extended family</b>：不定式作<b>目的状语</b>，说明开车原本是为了去和亲戚过节。",
+      "parse": [
+        {
+          "t": "Because of high gas prices, ",
+          "r": "m"
+        },
+        {
+          "t": "the 30-year-old ",
+          "r": "s"
+        },
+        {
+          "t": "decided ",
+          "r": "v"
+        },
+        {
+          "t": "she ",
+          "r": "cs"
+        },
+        {
+          "t": "wouldn't drive ",
+          "r": "cv"
+        },
+        {
+          "t": "across her home state of Michigan ",
+          "r": "m"
+        },
+        {
+          "t": "to celebrate with extended family.",
+          "r": "m"
+        }
+      ]
+    },
+    {
+      "en": "Instead, Brecht and her husband will spend the holiday with just their three kids.",
+      "zh": "于是她改变了主意：布莱希特和丈夫只带着三个孩子过节。",
+      "grammar": "<b>主干</b>：Brecht and her husband（并列主语）+ will spend（谓语）+ the holiday（宾语）。<br><b>Instead,</b>：副词作<b>连接性状语</b>，「相反、转而」，放在句首加逗号，承接上句「原本要跨州」，交代实际改成了什么。<br><b>will spend</b>：<b>一般将来时</b>，说的是已经定好的计划；spend 的宾语是 the holiday（度过假期），不是「花掉」的意思。<br><b>with just their three kids</b>：介词短语作<b>方式状语</b>；just 在这里是「仅仅、只」，强调一起过节的人数被缩到了最小。",
+      "parse": [
+        {
+          "t": "Instead, ",
+          "r": "m"
+        },
+        {
+          "t": "Brecht and her husband ",
+          "r": "s"
+        },
+        {
+          "t": "will spend ",
+          "r": "v"
+        },
+        {
+          "t": "the holiday ",
+          "r": "o"
+        },
+        {
+          "t": "with just their three kids.",
+          "r": "m"
+        }
+      ]
+    },
+    {
+      "en": "And with food prices rising, they'll be skipping appetizers and serving turkey breast instead of a whole bird.",
+      "zh": "而且随着食品价格上涨，他们会省掉餐前小菜，用火鸡胸肉代替整只火鸡。",
+      "grammar": "<b>主干</b>：they'll（主语，= they will）+ be skipping / serving（并列谓语）+ appetizers / turkey breast（各自的宾语）。<br><b>And with food prices rising</b>：<b>with 复合结构</b>（with + 名词 + 现在分词）作<b>原因状语</b>，「随着食品价格上涨」；rising 是现在分词，与 food prices 是主动关系（价格自己在涨）。<br><b>will be skipping</b>：<b>将来进行时</b>，表示「到时候会这样做」，比 will skip 更有画面感，也暗示这是权宜之计。<br><b>skipping … and serving …</b>：两个动名词短语并列，共用前面的 be；skip 这里是「不上这道菜」，serve 是「端上、供应」。<br><b>instead of a whole bird</b>：介词短语作<b>状语</b>，instead of = 用 B 代替 A；bird 在美式口语里指「整只火鸡」。",
+      "parse": [
+        {
+          "t": "And with food prices rising, ",
+          "r": "m"
+        },
+        {
+          "t": "they'll ",
+          "r": "s"
+        },
+        {
+          "t": "be skipping ",
+          "r": "v"
+        },
+        {
+          "t": "appetizers ",
+          "r": "o"
+        },
+        {
+          "t": "and serving ",
+          "r": "v"
+        },
+        {
+          "t": "turkey breast ",
+          "r": "o"
+        },
+        {
+          "t": "instead of a whole bird.",
+          "r": "m"
+        }
+      ]
+    },
+    {
+      "en": "With inflation accelerating, Americans like Brecht will see higher prices almost everywhere they look this holiday season.",
+      "zh": "随着通胀加速，像布莱希特这样的美国人，这个节日季几乎在哪儿都能看到更高的价格。",
+      "grammar": "<b>主干</b>：Americans（主语）+ will see（谓语）+ higher prices（宾语）。<br><b>With inflation accelerating</b>：还是 <b>with 复合结构</b>，这次是 with + 名词 + 现在分词 accelerating，作<b>原因状语</b>，「随着通胀加速」；这种结构比 as inflation accelerates 更紧凑，新闻里很常见。<br><b>like Brecht</b>：介词短语作<b>后置定语</b>，修饰 Americans，相当于 who are like Brecht（像布莱希特那样的人），不是「喜欢」。<br><b>almost everywhere they look</b>：地点状语 + <b>定语从句</b>；everywhere 后面省略了关系词 that，they look 是修饰 everywhere 的从句，「他们目光所及之处」。<br><b>this holiday season</b>：时间状语；holiday season 指从感恩节到新年的「节日季」，是美国零售业全年最看重的时段。",
+      "parse": [
+        {
+          "t": "With inflation accelerating, ",
+          "r": "m"
+        },
+        {
+          "t": "Americans like Brecht ",
+          "r": "s"
+        },
+        {
+          "t": "will see ",
+          "r": "v"
+        },
+        {
+          "t": "higher prices ",
+          "r": "o"
+        },
+        {
+          "t": "almost everywhere ",
+          "r": "c"
+        },
+        {
+          "t": "they ",
+          "r": "cs"
+        },
+        {
+          "t": "look ",
+          "r": "cv"
+        },
+        {
+          "t": "this holiday season.",
+          "r": "m"
+        }
+      ]
+    }
+  ]
+}

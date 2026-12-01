@@ -1,0 +1,332 @@
+{
+  "title": "女足世界杯定档：2031 年去美墨，2035 年去英国",
+  "date": "2026-11-24",
+  "topic": "日常新闻 Daily News",
+  "source": "CBC Sports · 2026-11-23",
+  "phrases": [
+    {
+      "t": "led by",
+      "phone": "",
+      "senses": [
+        "由……牵头、由……带领（过去分词短语作后置定语；led by England 指「由英格兰牵头」）"
+      ]
+    },
+    {
+      "t": "together with",
+      "phone": "",
+      "senses": [
+        "连同、与……一起（介词短语，用来引出共同主办方）"
+      ]
+    },
+    {
+      "t": "for the first time",
+      "phone": "",
+      "senses": [
+        "首次、第一次（时间状语，常放句末或句首）"
+      ]
+    },
+    {
+      "t": "in line with",
+      "phone": "",
+      "senses": [
+        "与……一致、向……看齐（固定短语；此处指女足赛制向男足靠拢）"
+      ]
+    }
+  ],
+  "keywords": [
+    "co-host",
+    "confirmed",
+    "regional",
+    "ratified",
+    "edition",
+    "expanded",
+    "profits",
+    "reinvest"
+  ],
+  "glosses": {
+    "co-host": {
+      "phone": "ˌkəʊ ˈhəʊst",
+      "senses": [
+        "v. 共同主办、联合承办（co- 表示「共同」，host 是「主办」）"
+      ],
+      "lemma": ""
+    },
+    "confirmed": {
+      "phone": "kənˈfɜːmd",
+      "senses": [
+        "v. 确认、正式宣布（confirm 的过去式；此处指国际足联公布结果）"
+      ],
+      "lemma": "confirm"
+    },
+    "regional": {
+      "phone": "ˈriːdʒənl",
+      "senses": [
+        "adj. 区域的、地区性的（regional project 指同一地区多国联合申办的项目）"
+      ],
+      "lemma": ""
+    },
+    "ratified": {
+      "phone": "ˈrætɪfaɪd",
+      "senses": [
+        "v. 正式批准、核准（ratify 的过去分词；指经会员投票正式通过）"
+      ],
+      "lemma": "ratify"
+    },
+    "edition": {
+      "phone": "ɪˈdɪʃn",
+      "senses": [
+        "n. 届、版次（the 2035 edition 指 2035 年那一届赛事）"
+      ],
+      "lemma": ""
+    },
+    "expanded": {
+      "phone": "ɪkˈspændɪd",
+      "senses": [
+        "v. 扩大、扩充（expand 的过去分词；will be expanded 指参赛队数扩军）"
+      ],
+      "lemma": "expand"
+    },
+    "profits": {
+      "phone": "ˈprɒfɪts",
+      "senses": [
+        "n. 利润、收益（常用复数；all the profits 全部利润）"
+      ],
+      "lemma": "profit"
+    },
+    "reinvest": {
+      "phone": "ˌriːɪnˈvest",
+      "senses": [
+        "v. 再投资、把赚到的钱重新投入（re- 表「再」+ invest 投资）"
+      ],
+      "lemma": ""
+    },
+    "u.s": {
+      "phone": "ˌjuː ˈes",
+      "senses": [
+        "n. 美国（United States 的缩写；本文指美国足协牵头申办）"
+      ],
+      "lemma": ""
+    },
+    "u.k": {
+      "phone": "ˌjuː ˈkeɪ",
+      "senses": [
+        "n. 英国（United Kingdom 的缩写，含英格兰、苏格兰、威尔士和北爱尔兰）"
+      ],
+      "lemma": ""
+    },
+    "fifa": {
+      "phone": "ˈfiːfə",
+      "senses": [
+        "n. 国际足联（Fédération Internationale de Football Association 的缩写，世界足球管理机构）"
+      ],
+      "lemma": ""
+    },
+    "women's": {
+      "phone": "ˈwɪmɪnz",
+      "senses": [
+        "adj. 女子的（woman 的复数所有格；Women's World Cup 女足世界杯）"
+      ],
+      "lemma": ""
+    },
+    "men's": {
+      "phone": "menz",
+      "senses": [
+        "adj. 男子的（man 的复数所有格；the men's World Cup 男足世界杯）"
+      ],
+      "lemma": ""
+    },
+    "bid": {
+      "phone": "bɪd",
+      "senses": [
+        "n. 申办、竞标（a U.K.-bid 一份英国申办方案）"
+      ],
+      "lemma": ""
+    },
+    "mexico": {
+      "phone": "ˈmeksɪkəʊ",
+      "senses": [
+        "n. 墨西哥（北美国家，2031 年女足世界杯联合主办国之一）"
+      ],
+      "lemma": ""
+    },
+    "costa": {
+      "phone": "ˈkɒstə",
+      "senses": [
+        "n. 科斯塔（Costa Rica「哥斯达黎加」的前半部分，Costa 在西语里意为「海岸」）"
+      ],
+      "lemma": ""
+    },
+    "rica": {
+      "phone": "ˈriːkə",
+      "senses": [
+        "n. 里卡（Costa Rica「哥斯达黎加」的后半部分，Rica 在西语里意为「富饶的」）"
+      ],
+      "lemma": ""
+    },
+    "jamaica": {
+      "phone": "dʒəˈmeɪkə",
+      "senses": [
+        "n. 牙买加（加勒比海岛国，首次承办国际足联世界大赛）"
+      ],
+      "lemma": ""
+    },
+    "england": {
+      "phone": "ˈɪŋɡlənd",
+      "senses": [
+        "n. 英格兰（英国的一部分，本次 2035 年申办的牵头方）"
+      ],
+      "lemma": ""
+    },
+    "gianni": {
+      "phone": "ˈdʒɑːni",
+      "senses": [
+        "n. 詹尼（意大利语人名 Gianni，此处为国际足联主席的名字）"
+      ],
+      "lemma": ""
+    },
+    "infantino": {
+      "phone": "ˌɪnfənˈtiːnəʊ",
+      "senses": [
+        "n. 因凡蒂诺（Gianni Infantino，国际足联主席）"
+      ],
+      "lemma": ""
+    }
+  },
+  "sentences": [
+    {
+      "en": "The United States will co-host another soccer World Cup in 2031, with the United Kingdom set to follow four years later.",
+      "zh": "美国将在 2031 年再次联合主办一届足球世界杯，而英国则定在四年之后接棒。",
+      "grammar": "<b>主干</b>：The United States will co-host another soccer World Cup（主 + 谓 + 宾）。<br><b>will co-host</b>：一般将来时，新闻里用于预告已经定下来的安排。<b>in 2031</b> 是时间状语，放在句末。<br><b>with the United Kingdom set to follow four years later</b>：<b>with 复合结构</b>（with + 名词 + 过去分词/形容词），作<b>伴随状语</b>，相当于另起一个分句「the United Kingdom is set to follow…」。新闻英语常用它把两个信息压进一句，避免重复写主谓。<br><b>be set to do</b>：固定说法，「定于、即将做」，比 will 更有「已排定」的意味。",
+      "parse": [
+        {
+          "t": "The United States ",
+          "r": "s"
+        },
+        {
+          "t": "will co-host ",
+          "r": "v"
+        },
+        {
+          "t": "another soccer World Cup ",
+          "r": "o"
+        },
+        {
+          "t": "in 2031, ",
+          "r": "m"
+        },
+        {
+          "t": "with the United Kingdom set to follow four years later.",
+          "r": "m"
+        }
+      ]
+    },
+    {
+      "en": "FIFA on Monday confirmed the U.S. will co-host the 2031 Women's World Cup in a regional project together with Mexico, Costa Rica and Jamaica.",
+      "zh": "国际足联周一确认，美国将与墨西哥、哥斯达黎加和牙买加一起，以区域性联合项目的形式共同主办 2031 年女足世界杯。",
+      "grammar": "<b>主干</b>：FIFA confirmed + 宾语从句（连词 that 被省略）。<br><b>on Monday</b>：时间状语插在主语和谓语之间，是新闻为突出时间常用的语序，正常口语会说 FIFA confirmed on Monday that…<br><b>宾语从句</b>：整个从句就是一个宾语，里面自有一套主谓宾——the U.S.（<b>从主</b>）+ will co-host（<b>从谓</b>）+ the Women's World Cup（<b>从宾</b>），标签前带「从」就表示它属于从句内部。<br><b>in a regional project</b>：方式状语，说明「以什么形式」合办；<b>together with…</b> 补充共同主办方。<br><b>confirmed</b> 用一般过去时：消息在周一已经发布。",
+      "parse": [
+        {
+          "t": "FIFA ",
+          "r": "s"
+        },
+        {
+          "t": "on Monday ",
+          "r": "m"
+        },
+        {
+          "t": "confirmed ",
+          "r": "v"
+        },
+        {
+          "t": "the U.S. ",
+          "r": "cs"
+        },
+        {
+          "t": "will co-host ",
+          "r": "cv"
+        },
+        {
+          "t": "the 2031 Women's World Cup ",
+          "r": "co"
+        },
+        {
+          "t": "in a regional project ",
+          "r": "m"
+        },
+        {
+          "t": "together with Mexico, Costa Rica and Jamaica.",
+          "r": "m"
+        }
+      ]
+    },
+    {
+      "en": "A U.K.-bid led by England was also ratified for the 2035 edition.",
+      "zh": "由英格兰牵头的一份英国申办方案也获正式批准，对应 2035 年那一届。",
+      "grammar": "<b>主干</b>：A U.K.-bid was ratified（主 + 谓，<b>被动语态</b>）。用被动是因为重点在「方案被批准」，批准者（国际足联会员）不言自明。<br><b>led by England</b>：<b>过去分词短语作后置定语</b>，修饰 bid，相当于定语从句 which was led by England；分词短语比从句更简洁，是新闻标题体的常见压缩。<br><b>also</b>：副词，插在助动词 was 与过去分词之间，表示「也」——2035 年这届同样获批。<br><b>for the 2035 edition</b>：介词短语作状语，说明批准的是哪一届。",
+      "parse": [
+        {
+          "t": "A U.K.-bid led by England ",
+          "r": "s"
+        },
+        {
+          "t": "was also ratified ",
+          "r": "v"
+        },
+        {
+          "t": "for the 2035 edition.",
+          "r": "m"
+        }
+      ]
+    },
+    {
+      "en": "The winning candidates and FIFA president Gianni Infantino promised commercially successful tournaments and to reinvest all the profits in women's soccer.",
+      "zh": "中标各方与国际足联主席因凡蒂诺承诺，要办出商业上成功的赛事，并把全部利润重新投入到女足运动中。",
+      "grammar": "<b>主干</b>：The winning candidates and FIFA president Gianni Infantino promised …（<b>并列主语</b> + 谓 + 两个并列宾语）。<br><b>宾语一</b>：名词短语 commercially successful tournaments（商业上成功的赛事），副词 commercially 修饰形容词 successful。<br><b>宾语二</b>：不定式 to reinvest all the profits in women's soccer，说明承诺做的第二件事；一个动词后面同时接名词和不定式作宾语，靠 and 并列。<br><b>Gianni Infantino</b>：<b>同位语</b>，紧跟 FIFA president，交代这个人是谁。<br><b>reinvest … in …</b>：固定搭配，「把（钱）再投资于……」。",
+      "parse": [
+        {
+          "t": "The winning candidates and FIFA president Gianni Infantino ",
+          "r": "s"
+        },
+        {
+          "t": "promised ",
+          "r": "v"
+        },
+        {
+          "t": "commercially successful tournaments ",
+          "r": "o"
+        },
+        {
+          "t": "and to reinvest all the profits in women's soccer.",
+          "r": "o"
+        }
+      ]
+    },
+    {
+      "en": "The 2031 edition will be expanded to feature 48 teams for the first time, in line with the men's World Cup.",
+      "zh": "2031 年那届将首次扩军到 48 支球队，与男足世界杯保持一致。",
+      "grammar": "<b>主干</b>：The 2031 edition will be expanded（主 + 谓，<b>一般将来时的被动语态</b> will be + 过去分词）。<br><b>to feature 48 teams</b>：不定式作<b>结果状语</b>，说明扩军之后「变成什么样子」。<br><b>for the first time</b>：时间状语，指女足世界杯第一次用 48 队赛制。<br><b>in line with…</b>：固定短语，作状语，意为「与……一致、向……看齐」，这里指赛制向男足靠拢。<br>注意逗号后的 in line with 不是并列句，仍是状语，整句只有一个主谓。",
+      "parse": [
+        {
+          "t": "The 2031 edition ",
+          "r": "s"
+        },
+        {
+          "t": "will be expanded ",
+          "r": "v"
+        },
+        {
+          "t": "to feature 48 teams ",
+          "r": "m"
+        },
+        {
+          "t": "for the first time, ",
+          "r": "m"
+        },
+        {
+          "t": "in line with the men's World Cup.",
+          "r": "m"
+        }
+      ]
+    }
+  ]
+}

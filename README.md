@@ -1,82 +1,208 @@
-# 每日英文阅读页 · Daily English Reader
+# 每日英文阅读页（自用）
 
-一个 WorkBuddy 技能：把每天一篇真实英文报道，做成**可交互的英文精读页**。
+每天一期 CET-4 难度的真实英文报道，做成可交互阅读页：句子按主谓宾切块、点词看音标释义并自动发音、译文与语法可展开、生词可收藏、往期可回顾。
 
-不是「阅读器 + 查词」，而是把句子拆开讲：正文按句子成分切成小块标出主谓宾与从句，点任意词立刻出音标、中文释义并自动发音，每句可展开译文与语法，生词收藏跨设备同步，每天覆盖同一个链接。
+**固定链接（每期覆盖更新，链接不变）**：<https://daily-english-reader-43255.app.workbuddy.host/?sharecode=QUPLDDDU35>
 
-- 线上示例：发布后你会得到一个固定链接，形如 `https://<你的域名>/?sharecode=<码>`（每期覆盖同一个链接，不新建应用）
+这个仓库既是技能、也是项目本身：课程、脚本、历史、云配置全在里面。换台电脑 `git clone` 下来就能接着跑，不需要改任何配置——**生词在云端**（同一本），**往期在 `lessons/`**（同一个列表），**发布目标是同一个应用**（同一个链接）。
 
-## 它长什么样
+---
 
-| 能力 | 说明 |
+## 固定发布目标
+
+覆盖发布时这几个值必须与下表一致，否则会新建应用、换掉链接、丢掉往期和生词本的连续性。
+
+| 参数 | 值 |
 |---|---|
-| 成分切块 | 主/谓/宾/表/状/从句按「一口气念得完的意群」切块，一块一块背；从句内部再标从主/从谓/从宾 |
-| 点词即查 | 音标 + 中文释义 + 自动发音，可切美音/英音；复合词、专名、财经语境词手工写释义 |
-| 整句朗读 | 每句有预生成的 MP3（Edge 神经语音），也可听英音，失败自动退回系统语音 |
-| 译文与语法 | 每句可展开：中文翻译 + 讲主干、从句作用、非谓语功能、时态语态的解析 |
-| 生词本 | 收藏的词存在云端，换设备也在；配套阅读打卡与连续天数 |
-| 往期回顾 | 近 40 期可回翻，标注与当期同版式 |
-| 一键推送 | 可选：把当日摘要推送到企业微信 |
+| `appId` | `wbapp_9BlMpH2mlFbTs8Uwq9QBH0` |
+| `appName` | `每日英文短文` |
+| `domainPrefix` | `daily-english-reader` |
+| `language` / `entryHtml` | `static` / `index.html` |
+| 发布目录 | `<仓库>/site` |
+| 分享链接 | <https://daily-english-reader-43255.app.workbuddy.host/?sharecode=QUPLDDDU35> |
 
-## 安装
+---
 
-技能目录放进 WorkBuddy 的 skills 目录：
+## 目录
+
+```
+daily-english/
+├── SKILL.md                  每日流程（0–7 步）与失败处理，执行前先读
+├── SPEC.md                   选题、摘抄、JSON 字段、成分标注的唯一依据
+├── scripts/
+│   ├── build_page.py         课程 JSON → site/index.html（含三项自检）
+│   ├── fix_audio.py          语音失败时多声线重试
+│   ├── make_msg.py           生成企业微信推送的 markdown
+│   └── export_words.py       云端生词本 → README 生词总表 + 本地快照
+├── assets/template.html      页面模板（样式、标签、点词、发音都在这）
+├── lessons/                  每期课程 JSON，全部历史（往期列表从这里生成）
+├── history.md                已发记录，幂等判断用
+├── archive/                  历史页面留档（构建产物，不入库）
+├── site/                     发布目录（构建产物，不入库）
+├── cloud_config.json         云服务配置，已入库
+├── words_snapshot.json       生词本本地快照，由 export_words.py 生成
+└── dict_cache.json           词典缓存，自动生成
+```
+
+---
+
+## 每天怎么跑
+
+在仓库根目录，让 agent 读 `SKILL.md` 按步骤执行即可。要点只有一条：**先查 `history.md` 有没有今天**，有就跳过，避免重复生成和重复推送。
 
 ```bash
-git clone git@github.com:Ceere/daily-english.git
-cp -r daily-english ~/.workbuddy/skills/daily-english     # macOS / Linux
-# Windows: 复制到 C:\Users\<你>\.workbuddy\skills\daily-english
+python scripts/build_page.py lessons/<日期>.json
+python scripts/fix_audio.py --date <日期>          # 仅当上一步报语音失败
+python scripts/build_page.py lessons/<日期>.json   # 再 build 一次固化音频
+python scripts/export_words.py                     # 刷新生词总表与快照
 ```
 
-此后在会话里说「做今天这期每日英文」即会命中该技能。
+构建的硬性验收：词数 **85–110**、`语法标注 N/N 句` 满额、无 `缺释义`、无 `c 段太长` 与 `连词没单独成块` 警告。
 
-## 快速开始
+依赖：Python 3.9+、`pip install edge-tts`、可联网（有道词典取释义、Edge TTS 合成语音、云数据库读写生词）。
 
-```bash
-# 1. 建项目目录（放内容与产物，和技能目录分开）
-mkdir -p ~/my-english/lessons ~/my-english/archive && cd ~/my-english
+---
 
-# 2. 拿一期样例先跑通
-cp ~/.workbuddy/skills/daily-english/examples/2026-12-01.json lessons/
-python ~/.workbuddy/skills/daily-english/scripts/build_page.py lessons/2026-12-01.json --project .
-# → 句子 5 句 / 正文 99 词 / 语法标注 5/5 句
+## 生词本
 
-# 3. 看效果
-open site/index.html 2>/dev/null || start site/index.html
-```
+生词本存在云端 `word_book` 表，页面里身份固定为 `daily-english-reader-owner`（`assets/template.html` 的 `OWNER_ID`），配置来自 `cloud_config.json`：
 
-发布与生词本：
+| 项 | 值 |
+|---|---|
+| endpoint | `https://daily-english-reader-43255.app.workbuddy.host` |
+| 身份（`device_id`） | `daily-english-reader-owner` |
+| 表 | `word_book`（主键 `id`，唯一约束 `device_id + word`） |
 
-1. 用 `workbuddy_sites_deploy` 发布 `site/`（`language=static`），得到固定分享链接；
-2. 生词本需要云服务，见 [`references/cloud-setup.md`](references/cloud-setup.md) —— 建三张表 + RLS 策略，产出 `cloud_config.json`。
+因此**任何设备、任何浏览器打开同一个链接，收藏与取消收藏都作用在同一本生词本**。换电脑不需要迁移，也不需要重新收藏。
 
-之后每天只需写一个 `lessons/<日期>.json`，跑一次构建，覆盖发布。
+新电脑下载本仓库后，`words_snapshot.json` 是本地的一份离线副本（由 `scripts/export_words.py` 从云端拉取并覆盖），生词总表见文末。云端新增的生词不会自动进快照，跑一次 `export_words.py` 即可刷新。
 
-## 依赖
+---
 
-- Python 3.9+
-- `edge-tts`（生成朗读音频；不装则页面退回浏览器语音合成）
-- 联网（有道词典查词，结果缓存在 `dict_cache.json`）
+## 历史记录
 
-```bash
-pip install edge-tts
-```
+- `lessons/*.json`：每一期的完整数据。页面的「往期」列表由构建脚本扫描该目录生成，所以**把这些文件带到新电脑，往期就完整**。
+- `history.md`：哪天发过什么，同时是幂等判断依据。
+- `archive/<日期>.html`：当期页面快照，仅本地留档。
 
-## 仓库结构
+目前 `lessons/` 里存放全部历史（2026-11-22 起，共 10 期，含尚未推送成功的 2026-12-01）。新增一期就往里加一个文件，往期列表自动变长，不需要额外维护索引。
 
-```
-SKILL.md                    技能主文档（工作流、验收标准、已知坑）
-SPEC.md                     内容规范：选题、摘抄、JSON 字段、成分标注细则
-scripts/build_page.py       课程 JSON → site/index.html
-scripts/fix_audio.py        补齐失败的语音（多声线重试）
-scripts/make_msg.py         生成企业微信 markdown 消息
-assets/template.html        页面模板（CSS 变量在最上面，改样式改这里）
-references/cloud-setup.md   云服务、三张表、RLS 策略
-examples/2026-12-01.json    完整课程样例
-```
+---
 
-## 写一期内容要注意的
+## 生词总表
 
-生词密度每 100 词 6–10 个，难度按 CET-4；摘要必须是**连续原文**，不是改写。构建时脚本会自检三件事：词数与句数、`parse` 拼接是否与原文逐字相等、`c` 段是否只装了引导词——任何一条不通过都不要发布。
+<!-- WORDS:BEGIN -->
 
-细则见 [`SPEC.md`](SPEC.md) 与 [`SKILL.md`](SKILL.md)。
+共 **61** 个词，按课程日期倒序。这一节由 `scripts/export_words.py` 自动生成，不需要手动维护。
+
+
+**2026-11-30**（8 词）
+
+| 词 | 音标 | 释义 |
+|---|---|---|
+| account for | /—/ | 占（比例） |
+| figures | /ˈfɪɡəz/ | （figure 的复数）数字，统计数字 |
+| frustration | /frʌˈstreɪʃn/ | 不满、沮丧 |
+| exceeded | /ɪkˈsiːdɪd/ | 超过、超出 |
+| e-commerce | /ˈiː kɒmɜːs/ | 电子商务 |
+| analytics | /ˌænəˈlɪtɪks/ | 数据分析 |
+| preliminary | /prɪˈlɪmɪnəri/ | 初步的、初步统计的 |
+| brick-and-mortar | /ˌbrɪk ən ˈmɔːtə/ | 实体的、有店面的 |
+
+**2026-11-29**（7 词）
+
+| 词 | 音标 | 释义 |
+|---|---|---|
+| separate | /ˈsepəreɪt/ | 分开、拆开 |
+| sideline | /ˈsaɪdlaɪn/ | 把……排除在外、弃用（原意「边线」，动词义是让某人某物靠边站） |
+| school-issued | /skuːl ˈɪʃuːd/ | 学校配发的（名词 + 过去分词构成的复合形容词 |
+| districts | /ˈdɪstrɪkts/ | 学区（district 的复数） |
+| giant | /ˈdʒaɪənt/ | 巨头（the tech giant 科技巨头，媒体常用说法） |
+| pitting | /ˈpɪtɪŋ/ | 使……对立、使相斗 |
+| permanent | /ˈpɜːmənənt/ | 永久的、长期的 |
+
+**2026-11-28**（17 词）
+
+| 词 | 音标 | 释义 |
+|---|---|---|
+| neutrality | /njuːˈtræləti/ | 中立 |
+| demonstrate | /ˈdemənstreɪt/ | 表明、体现（此处不是「示威游行」） |
+| multiculturalism | /ˌmʌltiˈkʌltʃərəlɪzəm/ | 多元文化主义（主张不同族裔共存、各自保留文化与宗教） |
+| embraced | /ɪmˈbreɪst/ | 欣然接受、奉行 |
+| crosses | /ˈkrɒsɪz/ | 十字架（cross 的复数，基督教的标志） |
+| christian | /ˈkrɪstʃən/ | 基督教的（Christian crosses 基督教十字架） |
+| jewish | /ˈdʒuːɪʃ/ | 犹太人的、犹太教的（Jewish skullcaps 犹太小圆帽） |
+| skullcaps | /ˈskʌlkæps/ | 小圆帽（犹太男性祈祷时戴的浅圆帽，skullcap 的复数） |
+| turbans | /ˈtɜːbənz/ | 缠头巾（锡克教男性缠在头上的布巾，turban 的复数） |
+| headscarves | /ˈhedskɑːvz/ | 头巾（穆斯林女性遮住头发与颈部，headscarf 的复数） |
+| constitutional | /ˌkɒnstɪˈtjuːʃənl/ | 宪法的 |
+| certain | /ˈsɜːt(ə)n/ | 必然的，必定的 |
+| affirmed | /əˈfɜːmd/ | 确认、认定（affirm 的过去式 |
+| religious | /rɪˈlɪdʒəs/ | 宗教的（religious symbols 宗教标志） |
+| in positions of authority | /—/ | 担任有权力的职位 |
+| quebec | /kəˈbek/ | 魁北克（加拿大东部法语省份，世俗法争议的中心） |
+| upheld | /ʌpˈheld/ | 维持（原判）、裁定有效 |
+
+**2026-11-27**（16 词）
+
+| 词 | 音标 | 释义 |
+|---|---|---|
+| abundance | /əˈbʌndəns/ | 大量、丰富 |
+| jersey | /ˈdʒɜːzi/ | 新泽西州 |
+| coasts | /kəʊsts/ | （海洋）海岸 |
+| flooding | /ˈflʌdɪŋ/ | 洪水泛滥 |
+| skyscrapers | /ˈskaɪskreɪpəz/ | 摩天大楼，摩天大厦（skyscraper 的复数形式） |
+| canyons | /ˈkænjənz/ | （地理）峡谷（canyon 的复数） |
+| wind-swept | /ˈwɪndswept/ | 被风扫过的、迎风的 |
+| balloons | /bəˈluːn/ | 气球 |
+| massive | /ˈmæsɪv/ | 巨大的、笨重的 |
+| strengthening | /ˈstreŋθnɪŋ/ | 加强，增强，加固（的过程或行为） |
+| in an abundance of caution | /—/ | 出于万分谨慎 |
+| postponed | /pəˈspəʊnd/ | 延期，缓办（postpone 的过去式和过去分词） |
+| parade | /pəˈreɪd/ | 游行 |
+| iconic | /aɪˈkɒnɪk/ | 标志性的、深入人心的（指一个事物成了某地或某时代的象征，如梅西游行之于纽约） |
+| disrupted | /dɪsˈrʌptɪd/ | 打乱、中断 |
+| foul | /faʊl/ | 恶劣的、糟糕的 |
+
+**2026-11-26**（2 词）
+
+| 词 | 音标 | 释义 |
+|---|---|---|
+| appetizers | /ˈæpɪtaɪzəz/ | 餐前开胃小吃 |
+| turkey | /ˈtɜːki/ | 火鸡 |
+
+**2026-11-25**（4 词）
+
+| 词 | 音标 | 释义 |
+|---|---|---|
+| massachusetts | /ˌmæsəˈtʃuːsɪts/ | 马萨诸塞州（美国东北部州，首府波士顿 |
+| arizona | /ˌærɪˈzəʊnə/ | 亚利桑那州（美国西南部州，与墨西哥接壤） |
+| evict | /ɪˈvɪkt/ | 驱逐、赶出 |
+| eligible | /ˈelɪdʒəbl/ | 符合条件、有资格的（be eligible for sth 有资格领取某物） |
+
+**2026-11-24**（6 词）
+
+| 词 | 音标 | 释义 |
+|---|---|---|
+| tournaments | /ˈtɜːrnəmənt/ | 锦标赛，联赛 |
+| jamaica | /dʒəˈmeɪkə/ | 牙买加（加勒比海岛国，首次承办国际足联世界大赛） |
+| rica | /ˈriːkə/ | 里卡 |
+| costa | /ˈkɒstə/ | 科斯塔 |
+| regional | /ˈriːdʒənl/ | 区域的、地区性的 |
+| ratified | /ˈrætɪfaɪd/ | 正式批准、核准（ratify 的过去分词 |
+
+**2026-11-22**（1 词）
+
+| 词 | 音标 | 释义 |
+|---|---|---|
+| accelerated | /əkˈseləreɪtɪd/ | 加速的，加快的 |
+
+<!-- WORDS:END -->
+
+---
+
+## 备注
+
+- `cloud_config.json` 里的 `publishableKey` 本来就会写进公开页面，`OWNER_ID` 也是固定常量。两者合起来等于「谁拿到都能往这本生词本里写」，所以**这个仓库保持私有**，分享链接也只自己用。
+- 页面内置的是当期数据，云端 `lessons` 表只作历史快照备份；改内容后重新 build + 覆盖发布即可生效。
+- 企业微信推送失败（`errcode 850003`）说明机器人消息权限过期，需要重新授权，不影响页面正常发布。

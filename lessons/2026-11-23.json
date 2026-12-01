@@ -1,0 +1,252 @@
+{
+  "title": "样样都在涨：物价如何改变美国人的消费与信心",
+  "date": "2026-11-23",
+  "topic": "经济 Economy",
+  "source": "AP · 2026-11-22",
+  "keywords": [
+    "groceries",
+    "gasoline",
+    "behavior",
+    "rate-setters",
+    "uncomfortably",
+    "confidence",
+    "budgets",
+    "pressure"
+  ],
+  "glosses": {
+    "groceries": {
+      "phone": "ˈɡrəʊsəriz",
+      "senses": [
+        "n. 食品杂货（grocery 的复数，指店里买的食物和日用品）"
+      ],
+      "lemma": ""
+    },
+    "gasoline": {
+      "phone": "ˈɡæsəliːn",
+      "senses": [
+        "n. 汽油（美式说法，英式多用 petrol）"
+      ],
+      "lemma": ""
+    },
+    "behavior": {
+      "phone": "bɪˈheɪvjə(r)",
+      "senses": [
+        "n. 行为、举动（consumer behavior 消费行为）"
+      ],
+      "lemma": ""
+    },
+    "rate-setters": {
+      "phone": "ˈreɪt ˌsetəz",
+      "senses": [
+        "n. 利率决策者（复合词 rate + setter；此处指美联储制定利率的官员）"
+      ],
+      "lemma": ""
+    },
+    "uncomfortably": {
+      "phone": "ʌnˈkʌmftəbli",
+      "senses": [
+        "adv. 令人不适地、难受地（uncomfortably expensive 贵得让人难受）"
+      ],
+      "lemma": ""
+    },
+    "confidence": {
+      "phone": "ˈkɒnfɪdəns",
+      "senses": [
+        "n. 信心（consumer confidence 消费者信心，是判断消费意愿的重要指标）"
+      ],
+      "lemma": ""
+    },
+    "budgets": {
+      "phone": "ˈbʌdʒɪts",
+      "senses": [
+        "n. 预算（家庭预算 household budget；复数 budgets）"
+      ],
+      "lemma": "budget"
+    },
+    "pressure": {
+      "phone": "ˈpreʃə(r)",
+      "senses": [
+        "n. 压力（put pressure on sb 给某人施压；pressure on budgets 预算吃紧）"
+      ],
+      "lemma": ""
+    },
+    "given": {
+      "phone": "ˈɡɪvn",
+      "senses": [
+        "prep. 考虑到、鉴于（后接名词短语，相当于 considering）"
+      ],
+      "lemma": ""
+    },
+    "federal": {
+      "phone": "ˈfedərəl",
+      "senses": [
+        "adj. 联邦的（the Federal Reserve 美联储，美国的中央银行）"
+      ],
+      "lemma": ""
+    },
+    "conference": {
+      "phone": "ˈkɒnfərəns",
+      "senses": [
+        "n. 会议；此处 The Conference Board 是机构名「世界大型企业联合会」"
+      ],
+      "lemma": ""
+    },
+    "board": {
+      "phone": "bɔːd",
+      "senses": [
+        "n. 委员会、董事会（The Conference Board 中的 Board 指该机构本身）"
+      ],
+      "lemma": ""
+    }
+  },
+  "sentences": [
+    {
+      "en": "High prices on everything from groceries to gasoline are changing consumer behavior and there is pressure on policy makers to act.",
+      "zh": "从食品杂货到汽油，样样东西都在涨价，这正在改变消费者的行为，也让决策者面临必须出手的压力。",
+      "grammar": "<b>主干</b>：High prices … are changing consumer behavior（主语 + 谓语 + 宾语）。<br><b>on everything from … to …</b>：介词短语作后置定语，修饰 prices，说明「哪些东西在涨」。<br><b>are changing</b>：现在进行时，强调变化正在发生，而不是已经完成。<br><b>and</b> 连接两个并列分句；后一分句用 <b>there be</b> 句型，真正的主语是 pressure，to act 是不定式作定语，修饰 pressure（「要行动的压力」）。",
+      "parse": [
+        {
+          "t": "High prices on everything from groceries to gasoline ",
+          "r": "s"
+        },
+        {
+          "t": "are changing ",
+          "r": "v"
+        },
+        {
+          "t": "consumer behavior ",
+          "r": "o"
+        },
+        {
+          "t": "and there is pressure on policy makers to act.",
+          "r": "x"
+        }
+      ]
+    },
+    {
+      "en": "The data on prices arrives ahead of the next meeting of rate-setters at the Federal Reserve, the unofficial start of the holiday shopping season, as well as Thanksgiving, which may be uncomfortably expensive this year given rising prices for food.",
+      "zh": "这批物价数据在美联储下一次议息会议之前发布；那场会议也是假日购物季的非正式开始，同时紧挨着感恩节——由于食品价格上涨，今年的感恩节可能会贵得让人难受。",
+      "grammar": "<b>主干</b>：The data arrives（主 + 谓）。arrives 用<b>一般现在时</b>表示按日程「将要发生」，是新闻预报未来事件的惯用手法。<br><b>on prices</b> 介词短语作定语修饰 data；<b>ahead of …</b> 是时间状语，意为「在……之前」。<br><b>the unofficial start …</b>：名词短语作<b>同位语</b>，解释前面 meeting 这个时点意味着什么；<b>as well as</b> 表示「以及」，把感恩节并列进来。<br><b>which …</b>：非限制性定语从句，先行词是 Thanksgiving，补充说明它今年的状况。<br><b>given + 名词短语</b>：介词用法，作原因状语，相当于「考虑到、由于」。",
+      "parse": [
+        {
+          "t": "The data on prices ",
+          "r": "s"
+        },
+        {
+          "t": "arrives ",
+          "r": "v"
+        },
+        {
+          "t": "ahead of the next meeting of rate-setters at the Federal Reserve, ",
+          "r": "m"
+        },
+        {
+          "t": "the unofficial start of the holiday shopping season, as well as Thanksgiving, ",
+          "r": "x"
+        },
+        {
+          "t": "which ",
+          "r": "c"
+        },
+        {
+          "t": "may be ",
+          "r": "cv"
+        },
+        {
+          "t": "uncomfortably expensive ",
+          "r": "cp"
+        },
+        {
+          "t": "this year ",
+          "r": "m"
+        },
+        {
+          "t": "given rising prices for food.",
+          "r": "m"
+        }
+      ]
+    },
+    {
+      "en": "Business group The Conference Board on Tuesday will release its consumer confidence survey for November.",
+      "zh": "商业团体世界大型企业联合会将于周二发布 11 月的消费者信心调查。",
+      "grammar": "<b>主干</b>：The Conference Board will release its survey（主 + 谓 + 宾）。<br><b>Business group</b>：名词作<b>同位语</b>前置，先交代这个机构是什么性质，是新闻英语常见的「身份 + 名称」写法。<br><b>on Tuesday</b>：时间状语插在主语和谓语之间，也是新闻为突出时间而常用的语序。<br><b>will release</b>：一般将来时，预告已排定的发布日程；for November 说明调查覆盖的月份。",
+      "parse": [
+        {
+          "t": "Business group The Conference Board ",
+          "r": "s"
+        },
+        {
+          "t": "on Tuesday ",
+          "r": "m"
+        },
+        {
+          "t": "will release ",
+          "r": "v"
+        },
+        {
+          "t": "its consumer confidence survey ",
+          "r": "o"
+        },
+        {
+          "t": "for November.",
+          "r": "m"
+        }
+      ]
+    },
+    {
+      "en": "Economists expect it to show that confidence remains low as inflation puts more pressure on budgets.",
+      "zh": "经济学家预计，这项调查会显示消费者信心依然低迷，因为通胀给家庭预算带来了更大压力。",
+      "grammar": "<b>主干</b>：Economists expect it to show …（<b>expect sb/sth to do sth</b> 复合宾语结构，it 指上一句的调查）。<br><b>that 从句</b>：作 show 的宾语，说明「显示的内容」。<br><b>remains low</b>：remain 是<b>系动词</b>，后接形容词作表语，表示状态持续。<br><b>as</b>：连词，引导<b>原因状语从句</b>（「因为」），不要理解成「当……时」。<br><b>puts pressure on</b>：固定搭配，「对……施加压力」，此处指预算吃紧。",
+      "parse": [
+        {
+          "t": "Economists ",
+          "r": "s"
+        },
+        {
+          "t": "expect ",
+          "r": "v"
+        },
+        {
+          "t": "it to show ",
+          "r": "o"
+        },
+        {
+          "t": "that ",
+          "r": "c"
+        },
+        {
+          "t": "confidence ",
+          "r": "cs"
+        },
+        {
+          "t": "remains ",
+          "r": "cv"
+        },
+        {
+          "t": "low ",
+          "r": "cp"
+        },
+        {
+          "t": "as ",
+          "r": "c"
+        },
+        {
+          "t": "inflation ",
+          "r": "cs"
+        },
+        {
+          "t": "puts ",
+          "r": "cv"
+        },
+        {
+          "t": "more pressure ",
+          "r": "co"
+        },
+        {
+          "t": "on budgets.",
+          "r": "m"
+        }
+      ]
+    }
+  ]
+}

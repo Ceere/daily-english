@@ -1,0 +1,443 @@
+{
+  "title": "二十一州起诉联邦住房部门：新规要拆散「混合身份」家庭",
+  "date": "2026-11-25",
+  "topic": "政治与政策 Politics & Policy",
+  "source": "AP · 2026-11-24",
+  "phrases": [
+    {
+      "t": "split up",
+      "phone": "",
+      "senses": [
+        "拆散、使分离（本义「分开」；split up a family 把一个家庭拆散，比 separate 更强调「硬生生分开」）"
+      ]
+    },
+    {
+      "t": "taking advantage of",
+      "phone": "",
+      "senses": [
+        "利用、钻……的空子（take advantage of sth；官方说法里带贬义，指「占便宜」）"
+      ]
+    },
+    {
+      "t": "takes effect",
+      "phone": "",
+      "senses": [
+        "生效、开始起作用（take effect；法律、规定正式实施的日子就用它）"
+      ]
+    },
+    {
+      "t": "housing assistance",
+      "phone": "",
+      "senses": [
+        "住房补助（政府给低收入家庭的房租补贴；assistance 是「补助、援助」，不是「协助」）"
+      ]
+    }
+  ],
+  "keywords": [
+    "sued",
+    "deny",
+    "evict",
+    "defends",
+    "verify",
+    "eligible",
+    "household",
+    "citizenship"
+  ],
+  "glosses": {
+    "sued": {
+      "phone": "suːd",
+      "senses": [
+        "v. 起诉、控告（sue 的过去分词；sue sb over sth 就某事起诉某人，多用于民事索赔）"
+      ],
+      "lemma": "sue"
+    },
+    "deny": {
+      "phone": "dɪˈnaɪ",
+      "senses": [
+        "v. 拒绝给予、不给（deny sb sth；此处是「不发补助」，不是「否认」）"
+      ],
+      "lemma": ""
+    },
+    "evict": {
+      "phone": "ɪˈvɪkt",
+      "senses": [
+        "v. 驱逐、赶出（evict sb from sth；法律用语，指房东或政府把住户赶出住所）"
+      ],
+      "lemma": ""
+    },
+    "defends": {
+      "phone": "dɪˈfendz",
+      "senses": [
+        "v. 为……辩护、维护（defend 的第三人称单数；defend a rule 为一条规定辩解）"
+      ],
+      "lemma": "defend"
+    },
+    "verify": {
+      "phone": "ˈverɪfaɪ",
+      "senses": [
+        "v. 核实、查证（verify one's identity 核实身份；比 check 更正式）"
+      ],
+      "lemma": ""
+    },
+    "eligible": {
+      "phone": "ˈelɪdʒəbl",
+      "senses": [
+        "adj. 符合条件、有资格的（be eligible for sth 有资格领取某物）"
+      ],
+      "lemma": ""
+    },
+    "eligibility": {
+      "phone": "ˌelɪdʒəˈbɪləti",
+      "senses": [
+        "n. 资格、合格条件（eligible 的名词形式；eligibility requirements 资格条件）"
+      ],
+      "lemma": ""
+    },
+    "household": {
+      "phone": "ˈhaʊshəʊld",
+      "senses": [
+        "n. 家庭、一户人家（household member 家庭成员，指同住在一套房子里的人）"
+      ],
+      "lemma": ""
+    },
+    "citizenship": {
+      "phone": "ˈsɪtɪzənʃɪp",
+      "senses": [
+        "n. 公民身份、国籍（-ship 后缀表身份；citizenship status 公民身份）"
+      ],
+      "lemma": ""
+    },
+    "immigration": {
+      "phone": "ˌɪmɪˈɡreɪʃn",
+      "senses": [
+        "n. 移民、移居入境（immigration status 移民身份，即有没有合法居留资格）"
+      ],
+      "lemma": ""
+    },
+    "immigrants": {
+      "phone": "ˈɪmɪɡrənts",
+      "senses": [
+        "n. 移民（immigrant 的复数，指迁入别国生活的人）"
+      ],
+      "lemma": "immigrant"
+    },
+    "illegal": {
+      "phone": "ɪˈliːɡl",
+      "senses": [
+        "adj. 非法的、不合法的（il- 否定前缀 + legal 合法的；新闻报道里的固定说法）"
+      ],
+      "lemma": ""
+    },
+    "assistance": {
+      "phone": "əˈsɪstəns",
+      "senses": [
+        "n. 补助、援助（政府发的钱或补贴；此处不是「协助某人做事」）"
+      ],
+      "lemma": ""
+    },
+    "federal": {
+      "phone": "ˈfedərəl",
+      "senses": [
+        "adj. 联邦的（美国的 federal 指中央政府一级，区别于 state 州一级）"
+      ],
+      "lemma": ""
+    },
+    "requirements": {
+      "phone": "rɪˈkwaɪəmənts",
+      "senses": [
+        "n. 要求、条件（requirement 的复数；meet the requirements 满足条件）"
+      ],
+      "lemma": "requirement"
+    },
+    "arguing": {
+      "phone": "ˈɑːɡjuːɪŋ",
+      "senses": [
+        "v. 主张、辩称（argue 的现在分词；此处是「提出理由说」，不是「争吵」）"
+      ],
+      "lemma": "argue"
+    },
+    "effect": {
+      "phone": "ɪˈfekt",
+      "senses": [
+        "n. 效力、作用（take effect 生效；effect 作名词，affect 才是动词）"
+      ],
+      "lemma": ""
+    },
+    "advantage": {
+      "phone": "ədˈvɑːntɪdʒ",
+      "senses": [
+        "n. 好处、便利（take advantage of sth 利用、占……便宜）"
+      ],
+      "lemma": ""
+    },
+    "receive": {
+      "phone": "rɪˈsiːv",
+      "senses": [
+        "v. 领取、收到（receive assistance 领取补助；比 get 正式）"
+      ],
+      "lemma": ""
+    },
+    "split": {
+      "phone": "splɪt",
+      "senses": [
+        "v. 分开、劈开（split up 拆散；原形、过去式、过去分词同形）"
+      ],
+      "lemma": ""
+    },
+    "hud": {
+      "phone": "ˌeɪtʃ juː ˈdiː",
+      "senses": [
+        "n. 美国住房和城市发展部（Department of Housing and Urban Development 的缩写，管公共住房与房租补贴）"
+      ],
+      "lemma": ""
+    },
+    "u.s": {
+      "phone": "ˌjuː ˈes",
+      "senses": [
+        "n. 美国（United States 的缩写，读作 U-S 两个字母）"
+      ],
+      "lemma": ""
+    },
+    "dec": {
+      "phone": "dɪˈsembə(r)",
+      "senses": [
+        "n. 十二月（December 的缩写；Dec. 14 即 12 月 14 日）"
+      ],
+      "lemma": ""
+    },
+    "twenty-one": {
+      "phone": "ˌtwenti ˈwʌn",
+      "senses": [
+        "num. 二十一（21；英语里十位与个位之间要加连字符）"
+      ],
+      "lemma": ""
+    },
+    "pennsylvania's": {
+      "phone": "ˌpenslˈveɪniəz",
+      "senses": [
+        "n. 宾夕法尼亚州的（Pennsylvania 的所有格；此处指该州州长）"
+      ],
+      "lemma": ""
+    },
+    "california": {
+      "phone": "ˌkælɪˈfɔːniə",
+      "senses": [
+        "n. 加利福尼亚州（美国西海岸大州，简称加州）"
+      ],
+      "lemma": ""
+    },
+    "arizona": {
+      "phone": "ˌærɪˈzəʊnə",
+      "senses": [
+        "n. 亚利桑那州（美国西南部州，与墨西哥接壤）"
+      ],
+      "lemma": ""
+    },
+    "massachusetts": {
+      "phone": "ˌmæsəˈtʃuːsɪts",
+      "senses": [
+        "n. 马萨诸塞州（美国东北部州，首府波士顿；本案就在该州联邦法院提起）"
+      ],
+      "lemma": ""
+    },
+    "york": {
+      "phone": "jɔːk",
+      "senses": [
+        "n. 约克（New York 纽约的后半部分；New York 是州名也是市名）"
+      ],
+      "lemma": ""
+    }
+  },
+  "sentences": [
+    {
+      "en": "Twenty-one states and Pennsylvania's governor have sued the U.S. Department of Housing and Urban Development over a rule that would deny federal housing assistance to families if any household member lacks eligible citizenship or immigration status.",
+      "zh": "二十一个州连同宾夕法尼亚州州长，已起诉美国住房和城市发展部，针对的是一条新规：只要家里有任何一名成员不具备合格的公民身份或移民身份，整户的联邦住房补助就取消。",
+      "grammar": "<b>主干</b>：Twenty-one states and Pennsylvania's governor（并列主语）+ have sued（谓语）+ the U.S. Department of Housing and Urban Development（宾语）。<br><b>have sued</b>：<b>现在完成时</b>（have + 过去分词），新闻用它表示「已经告了，而且这件事现在还有影响」，比一般过去时更有「刚刚发生、仍未了结」的味道。<br><b>over a rule</b>：介词短语作<b>状语</b>，说明起诉的缘由——over 在这里是「因……、就……」，不是「在……上方」。<br><b>that would deny …</b>：<b>定语从句</b>，修饰 a rule；用 would 是因为规则尚未生效，说的是「按这条规定将会怎样」。<br><b>if any household member lacks …</b>：<b>条件状语从句</b>，嵌在定语从句内部，说明在什么条件下会被拒发补助；lacks 用一般现在时，陈述规则条文里的一般事实。",
+      "parse": [
+        {
+          "t": "Twenty-one states and Pennsylvania's governor ",
+          "r": "s"
+        },
+        {
+          "t": "have sued ",
+          "r": "v"
+        },
+        {
+          "t": "the U.S. Department of Housing and Urban Development ",
+          "r": "o"
+        },
+        {
+          "t": "over a rule ",
+          "r": "m"
+        },
+        {
+          "t": "that ",
+          "r": "c"
+        },
+        {
+          "t": "would deny ",
+          "r": "cv"
+        },
+        {
+          "t": "federal housing assistance ",
+          "r": "co"
+        },
+        {
+          "t": "to families ",
+          "r": "m"
+        },
+        {
+          "t": "if ",
+          "r": "c"
+        },
+        {
+          "t": "any household member ",
+          "r": "cs"
+        },
+        {
+          "t": "lacks ",
+          "r": "cv"
+        },
+        {
+          "t": "eligible citizenship or immigration status.",
+          "r": "co"
+        }
+      ]
+    },
+    {
+      "en": "The states say the rule could split up families or evict U.S. citizens from public housing.",
+      "zh": "这些州表示，这条规定可能会拆散家庭，或者把美国公民赶出公共住房。",
+      "grammar": "<b>主干</b>：The states say + 宾语从句（连接词 that 被省略）。<br><b>宾语从句</b>：the rule could split up families or evict U.S. citizens from public housing，从句里自有一套主谓——the rule（从主）+ could split up / evict（从谓，两个动词用 or 并列，共用情态动词 could）。<br><b>could</b>：情态动词，表示「有可能」，语气比 will 弱，因为结果要等法院判。<br><b>split up</b>：动词短语，「拆散」；<b>evict sb from sth</b>：把某人从某处赶走，法律语境专用。<br>注意 say 后面没有 that，这是英语新闻里最常见的省略，读者靠语序判断从句从 the rule 开始。",
+      "parse": [
+        {
+          "t": "The states ",
+          "r": "s"
+        },
+        {
+          "t": "say ",
+          "r": "v"
+        },
+        {
+          "t": "the rule ",
+          "r": "cs"
+        },
+        {
+          "t": "could split up ",
+          "r": "cv"
+        },
+        {
+          "t": "families ",
+          "r": "co"
+        },
+        {
+          "t": "or evict ",
+          "r": "cv"
+        },
+        {
+          "t": "U.S. citizens ",
+          "r": "co"
+        },
+        {
+          "t": "from public housing.",
+          "r": "m"
+        }
+      ]
+    },
+    {
+      "en": "States including California, New York, Arizona and Massachusetts joined the suit.",
+      "zh": "加入这场诉讼的州包括加利福尼亚、纽约、亚利桑那和马萨诸塞。",
+      "grammar": "<b>主干</b>：States（主语）+ joined（谓语）+ the suit（宾语）。<br><b>including …</b>：现在分词短语作<b>后置定语</b>，修饰 States，相当于定语从句 which include …；用 including 而不用 include，是因为它只是补充说明，不是句子主要动作。<br><b>joined</b>：一般过去时，诉讼在周一已经提起。<br><b>the suit</b>：suit 在这里是「诉讼、官司」（lawsuit 的简写），不是「西装」——这是政治新闻里的高频多义词。",
+      "parse": [
+        {
+          "t": "States including California, New York, Arizona and Massachusetts ",
+          "r": "s"
+        },
+        {
+          "t": "joined ",
+          "r": "v"
+        },
+        {
+          "t": "the suit.",
+          "r": "o"
+        }
+      ]
+    },
+    {
+      "en": "HUD defends the rule, arguing illegal immigrants are taking advantage of the current eligibility requirements.",
+      "zh": "住房和城市发展部则为这条规定辩护，称非法移民正在钻现行资格条件的空子。",
+      "grammar": "<b>主干</b>：HUD（主语）+ defends（谓语）+ the rule（宾语）。<br><b>arguing …</b>：<b>现在分词短语作伴随状语</b>，逻辑主语就是 HUD，相当于 and argues that …；用分词把「辩护」和「给出的理由」压进一句，是新闻英语的典型压缩手法。<br><b>arguing 后面省略了 that</b>：illegal immigrants are taking advantage of … 是宾语从句，用<b>现在进行时</b>表示「眼下正在这么干」。<br><b>take advantage of</b>：固定搭配「利用、占便宜」，在官方表态里带贬义。<br>注意 defends 加 -s：主语 HUD 是单数机构名。",
+      "parse": [
+        {
+          "t": "HUD ",
+          "r": "s"
+        },
+        {
+          "t": "defends ",
+          "r": "v"
+        },
+        {
+          "t": "the rule, ",
+          "r": "o"
+        },
+        {
+          "t": "arguing ",
+          "r": "m"
+        },
+        {
+          "t": "illegal immigrants ",
+          "r": "cs"
+        },
+        {
+          "t": "are taking advantage of ",
+          "r": "cv"
+        },
+        {
+          "t": "the current eligibility requirements.",
+          "r": "co"
+        }
+      ]
+    },
+    {
+      "en": "The rule takes effect on Dec. 14.",
+      "zh": "这条规定将于 12 月 14 日生效。",
+      "grammar": "<b>主干</b>：The rule（主语）+ takes effect（谓语）。<br><b>takes effect</b>：固定搭配「生效」，整体当谓语看，关键在它是法律文本的标准说法，不能换成 is effective on。<br><b>一般现在时表将来</b>：日程、法规、时刻表已定的事，英语习惯用一般现在时，比 will take effect 更显「板上钉钉」。<br><b>on Dec. 14</b>：时间状语，具体到某一天用 on（只有月份或年份才用 in）。",
+      "parse": [
+        {
+          "t": "The rule ",
+          "r": "s"
+        },
+        {
+          "t": "takes effect ",
+          "r": "v"
+        },
+        {
+          "t": "on Dec. 14.",
+          "r": "m"
+        }
+      ]
+    },
+    {
+      "en": "It would require people to verify their citizenship or eligible immigration status to receive federal housing assistance.",
+      "zh": "它将要求人们核实自己的公民身份或合格的移民身份，才能领取联邦住房补助。",
+      "grammar": "<b>主干</b>：It（主语，指上句的 the rule）+ would require（谓语）+ people to verify …（复合宾语）。<br><b>require sb to do sth</b>：<b>不定式作宾语补足语</b>，和 people 一起构成复合宾语；这类动词（ask / tell / force / require）都这么用。<br><b>would</b>：表示规定生效后「将会」产生的要求，语气比 will 委婉，也暗示还没真正落地。<br><b>to receive federal housing assistance</b>：不定式作<b>目的状语</b>，说明核实身份是为了拿到补助。<br><b>their</b> 与前面的 people 呼应：英语里泛指的人用复数 they / their，不用 his。",
+      "parse": [
+        {
+          "t": "It ",
+          "r": "s"
+        },
+        {
+          "t": "would require ",
+          "r": "v"
+        },
+        {
+          "t": "people to verify their citizenship or eligible immigration status ",
+          "r": "o"
+        },
+        {
+          "t": "to receive federal housing assistance.",
+          "r": "m"
+        }
+      ]
+    }
+  ]
+}

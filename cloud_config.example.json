@@ -1,5 +1,0 @@
-{
-  "endpoint": "https://<你的分享域名，如 daily-english-xxxxx.app.workbuddy.host>",
-  "oauthRelayBaseUrl": "https://www.workbuddy.cn/v2/as/genie-baas/oauth",
-  "publishableKey": "wbpk_<appId>_<开通云服务后控制台给出的 key>"
-}

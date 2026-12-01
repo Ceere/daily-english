@@ -1,0 +1,665 @@
+{
+  "title": "加拿大最高法院裁定：魁北克「世俗法」大体合宪，公职人员不得佩戴宗教标志",
+  "date": "2026-11-28",
+  "topic": "政治与政策 Politics & Policy",
+  "source": "AP · 2026-11-27",
+  "phrases": [
+    {
+      "t": "in positions of authority",
+      "phone": "",
+      "senses": [
+        "担任有权力的职位（position of authority 指有管理权、执法权的岗位；这条法律只约束这类人，不是所有公务员）"
+      ]
+    },
+    {
+      "t": "keep the ban in place",
+      "phone": "",
+      "senses": [
+        "让禁令继续有效（keep sth in place 使某项措施维持原状、不取消；in place 不是「在某个地方」）"
+      ]
+    },
+    {
+      "t": "to demonstrate government neutrality",
+      "phone": "",
+      "senses": [
+        "以体现政府的中立（demonstrate 这里是「表明、体现」，不是「示威」；neutrality 指不偏向任何宗教）"
+      ]
+    }
+  ],
+  "keywords": [
+    "upheld",
+    "banning",
+    "authority",
+    "override",
+    "constitutional",
+    "multiculturalism",
+    "neutrality",
+    "identities"
+  ],
+  "glosses": {
+    "upheld": {
+      "phone": "ʌpˈheld",
+      "senses": [
+        "v. 维持（原判）、裁定有效（uphold 的过去式；法院维持某条法律就用 uphold the law）"
+      ],
+      "lemma": "uphold"
+    },
+    "banning": {
+      "phone": "ˈbænɪŋ",
+      "senses": [
+        "v. 禁止（ban 的现在分词；ban sb from doing sth 禁止某人做某事）"
+      ],
+      "lemma": "ban"
+    },
+    "authority": {
+      "phone": "ɔːˈθɒrəti",
+      "senses": [
+        "n. 权力、职权（position of authority 有权力的职位；不是「当局」的那个义项）"
+      ],
+      "lemma": ""
+    },
+    "override": {
+      "phone": "ˌəʊvəˈraɪd",
+      "senses": [
+        "v. 压过、凌驾于（法律用语：用立法权压过宪法赋予的权利）"
+      ],
+      "lemma": ""
+    },
+    "constitutional": {
+      "phone": "ˌkɒnstɪˈtjuːʃənl",
+      "senses": [
+        "adj. 宪法的（constitutional rights 宪法权利；名词是 constitution 宪法）"
+      ],
+      "lemma": ""
+    },
+    "multiculturalism": {
+      "phone": "ˌmʌltiˈkʌltʃərəlɪzəm",
+      "senses": [
+        "n. 多元文化主义（主张不同族裔共存、各自保留文化与宗教）"
+      ],
+      "lemma": ""
+    },
+    "neutrality": {
+      "phone": "njuːˈtræləti",
+      "senses": [
+        "n. 中立（不偏向任何一方；government neutrality 政府在宗教上保持中立）"
+      ],
+      "lemma": ""
+    },
+    "identities": {
+      "phone": "aɪˈdentətiz",
+      "senses": [
+        "n. 身份、特性（identity 的复数；cultural identity 文化身份）"
+      ],
+      "lemma": "identity"
+    },
+    "ruling": {
+      "phone": "ˈruːlɪŋ",
+      "senses": [
+        "n. 裁决、判决（court ruling 法院裁决；此处不是「统治」）"
+      ],
+      "lemma": ""
+    },
+    "affirmed": {
+      "phone": "əˈfɜːmd",
+      "senses": [
+        "v. 确认、认定（affirm 的过去式；法院确认某项权力成立）"
+      ],
+      "lemma": "affirm"
+    },
+    "schoolteachers": {
+      "phone": "ˈskuːltiːtʃəz",
+      "senses": [
+        "n. 中小学教师（schoolteacher 的复数，指公立学校的老师）"
+      ],
+      "lemma": "schoolteacher"
+    },
+    "headscarves": {
+      "phone": "ˈhedskɑːvz",
+      "senses": [
+        "n. 头巾（穆斯林女性遮住头发与颈部，headscarf 的复数）"
+      ],
+      "lemma": "headscarf"
+    },
+    "turbans": {
+      "phone": "ˈtɜːbənz",
+      "senses": [
+        "n. 缠头巾（锡克教男性缠在头上的布巾，turban 的复数）"
+      ],
+      "lemma": "turban"
+    },
+    "skullcaps": {
+      "phone": "ˈskʌlkæps",
+      "senses": [
+        "n. 小圆帽（犹太男性祈祷时戴的浅圆帽，skullcap 的复数）"
+      ],
+      "lemma": "skullcap"
+    },
+    "crosses": {
+      "phone": "ˈkrɒsɪz",
+      "senses": [
+        "n. 十字架（cross 的复数，基督教的标志）"
+      ],
+      "lemma": "cross"
+    },
+    "muslim": {
+      "phone": "ˈmʊzlɪm",
+      "senses": [
+        "adj. 穆斯林的（Muslim headscarves 穆斯林头巾）"
+      ],
+      "lemma": ""
+    },
+    "sikh": {
+      "phone": "siːk",
+      "senses": [
+        "adj. 锡克教的（源自印度旁遮普地区，男性戴缠头巾）"
+      ],
+      "lemma": ""
+    },
+    "jewish": {
+      "phone": "ˈdʒuːɪʃ",
+      "senses": [
+        "adj. 犹太人的、犹太教的（Jewish skullcaps 犹太小圆帽）"
+      ],
+      "lemma": ""
+    },
+    "christian": {
+      "phone": "ˈkrɪstʃən",
+      "senses": [
+        "adj. 基督教的（Christian crosses 基督教十字架）"
+      ],
+      "lemma": ""
+    },
+    "quebec": {
+      "phone": "kəˈbek",
+      "senses": [
+        "n. 魁北克（加拿大东部法语省份，世俗法争议的中心）"
+      ],
+      "lemma": ""
+    },
+    "quebec's": {
+      "phone": "kəˈbeks",
+      "senses": [
+        "n. 魁北克的（Quebec 加所有格 -'s）"
+      ],
+      "lemma": ""
+    },
+    "canada": {
+      "phone": "ˈkænədə",
+      "senses": [
+        "n. 加拿大（北美国家，官方推行多元文化政策）"
+      ],
+      "lemma": ""
+    },
+    "canada's": {
+      "phone": "ˈkænədəz",
+      "senses": [
+        "n. 加拿大的（Canada 加所有格 -'s）"
+      ],
+      "lemma": ""
+    },
+    "supreme": {
+      "phone": "suːˈpriːm",
+      "senses": [
+        "adj. 最高的（Supreme Court 最高法院，全国最高审判机关）"
+      ],
+      "lemma": ""
+    },
+    "court": {
+      "phone": "kɔːt",
+      "senses": [
+        "n. 法院、法庭（Supreme Court 最高法院）"
+      ],
+      "lemma": ""
+    },
+    "bill": {
+      "phone": "bɪl",
+      "senses": [
+        "n. 法案（Bill 21 即「第 21 号法案」；此处不是「账单」）"
+      ],
+      "lemma": ""
+    },
+    "bans": {
+      "phone": "bænz",
+      "senses": [
+        "v. 禁止（ban 的第三人称单数）"
+      ],
+      "lemma": "ban"
+    },
+    "ban": {
+      "phone": "bæn",
+      "senses": [
+        "n. 禁令（a ban on sth 对某事的禁令）"
+      ],
+      "lemma": ""
+    },
+    "covered": {
+      "phone": "ˈkʌvəd",
+      "senses": [
+        "v. 适用于、涵盖（workers covered by it 受该法约束的员工，不是「覆盖」实物）"
+      ],
+      "lemma": "cover"
+    },
+    "officials": {
+      "phone": "əˈfɪʃlz",
+      "senses": [
+        "n. 官员、公职人员（public officials 公职人员）"
+      ],
+      "lemma": "official"
+    },
+    "supporters": {
+      "phone": "səˈpɔːtəz",
+      "senses": [
+        "n. 支持者（supporter 的复数）"
+      ],
+      "lemma": "supporter"
+    },
+    "demonstrate": {
+      "phone": "ˈdemənstreɪt",
+      "senses": [
+        "v. 表明、体现（此处不是「示威游行」）"
+      ],
+      "lemma": ""
+    },
+    "embraced": {
+      "phone": "ɪmˈbreɪst",
+      "senses": [
+        "v. 欣然接受、奉行（embrace a policy 采纳某项政策，比 accept 更主动）"
+      ],
+      "lemma": "embrace"
+    },
+    "encouraging": {
+      "phone": "ɪnˈkʌrɪdʒɪŋ",
+      "senses": [
+        "v. 鼓励（encourage 的现在分词；encourage sb to do sth）"
+      ],
+      "lemma": "encourage"
+    },
+    "retain": {
+      "phone": "rɪˈteɪn",
+      "senses": [
+        "v. 保留、保持（retain one's identity 保留自己的特性）"
+      ],
+      "lemma": ""
+    },
+    "known": {
+      "phone": "nəʊn",
+      "senses": [
+        "v. 被称为（be known as 被称作；know 的过去分词）"
+      ],
+      "lemma": "know"
+    },
+    "including": {
+      "phone": "ɪnˈkluːdɪŋ",
+      "senses": [
+        "prep. 包括（后面直接跟名词，不用 and so on）"
+      ],
+      "lemma": ""
+    },
+    "positions": {
+      "phone": "pəˈzɪʃnz",
+      "senses": [
+        "n. 职位（position 的复数；不是「位置」）"
+      ],
+      "lemma": "position"
+    },
+    "employees": {
+      "phone": "ɪmˈplɔɪiːz",
+      "senses": [
+        "n. 雇员、员工（employee 的复数）"
+      ],
+      "lemma": "employee"
+    },
+    "officers": {
+      "phone": "ˈɒfɪsəz",
+      "senses": [
+        "n. 警官、官员（police officers 警察）"
+      ],
+      "lemma": "officer"
+    },
+    "wearing": {
+      "phone": "ˈweərɪŋ",
+      "senses": [
+        "v. 佩戴、穿着（wear 的现在分词）"
+      ],
+      "lemma": "wear"
+    },
+    "place": {
+      "phone": "pleɪs",
+      "senses": [
+        "n. 原处、有效状态（in place 到位、仍然有效）"
+      ],
+      "lemma": ""
+    },
+    "symbols": {
+      "phone": "ˈsɪmblz",
+      "senses": [
+        "n. 标志、象征（symbol 的复数）"
+      ],
+      "lemma": "symbol"
+    },
+    "religious": {
+      "phone": "rɪˈlɪdʒəs",
+      "senses": [
+        "adj. 宗教的（religious symbols 宗教标志）"
+      ],
+      "lemma": ""
+    },
+    "workers": {
+      "phone": "ˈwɜːkəz",
+      "senses": [
+        "n. 工作人员、劳动者（worker 的复数）"
+      ],
+      "lemma": "worker"
+    },
+    "rights": {
+      "phone": "raɪts",
+      "senses": [
+        "n. 权利（right 的复数；constitutional rights 宪法权利）"
+      ],
+      "lemma": "right"
+    },
+    "power": {
+      "phone": "ˈpaʊə",
+      "senses": [
+        "n. 权力（the power to do sth 做某事的权力）"
+      ],
+      "lemma": ""
+    },
+    "government": {
+      "phone": "ˈɡʌvənmənt",
+      "senses": [
+        "n. 政府（此处指省政府这一级）"
+      ],
+      "lemma": ""
+    },
+    "cultural": {
+      "phone": "ˈkʌltʃərəl",
+      "senses": [
+        "adj. 文化的（cultural identity 文化身份）"
+      ],
+      "lemma": ""
+    },
+    "public": {
+      "phone": "ˈpʌblɪk",
+      "senses": [
+        "adj. 公共的、公立的（public employees 公职人员）"
+      ],
+      "lemma": ""
+    },
+    "friday": {
+      "phone": "ˈfraɪdeɪ",
+      "senses": [
+        "n. 星期五（判决作出的日子）"
+      ],
+      "lemma": ""
+    },
+    "law": {
+      "phone": "lɔː",
+      "senses": [
+        "n. 法律（此处指魁北克这部省法）"
+      ],
+      "lemma": ""
+    }
+  },
+  "sentences": [
+    {
+      "en": "Canada's Supreme Court on Friday upheld most of a Quebec law banning public schoolteachers, police officers and other public employees in positions of authority from wearing religious symbols at work.",
+      "zh": "加拿大最高法院周五裁定，魁北克省一部法律的大部分内容有效——该法禁止公立学校教师、警察以及其他担任有权职位的公职人员在工作时佩戴宗教标志。",
+      "grammar": "<b>主干</b>：Canada's Supreme Court（主语）+ upheld（谓语）+ most of a Quebec law（宾语）。<br><b>on Friday</b>：时间状语夹在主语和谓语之间，是新闻英语为了强调时间常用的位置，正常语序可放在句末。<br><b>upheld</b>：uphold 的过去式（uphold–upheld–upheld），意思是「维持原判、裁定有效」，法院支持某条法律就用它；用一般过去时，因为判决是周五这天作出的。<br><b>banning …</b>：<b>现在分词短语作后置定语</b>，修饰 a Quebec law，相当于 which bans …；分词前没有逗号，说明是限制性定语，指明「就是那部禁止……的法律」。<br><b>in positions of authority</b>：介词短语后置修饰 employees，划定适用对象——只约束担任有权职位的人，不是所有公务员。<br><b>ban sb from doing sth</b>：固定搭配「禁止某人做某事」，from 后面接动名词 wearing。",
+      "parse": [
+        {
+          "t": "Canada's Supreme Court ",
+          "r": "s",
+          "g": 0
+        },
+        {
+          "t": "on Friday ",
+          "r": "m",
+          "g": 1
+        },
+        {
+          "t": "upheld ",
+          "r": "v",
+          "g": 2
+        },
+        {
+          "t": "most of a Quebec law ",
+          "r": "o",
+          "g": 3
+        },
+        {
+          "t": "banning ",
+          "r": "m",
+          "g": 4
+        },
+        {
+          "t": "public schoolteachers, ",
+          "r": "m",
+          "g": 4
+        },
+        {
+          "t": "police officers ",
+          "r": "m",
+          "g": 4
+        },
+        {
+          "t": "and other public employees ",
+          "r": "m",
+          "g": 4
+        },
+        {
+          "t": "in positions of authority ",
+          "r": "m",
+          "g": 5
+        },
+        {
+          "t": "from wearing religious symbols ",
+          "r": "m",
+          "g": 6
+        },
+        {
+          "t": "at work.",
+          "r": "m",
+          "g": 7
+        }
+      ]
+    },
+    {
+      "en": "The ruling affirmed Quebec's power to override certain constitutional rights to keep the ban in place.",
+      "zh": "这一裁决确认了魁北克省有权压过某些宪法权利，以让这条禁令继续有效。",
+      "grammar": "<b>主干</b>：The ruling（主语）+ affirmed（谓语）+ Quebec's power（宾语）。<br><b>to override certain constitutional rights</b>：<b>不定式作定语</b>，修饰 power，说明是「什么样的权力」；override 在这里是法律用语「压过、凌驾于」，指用立法权力压过宪法保障的权利。<br><b>to keep the ban in place</b>：<b>不定式作目的状语</b>，说明行使这种权力的目的——让禁令继续生效。<br><b>in place</b>：固定短语「到位、仍然有效」，keep sth in place 就是「让某项规定维持不取消」。<br><b>affirmed</b>：一般过去时，与上一句的 upheld 并列，同指周五这份判决。",
+      "parse": [
+        {
+          "t": "The ruling ",
+          "r": "s",
+          "g": 0
+        },
+        {
+          "t": "affirmed ",
+          "r": "v",
+          "g": 1
+        },
+        {
+          "t": "Quebec's power ",
+          "r": "o",
+          "g": 2
+        },
+        {
+          "t": "to override ",
+          "r": "m",
+          "g": 3
+        },
+        {
+          "t": "certain constitutional rights ",
+          "r": "m",
+          "g": 3
+        },
+        {
+          "t": "to keep the ban ",
+          "r": "m",
+          "g": 4
+        },
+        {
+          "t": "in place.",
+          "r": "m",
+          "g": 4
+        }
+      ]
+    },
+    {
+      "en": "The 2019 law, known as Bill 21, bans religious symbols — including Muslim headscarves, Sikh turbans, Jewish skullcaps and Christian crosses — for workers covered by it.",
+      "zh": "这部 2019 年通过、被称为「第 21 号法案」的法律禁止受其约束的员工佩戴宗教标志，包括穆斯林头巾、锡克教缠头巾、犹太教小圆帽和基督教十字架。",
+      "grammar": "<b>主干</b>：The 2019 law（主语）+ bans（谓语）+ religious symbols（宾语）。<br><b>known as Bill 21</b>：<b>过去分词短语作定语</b>，用两个逗号隔开插在主语后面，属插入式补充说明，相当于 which is known as Bill 21；Bill 21 即「第 21 号法案」。<br><b>— including … —</b>：破折号中间是补充举例，including 是介词，后面直接跟一串名词，不用 and so on。<br><b>for workers covered by it</b>：介词短语作状语，限定这条禁令的适用范围；covered by it 是<b>过去分词短语作后置定语</b>，it 指 the law。<br><b>bans</b> 加 -s：主语 the law 是单数第三人称。",
+      "parse": [
+        {
+          "t": "The 2019 law, ",
+          "r": "s",
+          "g": 0
+        },
+        {
+          "t": "known as ",
+          "r": "m",
+          "g": 1
+        },
+        {
+          "t": "Bill 21, ",
+          "r": "p",
+          "g": 2
+        },
+        {
+          "t": "bans ",
+          "r": "v",
+          "g": 3
+        },
+        {
+          "t": "religious symbols ",
+          "r": "o",
+          "g": 4
+        },
+        {
+          "t": "— including ",
+          "r": "m",
+          "g": 5
+        },
+        {
+          "t": "Muslim headscarves, ",
+          "r": "m",
+          "g": 5
+        },
+        {
+          "t": "Sikh turbans, ",
+          "r": "m",
+          "g": 5
+        },
+        {
+          "t": "Jewish skullcaps ",
+          "r": "m",
+          "g": 5
+        },
+        {
+          "t": "and Christian crosses — ",
+          "r": "m",
+          "g": 5
+        },
+        {
+          "t": "for workers ",
+          "r": "m",
+          "g": 6
+        },
+        {
+          "t": "covered by it.",
+          "r": "m",
+          "g": 6
+        }
+      ]
+    },
+    {
+      "en": "Canada has long embraced multiculturalism, encouraging people to retain their cultural and religious identities.",
+      "zh": "加拿大长期以来奉行多元文化主义，鼓励人们保留自己的文化与宗教身份。",
+      "grammar": "<b>主干</b>：Canada（主语）+ has long embraced（谓语）+ multiculturalism（宾语）。<br><b>has long embraced</b>：<b>现在完成时</b>（has + 过去分词），long 作状语插在中间；这里用现在完成时表示「从过去一直延续到现在的传统」，比一般过去时更能体现延续性。<br><b>encouraging …</b>：<b>现在分词短语作伴随状语</b>，逻辑主语是 Canada，相当于 and it encourages …；用分词把「做法」和「它带来的结果」压进一句，是新闻英语的典型压缩。<br><b>encourage sb to do sth</b>：鼓励某人做某事，to retain 是<b>不定式作宾语补足语</b>。<br><b>their</b> 回指 people：英语里泛指的人用复数，代词也用 their，不用 his。",
+      "parse": [
+        {
+          "t": "Canada ",
+          "r": "s",
+          "g": 0
+        },
+        {
+          "t": "has long embraced ",
+          "r": "v",
+          "g": 1
+        },
+        {
+          "t": "multiculturalism, ",
+          "r": "o",
+          "g": 2
+        },
+        {
+          "t": "encouraging ",
+          "r": "m",
+          "g": 3
+        },
+        {
+          "t": "people ",
+          "r": "o",
+          "g": 4
+        },
+        {
+          "t": "to retain ",
+          "r": "m",
+          "g": 5
+        },
+        {
+          "t": "their cultural and religious identities.",
+          "r": "o",
+          "g": 6
+        }
+      ]
+    },
+    {
+      "en": "Supporters of Quebec's ban say public officials should avoid wearing religious symbols to demonstrate government neutrality.",
+      "zh": "支持魁北克这条禁令的人说，公职人员不应佩戴宗教标志，以体现政府的中立。",
+      "grammar": "<b>主干</b>：Supporters of Quebec's ban（主语）+ say（谓语）+ 宾语从句。<br><b>宾语从句</b>：public officials should avoid wearing religious symbols，<b>连接词 that 被省略</b>；从句里自有一套主谓——public officials（从主）+ should avoid（从谓），读者靠语序判断从句从 public 开始。<br><b>should</b>：情态动词，表示「理应」，是支持者主张的规范，不是已经发生的事实。<br><b>avoid doing sth</b>：避免做某事，avoid 后面只能接动名词，不能接不定式。<br><b>to demonstrate government neutrality</b>：不定式作<b>目的状语</b>，说明「为什么要避免佩戴」——为了体现政府不偏向任何宗教。",
+      "parse": [
+        {
+          "t": "Supporters of Quebec's ban ",
+          "r": "s",
+          "g": 0
+        },
+        {
+          "t": "say ",
+          "r": "v",
+          "g": 1
+        },
+        {
+          "t": "public officials ",
+          "r": "cs",
+          "g": 2
+        },
+        {
+          "t": "should avoid ",
+          "r": "cv",
+          "g": 3
+        },
+        {
+          "t": "wearing religious symbols ",
+          "r": "co",
+          "g": 4
+        },
+        {
+          "t": "to demonstrate ",
+          "r": "m",
+          "g": 5
+        },
+        {
+          "t": "government neutrality.",
+          "r": "o",
+          "g": 6
+        }
+      ],
+      "audio": {
+        "us": "audio/2026-11-28/4f6f37b7c881.mp3"
+      }
+    }
+  ]
+}

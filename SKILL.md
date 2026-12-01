@@ -6,39 +6,33 @@ agent_created: true
 
 # 每日英文阅读页
 
-把一篇真实英文报道做成一个**可交互阅读页**：句子按成分切块、点词出释义并发音、生词可收藏、每期覆盖同一个链接。适合每天一条、长期积累的英语精读。
+把一篇真实英文报道做成一个**可交互阅读页**：句子按成分切块、点词出释义并发音、生词可收藏、每期覆盖同一个链接。
 
-产出三样东西：`lessons/<日期>.json`（课程数据）、`site/index.html`（页面）、以及发布后的固定分享链接。
+产出三样东西：`lessons/<日期>.json`（课程数据）、`site/index.html`（页面）、以及覆盖发布后的固定分享链接。
 
-## 目录约定
+## 这是自用实例
 
-技能目录只放代码与模板；**项目目录**放内容与产物，两者分开，同一个技能可服务多个项目。
+本仓库既是技能也是项目：`lessons/`、`history.md`、`cloud_config.json` 都在仓库根目录，**任何一台电脑 clone 下来直接在同一目录执行即可**，不要新建项目目录、不要新建应用、不要重建云表。
 
 ```
-<skill>/                              技能本身（只读）
-├── SKILL.md
-├── SPEC.md                           内容规范与格式的唯一依据
-├── scripts/build_page.py             构建页面
-├── scripts/fix_audio.py              补语音
-├── scripts/make_msg.py               生成企业微信消息
-├── assets/template.html              页面模板（改样式改这里）
-├── references/cloud-setup.md         云服务与生词本建表
-└── examples/2026-12-01.json          完整样例，写 JSON 前先看它
-
-<project>/                            项目目录（用户自建，--project 指向它）
-├── lessons/YYYY-MM-DD.json
-├── site/                             发布目录，始终同一个，链接才固定
-├── history.md                        已发记录（幂等判断用）
-├── archive/                          历史留档
-├── cloud_config.json                 云服务配置（生词本用，不入库）
-└── dict_cache.json                   词典缓存（自动生成）
+<仓库根>/                       工作目录，也是 --project
+├── SKILL.md                    本文件，执行前先读
+├── SPEC.md                     内容规范与格式的唯一依据
+├── README.md                   固定链接、发布参数、生词总表
+├── scripts/build_page.py       构建页面（含自检）
+├── scripts/fix_audio.py        补语音
+├── scripts/make_msg.py         生成企业微信消息
+├── scripts/export_words.py     云端生词本 → README 生词总表 + 快照
+├── assets/template.html        页面模板
+├── lessons/YYYY-MM-DD.json     每期课程，全部历史；往期列表由此生成
+├── history.md                  已发记录，幂等判断用
+├── site/                       发布目录，始终同一个，链接才固定
+├── archive/                    历史留档
+├── cloud_config.json           云服务配置（已入库，生词本靠它）
+└── words_snapshot.json         生词本离线快照
 ```
 
-## 首次准备（每个项目只做一次）
-
-1. 建项目目录与子目录：`mkdir -p lessons site archive`，把 `history.md` 建好（表头两行即可）。
-2. 开通云服务并建三张表，产出 `cloud_config.json` —— 见 `references/cloud-setup.md`。**生词本是云端的**，没有这一步，点收藏会提示「离线状态，收藏需要联网」，其余功能正常。
-3. 发布一次：`workbuddy_sites_deploy`，目录指向 `<project>/site`，`language=static`，记下返回的分享链接——之后每天覆盖同一个 app，链接不变。
+**为什么换电脑不用配置**：生词本在云端 `word_book` 表，页面里 `device_id` 固定为 `daily-english-reader-owner`，配置读 `cloud_config.json`，三者都随仓库走 → 同一本生词本；往期由 `lessons/` 扫描生成 → 同一份历史；发布固定到同一个 `appId` → 同一个链接。
 
 ## 每日流程
 
@@ -46,7 +40,7 @@ agent_created: true
 
 ### 0. 幂等检查（最重要）
 
-读 `history.md`。**已有一行日期等于今天** → 今天这期早已发布，立刻结束，只回一句「今日已推送，跳过」，不要重新生成、不要重复发布、不要重复推送、也不要改 `history.md`。
+读 `history.md`。**已有一行日期等于今天** → 今天这期早已发布，立刻结束，只回一句「今日已推送，跳过」，不要重新生成、不要重新发布、不要重复推送、也不要改 `history.md`。
 
 只有今天没有记录时才继续。
 
@@ -64,7 +58,7 @@ agent_created: true
 
 ### 3. 写课程 JSON
 
-写到 `<project>/lessons/<今天日期>.json`，字段含义见 `SPEC.md` 第二节，先照 `examples/2026-12-01.json` 的结构抄。
+写到 `lessons/<今天日期>.json`，字段含义见 `SPEC.md` 第二节，结构参照 `lessons/` 里任意一期（最近一期即最新版式）。
 
 最容易返工的是 `parse`（成分标注），规则见 `SPEC.md` 第三节，要点：
 
@@ -72,11 +66,12 @@ agent_created: true
 - 一块是「一口气念得完的意群」（2–6 词）；引导词、并列名词、连词各自成块。
 - 从句整块标 `c` 是错的：`c` 只装 `that/when/as/which` 这类引导词，从句内部拆 `cs/cv/co`（表语从句 `cp`）。
 - `and/but/or/yet/nor` 一律单独成块标 `cc`，不要并进主语或谓语块。
+- 直接引语里若有第二套主谓（如 `OCBC analysts said`），单独再标 `s`/`v`。
 
 ### 4. 构建并验收
 
 ```bash
-python scripts/build_page.py lessons/<日期>.json --project .
+python scripts/build_page.py lessons/<日期>.json
 ```
 
 必须同时满足：
@@ -91,25 +86,31 @@ python scripts/build_page.py lessons/<日期>.json --project .
 语音若报 `失败 N`：
 
 ```bash
-python scripts/fix_audio.py --date <日期> --project .
-python scripts/build_page.py lessons/<日期>.json --project .   # 再 build 一次固化
+python scripts/fix_audio.py --date <日期>
+python scripts/build_page.py lessons/<日期>.json   # 再 build 一次固化
 ```
 
 ### 5. 发布
 
-用 `workbuddy_sites_deploy` 发布 `<project>/site`：
+用 `workbuddy_sites_deploy` 发布 `<仓库根>/site`，**参数固定，不得改动**：
 
-- `language=static`、`entryHtml=index.html`；
-- `appId` 传该应用已有的 ID（第一次发布时记下来），**每天覆盖同一个应用，链接不变**；
-- `appName`、`domainPrefix` 与首次保持一致；
-- 用户明确要求每天更新到同一链接时才传 `userAskedToPublish: true`。
+| 参数 | 值 |
+|---|---|
+| `appId` | `wbapp_9BlMpH2mlFbTs8Uwq9QBH0` |
+| `appName` | `每日英文短文` |
+| `domainPrefix` | `daily-english-reader` |
+| `language` | `static` |
+| `entryHtml` | `index.html` |
+| `userAskedToPublish` | `true` |
 
-### 6. 推送企业微信（可选，用户要求时做）
+发布成功返回的分享链接永远复用同一个，不要新建应用（新建会换链接、丢往期）。
+
+### 6. 推送企业微信（用户要求时做）
 
 ```bash
 wecom-cli identity whoami          # 取授权真人 ID（wo 开头），只取 ID 本身
 python scripts/make_msg.py --lesson lessons/<日期>.json \
-    --link "<分享链接>" --chat-id "<授权人 ID>" --project .
+    --link "<分享链接>" --chat-id "<授权人 ID>"
 wecom-cli message aibot send --json "$(cat msg.json)"
 ```
 
@@ -117,8 +118,9 @@ wecom-cli message aibot send --json "$(cat msg.json)"
 
 ### 7. 收尾
 
-- 往 `<project>/history.md` 追加一行：`| 日期 | 主题 | 来源 | 标题 |`；
-- `cp lessons/<日期>.json archive/<日期>.json`、`cp site/index.html archive/<日期>.html`。
+- 往 `history.md` 追加一行：`| 日期 | 主题 | 来源 | 标题 |`；
+- `cp lessons/<日期>.json archive/<日期>.json`、`cp site/index.html archive/<日期>.html`；
+- `python scripts/export_words.py` —— 把云端生词本刷进 README 的生词总表与 `words_snapshot.json`（用户可能在页面上新收藏了词）。
 
 **推送失败时不要写 history**，留白才能让兜底任务重跑时认出「今天没发」。
 
@@ -130,6 +132,7 @@ wecom-cli message aibot send --json "$(cat msg.json)"
 | 某句语音反复 `NoAudioReceived` | 跑 `fix_audio.py` 换声线（Andrew→Ava→Brian→Guy），成功后重 build |
 | 词数超区间 | 先挪起止点切出另一段连续原文；仍超就整句省枝节；最后才压缩改写并在 `source` 末尾标 `(adapted)` |
 | 页面某句没有彩色标签 | 该句 parse 拼接与 `en` 对不上，按字符逐个比对空格与标点 |
+| `export_words.py` 拉取失败 | 不影响发布，跳过即可；README 生词总表保持上次快照 |
 
 ## 改版式
 
@@ -140,3 +143,4 @@ wecom-cli message aibot send --json "$(cat msg.json)"
 - `U.S.` 会被分词成 `u` + `s`；带重音字母的词（`El Niño`）会被拆成 `ni` + `o`，词典返回「镍／字母 O」这类噪音——选段时尽量避开。
 - `Manhattan's`、`parade's` 这类所有格各算一个词，也要写 glosses。
 - `lessons` 表只授 INSERT，同一天改了内容以页面内置数据为准，重新 build + 发布即可生效。
+- 生词本写的是同一个 `device_id`，所以页面上的收藏不要清、`OWNER_ID` 不要改——改了等于换一本生词本，历史收藏就读不出来了。

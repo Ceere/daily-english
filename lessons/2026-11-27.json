@@ -1,0 +1,441 @@
+{
+  "title": "感恩节撞上风暴：梅西百年游行首次延期，东西两岸交通受阻",
+  "date": "2026-11-27",
+  "topic": "日常新闻 Daily News",
+  "source": "The Independent · 2026-11-26",
+  "phrases": [
+    {
+      "t": "in an abundance of caution",
+      "phone": "",
+      "senses": [
+        "出于万分谨慎（官方声明里的固定说法，意思是「并不是非这样不可，但我们宁可小心」；abundance 本义「大量」，这里夸张地表示「谨慎到极点」）"
+      ]
+    },
+    {
+      "t": "for much of the U.S.",
+      "phone": "",
+      "senses": [
+        "对美国大部分地区来说（for 在这里表示范围，不是「为了」；much of + 地区 = 「……的大部分」）"
+      ]
+    }
+  ],
+  "keywords": [
+    "foul",
+    "disrupted",
+    "iconic",
+    "abundance",
+    "caution",
+    "massive",
+    "fare",
+    "wind-swept"
+  ],
+  "glosses": {
+    "foul": {
+      "phone": "faʊl",
+      "senses": [
+        "adj. 恶劣的、糟糕的（foul weather 恶劣天气，天气预报和新闻里的固定搭配；不要和 fowl「家禽」混）"
+      ],
+      "lemma": ""
+    },
+    "disrupted": {
+      "phone": "dɪsˈrʌptɪd",
+      "senses": [
+        "v. 打乱、中断（disrupt 的过去分词；disrupt travel / disrupt plans 打乱出行、打乱计划）"
+      ],
+      "lemma": "disrupt"
+    },
+    "iconic": {
+      "phone": "aɪˈkɒnɪk",
+      "senses": [
+        "adj. 标志性的、深入人心的（指一个事物成了某地或某时代的象征，如梅西游行之于纽约）"
+      ],
+      "lemma": ""
+    },
+    "abundance": {
+      "phone": "əˈbʌndəns",
+      "senses": [
+        "n. 大量、丰富（an abundance of sth 大量的……；in an abundance of caution 出于万分谨慎）"
+      ],
+      "lemma": ""
+    },
+    "caution": {
+      "phone": "ˈkɔːʃn",
+      "senses": [
+        "n. 谨慎、小心（with caution 小心地；官方说「出于谨慎」时常用这个词给自己留余地）"
+      ],
+      "lemma": ""
+    },
+    "massive": {
+      "phone": "ˈmæsɪv",
+      "senses": [
+        "adj. 巨大的、笨重的（比 big 大得多，常形容体量惊人的物体，如游行里的巨型气球）"
+      ],
+      "lemma": ""
+    },
+    "fare": {
+      "phone": "feə(r)",
+      "senses": [
+        "v. 进展、表现（how sth fares = 某事结果如何；这里是动词，不是名词「车费」，是本文最容易看错的词）"
+      ],
+      "lemma": ""
+    },
+    "wind-swept": {
+      "phone": "ˈwɪndswept",
+      "senses": [
+        "adj. 被风扫过的、迎风的（复合形容词，wind + swept「扫」的过去分词；形容空旷多风的地方）"
+      ],
+      "lemma": ""
+    },
+    "u": {
+      "phone": "juː",
+      "senses": [
+        "U.S. 的首字母 U（U.S. = United States 美国；文中 the U.S. 指美国）"
+      ],
+      "lemma": ""
+    },
+    "s": {
+      "phone": "es",
+      "senses": [
+        "U.S. 的第二个字母 S（U.S. 读作 /ˌjuː ˈes/，两个字母分开念）"
+      ],
+      "lemma": ""
+    },
+    "macy's": {
+      "phone": "ˈmeɪsiz",
+      "senses": [
+        "n. 梅西百货（美国老牌连锁百货公司；每年感恩节在纽约办巨型气球游行，本文说它把第 100 届游行推迟到周六）"
+      ],
+      "lemma": ""
+    },
+    "thanksgiving": {
+      "phone": "ˈθæŋksɡɪvɪŋ",
+      "senses": [
+        "n. 感恩节（美国 11 月第四个星期四，全家团聚吃火鸡，是一年中出行最忙的几天之一）"
+      ],
+      "lemma": ""
+    },
+    "manhattan": {
+      "phone": "mænˈhætn",
+      "senses": [
+        "n. 曼哈顿（纽约市的核心区，摩天大楼密集，游行就在这里的街道上走）"
+      ],
+      "lemma": ""
+    },
+    "manhattan's": {
+      "phone": "mænˈhætnz",
+      "senses": [
+        "曼哈顿的（Manhattan 加所有格 's；Manhattan's skyscrapers 曼哈顿的摩天大楼）"
+      ],
+      "lemma": ""
+    },
+    "parade's": {
+      "phone": "pəˈreɪdz",
+      "senses": [
+        "游行的（parade 加所有格 's；the parade's balloons 游行队伍的那些气球）"
+      ],
+      "lemma": ""
+    },
+    "emergency": {
+      "phone": "ɪˈmɜːdʒənsi",
+      "senses": [
+        "n. 紧急状态、突发事件（declare a state of emergency 宣布进入紧急状态，灾害新闻高频搭配）"
+      ],
+      "lemma": ""
+    },
+    "gov": {
+      "phone": "ˈɡʌvənə(r)",
+      "senses": [
+        "n. 州长（Governor 的缩写，新闻标题和正文里常用 Gov. + 人名，如 Gov. Mikie Sherrill）"
+      ],
+      "lemma": "governor"
+    },
+    "mikie": {
+      "phone": "ˈmɪki",
+      "senses": [
+        "n. 米基（女子名，本文指新泽西州州长 Mikie Sherrill）"
+      ],
+      "lemma": ""
+    },
+    "sherrill": {
+      "phone": "ˈʃerɪl",
+      "senses": [
+        "n. 谢里尔（姓氏；Mikie Sherrill 是新泽西州州长，周三晚宣布全州进入紧急状态）"
+      ],
+      "lemma": ""
+    },
+    "jersey": {
+      "phone": "ˈdʒɜːzi",
+      "senses": [
+        "n. 新泽西州（New Jersey，美国东岸州，缩写 NJ；注意 jersey 小写还有「针织衫」之意）"
+      ],
+      "lemma": ""
+    }
+  },
+  "sentences": [
+    {
+      "en": "Foul weather has disrupted Thanksgiving Day for much of the U.S., with air travel disrupted, warnings issued for those on the roads, and the iconic Macy's parade postponed.",
+      "zh": "恶劣天气打乱了美国大部分地区的感恩节：航班受阻，上路的人收到预警，标志性的梅西大游行也被迫推迟。",
+      "grammar": "<b>主干</b>：Foul weather（主语）+ has disrupted（谓语）+ Thanksgiving Day（宾语）。<br><b>has disrupted</b>：<b>现在完成时</b>——事情就发生在今天（感恩节），但影响还在眼前；新闻导语常用它把「刚发生的事」直接挂到「现在」。（同句里第二个 disrupted 是过去分词，别混。）<br><b>for much of the U.S.</b>：for 在这里表示<b>范围</b>，「对美国大部分地区来说」，不是「为了」。<br><b>with air travel disrupted, warnings issued …, and the iconic Macy's parade postponed</b>：<b>with 复合结构</b>（with + 名词 + 过去分词）作<b>伴随状语</b>，一口气并列三组「名词 + 过去分词」；disrupted / issued / postponed 都是过去分词，与前面的名词是<b>被动</b>关系（航班「被」打乱、预警「被」发出、游行「被」推迟），所以不能用 -ing。<br><b>the iconic Macy's parade</b>：iconic「标志性的」，指纽约每年感恩节的巨型气球游行，今年是第 100 届。",
+      "parse": [
+        {
+          "t": "Foul weather ",
+          "r": "s",
+          "g": 0
+        },
+        {
+          "t": "has disrupted ",
+          "r": "v",
+          "g": 1
+        },
+        {
+          "t": "Thanksgiving Day ",
+          "r": "o",
+          "g": 2
+        },
+        {
+          "t": "for ",
+          "r": "m",
+          "g": 3
+        },
+        {
+          "t": "much of the U.S., ",
+          "r": "m",
+          "g": 3
+        },
+        {
+          "t": "with ",
+          "r": "m",
+          "g": 4
+        },
+        {
+          "t": "air travel ",
+          "r": "m",
+          "g": 4
+        },
+        {
+          "t": "disrupted, ",
+          "r": "m",
+          "g": 4
+        },
+        {
+          "t": "warnings ",
+          "r": "m",
+          "g": 5
+        },
+        {
+          "t": "issued ",
+          "r": "m",
+          "g": 5
+        },
+        {
+          "t": "for those on the roads, ",
+          "r": "m",
+          "g": 5
+        },
+        {
+          "t": "and ",
+          "r": "m",
+          "g": 6
+        },
+        {
+          "t": "the iconic Macy's parade ",
+          "r": "m",
+          "g": 6
+        },
+        {
+          "t": "postponed.",
+          "r": "m",
+          "g": 6
+        }
+      ]
+    },
+    {
+      "en": "Macy's said in a statement that it was postponing the event until Saturday in an abundance of caution after consulting with city officials.",
+      "zh": "梅西百货在一份声明中表示，出于万分谨慎，他们在与市政府商议之后，决定把这场活动推迟到周六。",
+      "grammar": "<b>主干</b>：Macy's（主语）+ said（谓语）+ 宾语从句（that …）。<br><b>that it was postponing …</b>：<b>宾语从句</b>作 said 的宾语，that 只起引导作用、不充当成分；从句里 it 是从主，was postponing 是从谓。<br><b>was postponing</b>：<b>过去进行时</b>，这里表示「当时已经定下来、即将执行」的安排，语气比一般过去时 postponed 更强调「正在推进这个动作」，是新闻转述决定的常见用法。<br><b>until Saturday</b>：until 表示「一直到……为止」，postpone until Saturday = 推迟到周六举行。<br><b>in an abundance of caution</b>：固定说法「出于万分谨慎」，官方声明用它表示「并非非改不可，但我们宁可小心」。<br><b>after consulting with city officials</b>：after 是<b>介词</b>，后面跟<b>动名词</b> consulting（不是 consulted）；consult with sb = 与某人商议。",
+      "parse": [
+        {
+          "t": "Macy's ",
+          "r": "s",
+          "g": 0
+        },
+        {
+          "t": "said ",
+          "r": "v",
+          "g": 1
+        },
+        {
+          "t": "in a statement ",
+          "r": "m",
+          "g": 2
+        },
+        {
+          "t": "that ",
+          "r": "c",
+          "g": 3
+        },
+        {
+          "t": "it ",
+          "r": "cs",
+          "g": 4
+        },
+        {
+          "t": "was postponing ",
+          "r": "cv",
+          "g": 5
+        },
+        {
+          "t": "the event ",
+          "r": "co",
+          "g": 6
+        },
+        {
+          "t": "until Saturday ",
+          "r": "m",
+          "g": 7
+        },
+        {
+          "t": "in an abundance of caution ",
+          "r": "m",
+          "g": 8
+        },
+        {
+          "t": "after ",
+          "r": "m",
+          "g": 9
+        },
+        {
+          "t": "consulting ",
+          "r": "m",
+          "g": 9
+        },
+        {
+          "t": "with city officials.",
+          "r": "m",
+          "g": 9
+        }
+      ]
+    },
+    {
+      "en": "The strengthening storm had raised worries about how the annual parade's massive balloons would fare in the wind-swept canyons between Manhattan's skyscrapers.",
+      "zh": "这场不断增强的风暴让人担心：在曼哈顿摩天大楼之间那些被风贯穿的「峡谷」里，游行队伍那些巨型气球会变成什么样。",
+      "grammar": "<b>主干</b>：The strengthening storm（主语）+ had raised（谓语）+ worries（宾语）。<br><b>had raised</b>：<b>过去完成时</b>——「担忧」发生在游行被推迟<b>之前</b>，是「过去的过去」，所以用 had + 过去分词。<br><b>strengthening</b>：现在分词作<b>前置定语</b>，修饰 storm，「正在增强的」；分词作定语时 -ing 表主动、正在进行。<br><b>about how … would fare</b>：介词 about + <b>宾语从句</b>（how 引导），整个结构作 worries 的<b>后置定语</b>，说明「担心的是什么」；从句里 the annual parade's massive balloons 是从主，would fare 是从谓。<br><b>would fare</b>：<b>过去将来时</b>，站在过去那一点看「气球将会怎么样」；fare 在这里是动词「进展、表现如何」，不是名词「车费」。<br><b>in the wind-swept canyons between Manhattan's skyscrapers</b>：地点状语；wind-swept 是复合形容词「被风扫过的」，canyons 把摩天大楼之间狭长的街道比作「峡谷」——风在其中被加速，正是气球最危险的地方。",
+      "parse": [
+        {
+          "t": "The strengthening storm ",
+          "r": "s",
+          "g": 0
+        },
+        {
+          "t": "had raised ",
+          "r": "v",
+          "g": 1
+        },
+        {
+          "t": "worries ",
+          "r": "o",
+          "g": 2
+        },
+        {
+          "t": "about ",
+          "r": "m",
+          "g": 3
+        },
+        {
+          "t": "how ",
+          "r": "c",
+          "g": 4
+        },
+        {
+          "t": "the annual parade's massive balloons ",
+          "r": "cs",
+          "g": 5
+        },
+        {
+          "t": "would fare ",
+          "r": "cv",
+          "g": 6
+        },
+        {
+          "t": "in the wind-swept canyons ",
+          "r": "m",
+          "g": 7
+        },
+        {
+          "t": "between Manhattan's skyscrapers.",
+          "r": "m",
+          "g": 7
+        }
+      ]
+    },
+    {
+      "en": "Meanwhile, strong winds, heavy rain and flooding are affecting both coasts.",
+      "zh": "与此同时，强风、暴雨和洪水正在影响东西两岸。",
+      "grammar": "<b>主干</b>：strong winds, heavy rain and flooding（三个名词并列作主语）+ are affecting（谓语）+ both coasts（宾语）。<br><b>Meanwhile,</b>：副词作<b>连接性状语</b>，「与此同时」，把镜头从纽约的游行切换到全国范围。<br><b>are affecting</b>：<b>现在进行时</b>，表示影响正在进行、还在持续，比一般现在时更有「此刻正在发生」的现场感。<br><b>both coasts</b>：both + 复数名词 = 「两岸都」；美国语境下指东海岸和西海岸，东岸是这场风暴，西岸是「王潮」（king tides）引发的海水倒灌。",
+      "parse": [
+        {
+          "t": "Meanwhile, ",
+          "r": "m",
+          "g": 0
+        },
+        {
+          "t": "strong winds, ",
+          "r": "s",
+          "g": 1
+        },
+        {
+          "t": "heavy rain ",
+          "r": "s",
+          "g": 1
+        },
+        {
+          "t": "and flooding ",
+          "r": "s",
+          "g": 1
+        },
+        {
+          "t": "are affecting ",
+          "r": "v",
+          "g": 2
+        },
+        {
+          "t": "both coasts.",
+          "r": "o",
+          "g": 3
+        }
+      ]
+    },
+    {
+      "en": "Gov. Mikie Sherrill declared a state of emergency for all of New Jersey on Wednesday night.",
+      "zh": "州长米基·谢里尔在周三晚间宣布新泽西全州进入紧急状态。",
+      "grammar": "<b>主干</b>：Gov. Mikie Sherrill（主语，头衔 + 姓名）+ declared（谓语）+ a state of emergency（宾语）。<br><b>declared</b>：<b>一般过去时</b>——句尾有明确的过去时间 on Wednesday night，所以不能用现在完成时；declare 是「正式宣布」，后面常跟抽象名词（declare war / declare a state of emergency）。<br><b>a state of emergency</b>：固定搭配「紧急状态」，state 在这里是「状态」不是「州」；of emergency 是后置定语。<br><b>for all of New Jersey</b>：<b>范围状语</b>，说明紧急状态覆盖全州 21 个县。<br><b>on Wednesday night</b>：<b>时间状语</b>；具体到某一天的晚上用 on，不用 in。",
+      "parse": [
+        {
+          "t": "Gov. Mikie Sherrill ",
+          "r": "s",
+          "g": 0
+        },
+        {
+          "t": "declared ",
+          "r": "v",
+          "g": 1
+        },
+        {
+          "t": "a state of emergency ",
+          "r": "o",
+          "g": 2
+        },
+        {
+          "t": "for all of New Jersey ",
+          "r": "m",
+          "g": 3
+        },
+        {
+          "t": "on Wednesday night.",
+          "r": "m",
+          "g": 4
+        }
+      ]
+    }
+  ]
+}

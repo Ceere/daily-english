@@ -1,0 +1,283 @@
+{
+  "title": "美元逼近 19 个月高位：AI 恐慌把资金推向避险资产",
+  "date": "2026-11-22",
+  "topic": "经济 Economy",
+  "source": "Reuters · 2026-11-20",
+  "keywords": [
+    "jitters",
+    "safe-haven",
+    "inflation",
+    "reinforced",
+    "tighten",
+    "hike",
+    "aversion",
+    "yield"
+  ],
+  "glosses": {
+    "safe-haven": {
+      "phone": "",
+      "senses": [
+        "adj. 避险的；避风港式的（safe haven：避风港、避险资产）"
+      ],
+      "lemma": ""
+    },
+    "hotter-than-expected": {
+      "phone": "",
+      "senses": [
+        "adj. 高于预期的（hot 在此指数据偏热、超预期）"
+      ],
+      "lemma": ""
+    },
+    "basis-point": {
+      "phone": "",
+      "senses": [
+        "n. 基点（1 个基点 = 0.01%，25 个基点即 0.25%）"
+      ],
+      "lemma": ""
+    },
+    "ocbc": {
+      "phone": "",
+      "senses": [
+        "n. 华侨银行（Overseas-Chinese Banking Corporation，新加坡）"
+      ],
+      "lemma": ""
+    },
+    "ai": {
+      "phone": "",
+      "senses": [
+        "n. 人工智能（artificial intelligence 的缩写）"
+      ],
+      "lemma": ""
+    },
+    "jitters": {
+      "phone": "ˈdʒɪtəz",
+      "senses": [
+        "n. 紧张不安，恐慌情绪（此处指市场的不安）"
+      ],
+      "lemma": ""
+    },
+    "inflation": {
+      "phone": "ɪnˈfleɪʃn",
+      "senses": [
+        "n. 通货膨胀（物价持续上涨）"
+      ],
+      "lemma": ""
+    },
+    "reinforced": {
+      "phone": "ˌriːɪnˈfɔːst",
+      "senses": [
+        "v. 加强、强化（reinforce 的过去式；此处指强化预期）"
+      ],
+      "lemma": "reinforce"
+    },
+    "tighten": {
+      "phone": "ˈtaɪtn",
+      "senses": [
+        "v. 收紧（tighten policy 收紧货币政策）"
+      ],
+      "lemma": ""
+    },
+    "hike": {
+      "phone": "haɪk",
+      "senses": [
+        "n. 上调、加息（rate hike 加息；也可指徒步）"
+      ],
+      "lemma": ""
+    },
+    "aversion": {
+      "phone": "əˈvɜːʃn",
+      "senses": [
+        "n. 厌恶、回避（risk aversion 避险情绪）"
+      ],
+      "lemma": ""
+    },
+    "yield": {
+      "phone": "jiːld",
+      "senses": [
+        "n. 收益率（债券等固定收益的回报率）；v. 产生、出产"
+      ],
+      "lemma": ""
+    }
+  },
+  "sentences": [
+    {
+      "en": "The dollar held near a 19-month high on Friday, having risen over the past eight sessions as jitters over the AI trade sent investors fleeing to safe-haven assets.",
+      "zh": "周五，美元徘徊在 19 个月来的高位；此前它已连续八个交易日走高，因为对 AI 交易的担忧让投资者纷纷逃向避险资产。",
+      "grammar": "<b>主干</b>：The dollar held near a 19-month high（held 是 hold 的过去式，hold near… 意为「维持在高位附近」）。<br><b>having risen…</b>：现在分词完成式作原因状语，动作发生在主句之前（先涨，才在高位）。<br><b>as 从句</b>：as 引导原因状语从句，从句主干是 jitters sent investors fleeing —— <b>send sb doing sth</b>（使某人做某事）。",
+      "parse": [
+        {
+          "t": "The dollar ",
+          "r": "s"
+        },
+        {
+          "t": "held ",
+          "r": "v"
+        },
+        {
+          "t": "near a 19-month high ",
+          "r": "m"
+        },
+        {
+          "t": "on Friday, ",
+          "r": "m"
+        },
+        {
+          "t": "having risen over the past eight sessions ",
+          "r": "m"
+        },
+        {
+          "t": "as ",
+          "r": "c"
+        },
+        {
+          "t": "jitters over the AI trade ",
+          "r": "cs"
+        },
+        {
+          "t": "sent ",
+          "r": "cv"
+        },
+        {
+          "t": "investors fleeing to safe-haven assets.",
+          "r": "co"
+        }
+      ]
+    },
+    {
+      "en": "The rally accelerated on November 10, when hotter-than-expected US inflation data reinforced bets that the Federal Reserve would tighten policy.",
+      "zh": "这轮涨势在 11 月 10 日加速，当时高于预期的美国通胀数据强化了市场对美联储将收紧政策的押注。",
+      "grammar": "<b>主干</b>：The rally accelerated（涨势加速）。<br><b>when 从句</b>：非限制性定语从句，修饰 November 10，说明「那一天发生了什么」。<br><b>hotter-than-expected</b>：复合形容词作定语，放在名词前，本身不加 -er 之外的变形。<br><b>that 从句</b>：同位语从句，解释 bets（押注）的具体内容；从句用 <b>would + 动词原形</b>，是过去将来时（站在过去看将来）。",
+      "parse": [
+        {
+          "t": "The rally ",
+          "r": "s"
+        },
+        {
+          "t": "accelerated ",
+          "r": "v"
+        },
+        {
+          "t": "on November 10, ",
+          "r": "m"
+        },
+        {
+          "t": "when ",
+          "r": "c"
+        },
+        {
+          "t": "hotter-than-expected US inflation data ",
+          "r": "cs"
+        },
+        {
+          "t": "reinforced ",
+          "r": "cv"
+        },
+        {
+          "t": "bets ",
+          "r": "co"
+        },
+        {
+          "t": "that ",
+          "r": "c"
+        },
+        {
+          "t": "the Federal Reserve ",
+          "r": "cs"
+        },
+        {
+          "t": "would tighten ",
+          "r": "cv"
+        },
+        {
+          "t": "policy.",
+          "r": "co"
+        }
+      ]
+    },
+    {
+      "en": "Markets are now pricing in a 25-basis-point hike in December.",
+      "zh": "目前市场预计 12 月将加息 25 个基点。",
+      "grammar": "<b>主干</b>：Markets are pricing in a hike（市场正在把加息计入价格）。<br><b>现在进行时</b>：表示当前正在形成的预期，比一般现在时更有「正在发生」的感觉。<br><b>price in</b>：短语动词，「把……计入价格」，财经新闻高频。<br><b>25-basis-point</b>：复合形容词修饰 hike，注意 point 不加 s。",
+      "parse": [
+        {
+          "t": "Markets ",
+          "r": "s"
+        },
+        {
+          "t": "are now pricing in ",
+          "r": "v"
+        },
+        {
+          "t": "a 25-basis-point hike ",
+          "r": "o"
+        },
+        {
+          "t": "in December.",
+          "r": "m"
+        }
+      ]
+    },
+    {
+      "en": "\"Risk aversion intensified, supporting the safe-haven dollar,\" OCBC analysts said.",
+      "zh": "华侨银行（OCBC）分析师表示：「避险情绪升温，支撑了具有避险属性的美元。」",
+      "grammar": "<b>引语结构</b>：先说引语，再补「谁说的」，这是新闻英语常见的写法，作用是让读者先看到重点。<br><b>supporting…</b>：现在分词作结果状语（避险升温 → 结果支撑了美元）。<br><b>dollar 前的 safe-haven</b>：名词作定语，修饰 dollar。",
+      "parse": [
+        {
+          "t": "\"Risk aversion ",
+          "r": "s"
+        },
+        {
+          "t": "intensified, ",
+          "r": "v"
+        },
+        {
+          "t": "supporting the safe-haven dollar,\" ",
+          "r": "m"
+        },
+        {
+          "t": "OCBC analysts ",
+          "r": "s"
+        },
+        {
+          "t": "said.",
+          "r": "v"
+        }
+      ]
+    },
+    {
+      "en": "The US 10-year Treasury yield fell to a one-week low, while the yen steadied after Japanese inflation data.",
+      "zh": "美国 10 年期国债收益率跌至一周低点；而日元在日本通胀数据公布后企稳。",
+      "grammar": "<b>主干</b>：The yield fell to a one-week low。<br><b>while</b>：连词，此处表示对比（「而」），不是「当……时」。<br><b>steady</b>：这里作动词，「企稳、稳住」，不是形容词。<br><b>after + 名词短语</b>：after Japanese inflation data 后面省略了 was released。",
+      "parse": [
+        {
+          "t": "The US 10-year Treasury yield ",
+          "r": "s"
+        },
+        {
+          "t": "fell ",
+          "r": "v"
+        },
+        {
+          "t": "to a one-week low, ",
+          "r": "m"
+        },
+        {
+          "t": "while ",
+          "r": "c"
+        },
+        {
+          "t": "the yen ",
+          "r": "cs"
+        },
+        {
+          "t": "steadied ",
+          "r": "cv"
+        },
+        {
+          "t": "after Japanese inflation data.",
+          "r": "m"
+        }
+      ]
+    }
+  ]
+}
