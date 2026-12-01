@@ -1,0 +1,477 @@
+{
+ "title": "渥太华 11 月一场雪没下：88 年来头一回，修车行换胎生意也凉了",
+ "date": "2026-12-01",
+ "topic": "日常新闻 Daily news",
+ "source": "CBC · 2026-11-30",
+ "keywords": [
+  "record",
+  "snowless",
+  "typically",
+  "centimetres",
+  "millimetres",
+  "unseasonable",
+  "booming",
+  "mild"
+ ],
+ "phrases": [
+  {
+   "t": "as of",
+   "phone": "",
+   "senses": [
+    "截至、到……为止（后面直接跟时间点，交代统计的截止日期；as of Nov. 30 即「截至 11 月 30 日」）"
+   ],
+   "audio": {
+    "us": "audio/2026-12-01/c74224cfdaf2.mp3",
+    "uk": "audio/2026-12-01/68e0f1700178.mp3"
+   }
+  },
+  {
+   "t": "dating back to",
+   "phone": "",
+   "senses": [
+    "追溯至、最早可追到（data dating back to 1938 = 可回溯到 1938 年的数据；date back to 常用主动形式）"
+   ],
+   "audio": {
+    "us": "audio/2026-12-01/48d76ce75658.mp3",
+    "uk": "audio/2026-12-01/3401f591f4ba.mp3"
+   }
+  },
+  {
+   "t": "at this time of year",
+   "phone": "",
+   "senses": [
+    "每年这个时候（固定说法，指一年中的这个时节；说 this time of the year 也可以）"
+   ],
+   "audio": {
+    "us": "audio/2026-12-01/f7147f8785c8.mp3",
+    "uk": "audio/2026-12-01/18eca2edbf77.mp3"
+   }
+  }
+ ],
+ "glosses": {
+  "record": {
+   "phone": "ˈrekɔːd",
+   "senses": [
+    "n. 纪录（set a record 创下一项纪录；作名词重音在前，作动词「录制」时重音在后）"
+   ],
+   "lemma": ""
+  },
+  "snowless": {
+   "phone": "ˈsnəʊləs",
+   "senses": [
+    "adj. 无雪的（snow 雪 + 后缀 -less「没有……的」；a snowless November 一个没下雪的 11 月）"
+   ],
+   "lemma": ""
+  },
+  "typically": {
+   "phone": "ˈtɪpɪkli",
+   "senses": [
+    "adv. 通常、一般来说（放在句首，交代「按常年情况」是什么样，与今年实际形成对照）"
+   ],
+   "lemma": ""
+  },
+  "centimetres": {
+   "phone": "ˈsentɪmiːtəz",
+   "senses": [
+    "n. 厘米（centimetre 的复数，英式拼写；20.7 厘米约合八英寸）"
+   ],
+   "lemma": "centimetre"
+  },
+  "millimetres": {
+   "phone": "ˈmɪlɪmiːtəz",
+   "senses": [
+    "n. 毫米（1 毫米 = 0.1 厘米；降雨量按毫米计，64.3 毫米是一场不小的雨）"
+   ],
+   "lemma": "millimetre"
+  },
+  "unseasonable": {
+   "phone": "ʌnˈsiːzənəbl",
+   "senses": [
+    "adj. 反常的、不合时令的（un- 否定 + season 季节；unseasonable weather 指这个时节不该有的天气，此处偏暖）"
+   ],
+   "lemma": ""
+  },
+  "booming": {
+   "phone": "ˈbuːmɪŋ",
+   "senses": [
+    "adj. 兴旺的、红火的（boom 繁荣；booming business 生意红火，此处指换冬季轮胎的旺季）"
+   ],
+   "lemma": "boom"
+  },
+  "mild": {
+   "phone": "maɪld",
+   "senses": [
+    "adj. （天气）温和的、偏暖的（mild weather 暖冬；也形容味道「淡的」、性情「温和的」）"
+   ],
+   "lemma": ""
+  },
+  "ottawa": {
+   "phone": "ˈɒtəwə",
+   "senses": [
+    "n. 渥太华（加拿大首都，位于安大略省；文中降雪数据来自渥太华机场气象站）"
+   ],
+   "lemma": ""
+  },
+  "nov": {
+   "phone": "nəʊˈvembə",
+   "senses": [
+    "n. 十一月（November 的缩写，报刊里常这样省字）"
+   ],
+   "lemma": "november"
+  },
+  "environment": {
+   "phone": "ɪnˈvaɪrənmənt",
+   "senses": [
+    "n. 环境（Environment and Climate Change Canada 是加拿大联邦环境与气候变化部，相当于该国的气象主管机构）"
+   ],
+   "lemma": ""
+  },
+  "climate": {
+   "phone": "ˈklaɪmət",
+   "senses": [
+    "n. 气候（长期的天气状况，与 weather 单次天气相对；climate change 气候变化）"
+   ],
+   "lemma": ""
+  },
+  "canada": {
+   "phone": "ˈkænədə",
+   "senses": [
+    "n. 加拿大（北美国家，首都渥太华）"
+   ],
+   "lemma": ""
+  },
+  "el": {
+   "phone": "el",
+   "senses": [
+    "（西班牙语定冠词）El Niño 厄尔尼诺现象——赤道太平洋海水异常偏暖的气候型态，会扰动全球天气"
+   ],
+   "lemma": ""
+  },
+  "meteorologist": {
+   "phone": "ˌmiːtiəˈrɒlədʒɪst",
+   "senses": [
+    "n. 气象学家（meteorology 气象学 + -ist 表人；报道里接受采访的专家）"
+   ],
+   "lemma": ""
+  },
+  "rob": {
+   "phone": "rɒb",
+   "senses": [
+    "n. 罗布（男子名 Robert 的常用昵称）"
+   ],
+   "lemma": ""
+  },
+  "kuhn": {
+   "phone": "kuːn",
+   "senses": [
+    "n. 库恩（姓氏；Rob Kuhn 是加拿大环境部的气象学家）"
+   ],
+   "lemma": ""
+  },
+  "italy": {
+   "phone": "ˈɪtəli",
+   "senses": [
+    "n. 意大利（Little Italy 直译「小意大利」，指城里意大利裔聚居的街区，渥太华也有一个）"
+   ],
+   "lemma": ""
+  },
+  "family-owned": {
+   "phone": "ˈfæməli əʊnd",
+   "senses": [
+    "adj. 家族所有的、家庭经营的（名词 + 过去分词构成的复合形容词，修饰 auto shop）"
+   ],
+   "lemma": ""
+  },
+  "tires": {
+   "phone": "ˈtaɪəz",
+   "senses": [
+    "n. 轮胎（美式拼写，英式作 tyre；winter tires 冬季轮胎，加拿大冬天必换）"
+   ],
+   "lemma": "tire"
+  },
+  "demand": {
+   "phone": "dɪˈmɑːnd",
+   "senses": [
+    "n. 需求（demand for sth 对某物的需求；经济学里的「需求」）"
+   ],
+   "lemma": ""
+  }
+ },
+ "sentences": [
+  {
+   "en": "Ottawa has set a new weather record with this year's snowless November.",
+   "zh": "渥太华今年 11 月一场雪都没下，创下了一项新的天气纪录。",
+   "grammar": "<b>主干</b>：Ottawa（主语）+ has set（谓语）+ a new weather record（宾语）——「渥太华创下了一项新纪录」。set a record 是固定搭配，不能按字面读成「设置」。<br><b>时态</b>：<b>现在完成时</b> has set，强调「到现在为止这件事已经成立」，而且结果还在延续（11 月刚过完）。新闻里用完成时，是要说这座城市「眼下正处于创纪录的状态」，而不是只交代一件过去的动作。<br><b>with this year's snowless November</b>：<b>介词短语作状语</b>，交代「靠什么创的纪录」——今年这个没下雪的 11 月。this year's 是<b>名词所有格</b>，等于 of this year。<br><b>snowless</b>：snow + 后缀 <b>-less</b>（没有……的）构成的形容词，与 homeless、careless 同一构词法；这类词在新闻里一句话就能交代异常现象。<br><b>语序</b>：英文把「纪录」放宾语、把「原因」放句尾；中文习惯反过来，先说今年 11 月没下雪，再说创了纪录。",
+   "parse": [
+    {
+     "t": "Ottawa ",
+     "r": "s",
+     "g": 0
+    },
+    {
+     "t": "has set ",
+     "r": "v",
+     "g": 1
+    },
+    {
+     "t": "a new weather record ",
+     "r": "o",
+     "g": 2
+    },
+    {
+     "t": "with ",
+     "r": "m",
+     "g": 3
+    },
+    {
+     "t": "this year's ",
+     "r": "m",
+     "g": 3
+    },
+    {
+     "t": "snowless November.",
+     "r": "m",
+     "g": 3
+    }
+   ],
+   "audio": {
+    "us": "audio/2026-12-01/f920c5f8a7f9.mp3"
+   }
+  },
+  {
+   "en": "Typically, 20.7 centimetres of snow is recorded at the Ottawa Airport throughout November.",
+   "zh": "通常，渥太华机场在整个 11 月会记录到 20.7 厘米的降雪。",
+   "grammar": "<b>主干</b>：20.7 centimetres of snow（主语）+ is recorded（谓语）——「20.7 厘米的雪被记录下来」。<br><b>被动语态</b>：is recorded 是<b>一般现在时的被动</b>，因为重点在「记录到多少雪」，谁去记录并不重要；中文习惯说成主动的「会记录到」。<br><b>主谓一致</b>：主语中心词是 centimetres（复数），但整块表示一个「量」，英文里这类度量表达常按单数处理，所以用 is 而不是 are。<br><b>Typically</b>：<b>副词作状语</b>，放句首修饰整句，意思是「按常年情况」——这个词与下一句今年的实际情况形成对照，是理解全篇的关键。<br><b>at the Ottawa Airport / throughout November</b>：两个<b>介词短语作状语</b>，一个交代地点（数据来自机场气象站），一个交代时间范围（整个 11 月，throughout 强调「贯穿始终」）。",
+   "parse": [
+    {
+     "t": "Typically, ",
+     "r": "m",
+     "g": 0
+    },
+    {
+     "t": "20.7 centimetres ",
+     "r": "s",
+     "g": 1
+    },
+    {
+     "t": "of snow ",
+     "r": "s",
+     "g": 1
+    },
+    {
+     "t": "is recorded ",
+     "r": "v",
+     "g": 2
+    },
+    {
+     "t": "at the Ottawa Airport ",
+     "r": "m",
+     "g": 3
+    },
+    {
+     "t": "throughout November.",
+     "r": "m",
+     "g": 4
+    }
+   ],
+   "audio": {
+    "us": "audio/2026-12-01/ba2276fa44ca.mp3"
+   }
+  },
+  {
+   "en": "But Environment and Climate Change Canada says as of Nov. 30, Ottawa has seen 64.3 millimetres of rain and absolutely no snow — a first for the city based on historical data dating back to 1938.",
+   "zh": "但加拿大环境与气候变化部表示，截至 11 月 30 日，渥太华下了 64.3 毫米的雨，却完全没有下雪——按可回溯到 1938 年的历史数据，这是这座城市的头一回。",
+   "grammar": "<b>主干</b>：Environment and Climate Change Canada（主语）+ says（谓语）+ 宾语从句。<br><b>主语里的 and</b>：这个 and 是<b>机构名称的一部分</b>（环境部与气候变化部合并后的正式名字），不是并列两个不同机构，所以整块当一个主语看，不要拆成两个主体。<br><b>省略 that 的宾语从句</b>：says 后面从 as of Nov. 30 直到句末整块都是宾语，that 被省略——新闻英语里 say 与 say that 两种都常见。<br><b>as of Nov. 30</b>：<b>介词短语作时间状语</b>，「截至 11 月 30 日」，限定下面这组数据的截止点。<br><b>has seen</b>：<b>现在完成时</b>，把 11 月 1 日到 30 日当成一个整体来累计；see 在这里不是「看见」而是「经历了」——has seen 64.3 millimetres of rain 即「降了 64.3 毫米的雨」。<br><b>两个并列宾语</b>：64.3 millimetres of rain 与 absolutely no snow 用 and 连接；absolutely 加强否定，「一滴雪都没有」。<br><b>破折号后的 a first for the city</b>：<b>同位语（补充说明）</b>，回指前面「只下雨不下雪」这件事——「对这座城市来说是头一遭」，作用相当于表语。<br><b>based on historical data</b>：<b>过去分词短语作后置定语</b>，修饰 a first，等于 which is based on…；<b>dating back to 1938</b> 是<b>现在分词短语</b>进一步修饰 data，用主动形式，因为数据本身「往回延伸」，等于 which dates back to 1938。",
+   "parse": [
+    {
+     "t": "But ",
+     "r": "cc",
+     "g": 0
+    },
+    {
+     "t": "Environment and Climate Change Canada ",
+     "r": "s",
+     "g": 1
+    },
+    {
+     "t": "says ",
+     "r": "v",
+     "g": 2
+    },
+    {
+     "t": "as of Nov. 30, ",
+     "r": "m",
+     "g": 3
+    },
+    {
+     "t": "Ottawa ",
+     "r": "cs",
+     "g": 4
+    },
+    {
+     "t": "has seen ",
+     "r": "cv",
+     "g": 5
+    },
+    {
+     "t": "64.3 millimetres ",
+     "r": "co",
+     "g": 6
+    },
+    {
+     "t": "of rain ",
+     "r": "co",
+     "g": 6
+    },
+    {
+     "t": "and ",
+     "r": "cc",
+     "g": 7
+    },
+    {
+     "t": "absolutely no snow ",
+     "r": "co",
+     "g": 8
+    },
+    {
+     "t": "— a first ",
+     "r": "p",
+     "g": 9
+    },
+    {
+     "t": "for the city ",
+     "r": "p",
+     "g": 9
+    },
+    {
+     "t": "based on historical data ",
+     "r": "m",
+     "g": 10
+    },
+    {
+     "t": "dating back to 1938.",
+     "r": "m",
+     "g": 10
+    }
+   ],
+   "audio": {
+    "us": "audio/2026-12-01/a630d1cbc51d.mp3"
+   }
+  },
+  {
+   "en": "Meteorologist Rob Kuhn says an El Niño pattern is behind this month's mild weather.",
+   "zh": "气象学家罗布·库恩说，是厄尔尼诺型态造成了这个月温和的天气。",
+   "grammar": "<b>主干</b>：Meteorologist Rob Kuhn（主语）+ says（谓语）+ 宾语从句。<br><b>Meteorologist Rob Kuhn</b>：<b>同位语式称谓</b>——头衔在前、人名在后，中间不加逗号，是新闻介绍受访者的标准写法（等于 Rob Kuhn, a meteorologist）。<br><b>behind 的引申义</b>：behind 本义「在……后面」，这里作<b>表语</b>，意思是「是……造成的、背后原因是」——A is behind B 即「B 是 A 造成的」。这是全篇的关键一句：没下雪的原因是厄尔尼诺。<br><b>an El Niño pattern</b>：El Niño 是西班牙语「小男孩」，指赤道太平洋海水异常偏暖的气候型态；pattern 在这里是「型态、模式」，不是「图案」。<br><b>this month's mild weather</b>：<b>名词所有格</b> + 形容词 mild（温和的）修饰 weather，指 11 月异常偏暖。<br><b>时态</b>：says 与 is 都用<b>一般现在时</b>，因为报道引述的是专家对长期规律的说明，不是一次性动作。",
+   "parse": [
+    {
+     "t": "Meteorologist Rob Kuhn ",
+     "r": "s",
+     "g": 0
+    },
+    {
+     "t": "says ",
+     "r": "v",
+     "g": 1
+    },
+    {
+     "t": "an El Niño pattern ",
+     "r": "cs",
+     "g": 2
+    },
+    {
+     "t": "is ",
+     "r": "cv",
+     "g": 3
+    },
+    {
+     "t": "behind ",
+     "r": "cp",
+     "g": 4
+    },
+    {
+     "t": "this month's ",
+     "r": "cp",
+     "g": 4
+    },
+    {
+     "t": "mild weather.",
+     "r": "cp",
+     "g": 4
+    }
+   ],
+   "audio": {
+    "us": "audio/2026-12-01/c08597a092de.mp3"
+   }
+  },
+  {
+   "en": "A family-owned auto shop in Little Italy says the unseasonable weather has slowed business, which is usually booming at this time of year with demand for winter tires.",
+   "zh": "小意大利街区一家家族经营的汽修店说，反常的天气让生意变淡了——而每年这个时候本是换冬季轮胎的需求旺季，生意最红火。",
+   "grammar": "<b>主干</b>：A family-owned auto shop（主语）+ says（谓语）+ 宾语从句；in Little Italy 是<b>介词短语作后置定语</b>，说明是哪家店，与主语算同一组。<br><b>family-owned</b>：名词 + 过去分词构成的<b>复合形容词</b>，等于 owned by a family；这种构词在新闻里很常见（state-owned 国有的、locally-grown 本地种的），中间必须有连字符。<br><b>省略 that 的宾语从句</b>：the unseasonable weather has slowed business 整块是 says 的宾语。<br><b>has slowed</b>：<b>现在完成时</b>，从入冬到现在生意一直偏淡，不是一次性事件。<br><b>which is usually booming…</b>：<b>非限制性定语从句</b>，先行词是 business，用逗号隔开只作补充；is booming 是<b>现在进行时</b>，表示「（往年）这个时候正红火」，与前半句「今年变淡」形成对照。<br><b>at this time of year / with demand for winter tires</b>：两个<b>状语</b>，一个交代时间，一个交代原因——生意本该红火，是因为大家都来换冬胎。冬季轮胎是加拿大冬天的必需品，换胎季是修车行一年中最赚钱的时候。",
+   "parse": [
+    {
+     "t": "A family-owned auto shop ",
+     "r": "s",
+     "g": 0
+    },
+    {
+     "t": "in Little Italy ",
+     "r": "s",
+     "g": 0
+    },
+    {
+     "t": "says ",
+     "r": "v",
+     "g": 1
+    },
+    {
+     "t": "the unseasonable weather ",
+     "r": "cs",
+     "g": 2
+    },
+    {
+     "t": "has slowed ",
+     "r": "cv",
+     "g": 3
+    },
+    {
+     "t": "business, ",
+     "r": "co",
+     "g": 4
+    },
+    {
+     "t": "which ",
+     "r": "c",
+     "g": 5
+    },
+    {
+     "t": "is usually ",
+     "r": "cv",
+     "g": 6
+    },
+    {
+     "t": "booming ",
+     "r": "cv",
+     "g": 6
+    },
+    {
+     "t": "at this time of year ",
+     "r": "m",
+     "g": 7
+    },
+    {
+     "t": "with demand ",
+     "r": "m",
+     "g": 8
+    },
+    {
+     "t": "for winter tires.",
+     "r": "m",
+     "g": 8
+    }
+   ],
+   "audio": {
+    "us": "audio/2026-12-01/635580050dfb.mp3"
+   }
+  }
+ ]
+}

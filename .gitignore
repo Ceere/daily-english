@@ -1,0 +1,18 @@
+# 构建产物与本地缓存，不入库
+site/
+archive/
+dict_cache.json
+msg.json
+
+# 云服务配置含密钥，每个人用自己应用的，不入库
+cloud_config.json
+
+# 临时文件
+.tmptest/
+.tmpaudio/
+.verify/
+*.mp3
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
