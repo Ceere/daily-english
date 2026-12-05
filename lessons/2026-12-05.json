@@ -1,0 +1,344 @@
+{
+ "title": "加州总检察长不再为死刑辩护：22 份研究指向种族差异",
+ "date": "2026-12-05",
+ "topic": "政治与政策 Politics & policy",
+ "source": "Reuters · 2026-12-03",
+ "keywords": [
+  "abandoned",
+  "administered",
+  "disparities",
+  "unconstitutionally",
+  "prosecutors",
+  "defendants",
+  "parole",
+  "setback"
+ ],
+ "phrases": [
+  {
+   "t": "as currently administered",
+   "phone": "",
+   "senses": [
+    "按现行方式实施（as + 副词/分词，限定「就目前的执行方式而言」；本文的关键限定语，邦塔反对的是现行做法，不是抽象意义上的死刑）"
+   ]
+  },
+  {
+   "t": "went to court",
+   "phone": "",
+   "senses": [
+    "诉诸法庭、打官司（go to court 强调走司法途径，不等于 go to the court「去法院那栋楼」）"
+   ]
+  },
+  {
+   "t": "without the possibility of parole",
+   "phone": "",
+   "senses": [
+    "不得假释（法律固定说法，常跟在 life in prison 后：终身监禁且不得假释，是死刑之外最重的刑罚）"
+   ]
+  }
+ ],
+ "glosses": {
+  "bonta": {
+   "phone": "ˈbɒntə",
+   "senses": [
+    "n. 邦塔（Rob Bonta，加州总检察长，民主党人）"
+   ],
+   "lemma": ""
+  },
+  "bonta's": {
+   "phone": "ˈbɒntəz",
+   "senses": [
+    "n. 邦塔的（Bonta 的所有格形式）"
+   ],
+   "lemma": ""
+  },
+  "rob": {
+   "phone": "rɒb",
+   "senses": [
+    "n. 罗布（男子名 Robert 的常用昵称）"
+   ],
+   "lemma": ""
+  },
+  "california": {
+   "phone": "ˌkælɪˈfɔːniə",
+   "senses": [
+    "n. 加利福尼亚（美国西海岸州，简称加州；人口最多的州，已二十余年未执行死刑）"
+   ],
+   "lemma": ""
+  },
+  "unconstitutionally": {
+   "phone": "ˌʌnkɒnstɪˈtjuːʃənəli",
+   "senses": [
+    "adv. 违宪地（un- 否定 + constitutional 合宪的 + -ly；指违反宪法规定）"
+   ],
+   "lemma": ""
+  },
+  "administered": {
+   "phone": "ədˈmɪnɪstəd",
+   "senses": [
+    "v. 实施、执行（此处指死刑「如何被执行」；administer 也指「管理」「给药」）"
+   ],
+   "lemma": "administer"
+  },
+  "disparities": {
+   "phone": "dɪˈspærətiz",
+   "senses": [
+    "n. 差异、不平等（racial disparities 种族差异，指不同族裔在判决结果上系统性的不同待遇）"
+   ],
+   "lemma": "disparity"
+  },
+  "setback": {
+   "phone": "ˈsetbæk",
+   "senses": [
+    "n. 挫折、倒退（the latest setback 最新一次挫折，说明死刑此前已接连受挫）"
+   ],
+   "lemma": ""
+  },
+  "defendants": {
+   "phone": "dɪˈfendənts",
+   "senses": [
+    "n. 被告（defendant 的复数，刑事案件中被指控的人）"
+   ],
+   "lemma": "defendant"
+  }
+ },
+ "sentences": [
+  {
+   "en": "California Attorney General Rob Bonta on Thursday abandoned the state's defense of the death penalty as currently administered, agreeing with groups that went to court to challenge capital punishment in California that it was unconstitutionally tainted by racial disparities.",
+   "zh": "加州总检察长罗布·邦塔周四放弃为现行死刑制度辩护。他认同那些提起诉讼挑战加州死刑的团体的主张：现行死刑因种族差异而违宪。",
+   "grammar": "<b>主干</b>：California Attorney General Rob Bonta（主语）+ abandoned（谓语）+ the state's defense（宾语）。<br><b>头衔叠加</b>：Attorney General 是「总检察长」的固定头衔，前面再加州名、后面接人名，三者在英文里可以连着排，不加逗号，读的时候按「加州 / 总检察长 / 罗布·邦塔」切。<br><b>the state's defense of the death penalty</b>：总检察长的职责本是为州法辩护，所以「放弃辩护」才成为新闻——abandon 在这里不是「抛弃」，而是「不再为……辩护」。<br><b>as currently administered</b>：<b>限定性状语</b>，只针对「现行执行方式」，不否定死刑本身；这个限定必须译出来，否则会把邦塔的立场说过头。<br><b>agreeing with … that …</b>：<b>现在分词作伴随状语</b>，说明「放弃辩护」的同时「认同了谁的主张」。agree with sb that… 是常用句式：认同某人的看法。<br><b>that went to court to challenge…</b>：<b>定语从句</b>修饰 groups，交代这些团体做了什么——上法庭挑战死刑。<br><b>tainted by</b>：<b>过去分词</b>，「被……污染、玷污」，此处指判决过程被种族因素干扰，而不是死刑本身「有毒」。",
+   "parse": [
+    {
+     "t": "California Attorney General Rob Bonta ",
+     "r": "s",
+     "g": 0
+    },
+    {
+     "t": "on Thursday ",
+     "r": "m",
+     "g": 1
+    },
+    {
+     "t": "abandoned ",
+     "r": "v",
+     "g": 2
+    },
+    {
+     "t": "the state's ",
+     "r": "o",
+     "g": 3
+    },
+    {
+     "t": "defense ",
+     "r": "o",
+     "g": 3
+    },
+    {
+     "t": "of the death penalty ",
+     "r": "o",
+     "g": 3
+    },
+    {
+     "t": "as currently administered, ",
+     "r": "m",
+     "g": 4
+    },
+    {
+     "t": "agreeing ",
+     "r": "m",
+     "g": 5
+    },
+    {
+     "t": "with groups ",
+     "r": "m",
+     "g": 5
+    },
+    {
+     "t": "that ",
+     "r": "c",
+     "g": 6
+    },
+    {
+     "t": "went to court ",
+     "r": "cv",
+     "g": 7
+    },
+    {
+     "t": "to challenge ",
+     "r": "m",
+     "g": 8
+    },
+    {
+     "t": "capital punishment ",
+     "r": "o",
+     "g": 8
+    },
+    {
+     "t": "in California ",
+     "r": "m",
+     "g": 9
+    },
+    {
+     "t": "that ",
+     "r": "c",
+     "g": 10
+    },
+    {
+     "t": "it ",
+     "r": "cs",
+     "g": 11
+    },
+    {
+     "t": "was ",
+     "r": "cv",
+     "g": 12
+    },
+    {
+     "t": "unconstitutionally tainted ",
+     "r": "cv",
+     "g": 12
+    },
+    {
+     "t": "by racial disparities.",
+     "r": "m",
+     "g": 13
+    }
+   ]
+  },
+  {
+   "en": "If the California Supreme Court ultimately agrees with Bonta's position, prosecutors would no longer be able to seek the death penalty.",
+   "zh": "如果加州最高法院最终认可邦塔的立场，检察官将不再能够寻求死刑。",
+   "grammar": "<b>条件句 + 主句</b>：If 引导<b>真实条件状语从句</b>，主句用 would 表示「在此条件下将会怎样」——不是虚拟语气，因为这是很可能发生的情形。<br><b>If 从句内部</b>：the California Supreme Court（从主）+ agrees（从谓）+ with Bonta's position（状语），agrees with 是固定搭配「同意某人的观点」。<br><b>be able to seek</b>：would no longer be able to 是「将不再有能力」，比 would not seek 更强调「法律上不再被允许」，与 can 的将来形式对应。<br><b>prosecutors</b>：检察官，代表州政府提起公诉的人；死刑能否求刑，取决于检察官是否提出，所以这句是判决的直接后果。<br><b>seek the death penalty</b>：<b>固定搭配</b>，「求处死刑」，不能说 ask the death penalty。",
+   "parse": [
+    {
+     "t": "If ",
+     "r": "c",
+     "g": 0
+    },
+    {
+     "t": "the California Supreme Court ",
+     "r": "cs",
+     "g": 1
+    },
+    {
+     "t": "ultimately ",
+     "r": "m",
+     "g": 2
+    },
+    {
+     "t": "agrees ",
+     "r": "cv",
+     "g": 3
+    },
+    {
+     "t": "with Bonta's position, ",
+     "r": "m",
+     "g": 4
+    },
+    {
+     "t": "prosecutors ",
+     "r": "s",
+     "g": 5
+    },
+    {
+     "t": "would no longer be able to seek ",
+     "r": "v",
+     "g": 6
+    },
+    {
+     "t": "the death penalty.",
+     "r": "o",
+     "g": 7
+    }
+   ]
+  },
+  {
+   "en": "Defendants convicted of capital crimes would instead face life in prison without the possibility of parole.",
+   "zh": "被判死刑罪名成立的重犯，则将改为终身监禁、不得假释。",
+   "grammar": "<b>主干</b>：Defendants（主语）+ would face（谓语）+ life in prison（宾语）。<br><b>convicted of capital crimes</b>：<b>过去分词短语作后置定语</b>，等于 who are convicted of capital crimes——「被判犯有死罪的」。用分词而不用从句，是为了让主语保持简短。<br><b>capital crimes</b>：<b>固定说法</b>，「可判死刑的重罪」；capital 在这里来自「掉脑袋」的古义，不是「资本」。<br><b>instead</b>：副词「转而、作为替代」，暗含与上一句的对照：不能求死刑，就求终身监禁。<br><b>life in prison</b>：<b>固定说法</b>，「终身监禁」；without the possibility of parole 是法律上的进一步限定——不得假释，等于彻底关到底。<br><b>would</b>：与上一句的 would 一致，表示「若条件成立将出现的结果」。",
+   "parse": [
+    {
+     "t": "Defendants ",
+     "r": "s",
+     "g": 0
+    },
+    {
+     "t": "convicted ",
+     "r": "s",
+     "g": 0
+    },
+    {
+     "t": "of capital crimes ",
+     "r": "s",
+     "g": 0
+    },
+    {
+     "t": "would ",
+     "r": "v",
+     "g": 1
+    },
+    {
+     "t": "instead face ",
+     "r": "v",
+     "g": 1
+    },
+    {
+     "t": "life in prison ",
+     "r": "o",
+     "g": 2
+    },
+    {
+     "t": "without ",
+     "r": "m",
+     "g": 3
+    },
+    {
+     "t": "the possibility ",
+     "r": "m",
+     "g": 3
+    },
+    {
+     "t": "of parole.",
+     "r": "m",
+     "g": 3
+    }
+   ]
+  },
+  {
+   "en": "Bonta's filing marks the latest setback for capital punishment in California under Democratic state leaders.",
+   "zh": "邦塔此次提交的法律意见，是民主党主政加州以来死刑遭遇的又一次挫折。",
+   "grammar": "<b>主干</b>：Bonta's filing（主语）+ marks（谓语）+ the latest setback（宾语）。<br><b>filing</b>：名词，「提交给法院的文件、法律意见」；动词 file 是「正式提交」，新闻里 file a lawsuit / file a brief 极常见。<br><b>the latest setback</b>：the latest 是「最新的一次」，隐含「前面还有几次」——所以下一句才需要交代背景。这种「the latest + 名词」是新闻英语压缩历史的常用写法。<br><b>for capital punishment</b>：for 表示「对……而言」，说明受挫的是谁，不是「为了死刑」。<br><b>under Democratic state leaders</b>：under 表示「在……领导下、在……主政时期」，比 led by 更简洁；Democratic 首字母大写，指美国民主党。<br><b>时态</b>：marks 用<b>一般现在时</b>，因为这是一份刚提交的文件，其意义「眼下」正在成立。",
+   "parse": [
+    {
+     "t": "Bonta's filing ",
+     "r": "s",
+     "g": 0
+    },
+    {
+     "t": "marks ",
+     "r": "v",
+     "g": 1
+    },
+    {
+     "t": "the latest setback ",
+     "r": "o",
+     "g": 2
+    },
+    {
+     "t": "for capital punishment ",
+     "r": "o",
+     "g": 2
+    },
+    {
+     "t": "in California ",
+     "r": "m",
+     "g": 3
+    },
+    {
+     "t": "under Democratic state leaders.",
+     "r": "m",
+     "g": 4
+    }
+   ]
+  }
+ ]
+}

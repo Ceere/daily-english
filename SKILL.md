@@ -36,19 +36,27 @@ agent_created: true
 
 ## 每日流程
 
-严格按顺序做，第 0 步先做。
+严格按顺序做：第 0 步拉代码，第 1 步查幂等。
 
-### 0. 幂等检查（最重要）
+### 0. 先拉取
+
+```bash
+git pull --rebase
+```
+
+SSH 已配好（`git@github.com:Ceere/daily-english.git`），仓库根就是工作目录。**每次动手前先拉**，避免与上一台机器的提交冲突。
+
+### 1. 幂等检查（最重要）
 
 读 `history.md`。**已有一行日期等于今天** → 今天这期早已发布，立刻结束，只回一句「今日已推送，跳过」，不要重新生成、不要重新发布、不要重复推送、也不要改 `history.md`。
 
 只有今天没有记录时才继续。
 
-### 1. 读规范与历史
+### 2. 读规范与历史
 
 读 `SPEC.md`（内容与格式的唯一依据）和 `history.md`（近 30 天用过的事件、文章要换掉）。
 
-### 2. 选题与摘抄
+### 3. 选题与摘抄
 
 - 主题按星期轮换：周一/周四 经济；周二/周五 日常新闻；周三/周六 政治与政策；周日 科技与社会。当天没合适素材就顺延相邻主题。
 - 联网找最近 1–2 天的一篇真实报道（Reuters / AP / BBC / CNBC / NPR / CBC / The Guardian 等）。
@@ -56,7 +64,7 @@ agent_created: true
 - 自检五问：主体是谁 / 发生了什么 / 为什么 / 关键数据 / 影响。前四项齐备才发。
 - 素材获取经验：`apnews.com` 正文常被 WebFetch 截断，可换转载站（today.com、independent.co.uk、cbc.ca/lite）取全文与发布时间；reuters.com 常 403。
 
-### 3. 写课程 JSON
+### 4. 写课程 JSON
 
 写到 `lessons/<今天日期>.json`，字段含义见 `SPEC.md` 第二节，结构参照 `lessons/` 里任意一期（最近一期即最新版式）。
 
@@ -68,7 +76,7 @@ agent_created: true
 - `and/but/or/yet/nor` 一律单独成块标 `cc`，不要并进主语或谓语块。
 - 直接引语里若有第二套主谓（如 `OCBC analysts said`），单独再标 `s`/`v`。
 
-### 4. 构建并验收
+### 5. 构建并验收
 
 ```bash
 python scripts/build_page.py lessons/<日期>.json
@@ -90,9 +98,15 @@ python scripts/fix_audio.py --date <日期>
 python scripts/build_page.py lessons/<日期>.json   # 再 build 一次固化
 ```
 
-### 5. 发布
+### 6. 发布
 
-用 `workbuddy_sites_deploy` 发布 `<仓库根>/site`，**参数固定，不得改动**：
+先同步到固定发布目录（**不能直接发 `<仓库根>/site`**，否则平台会新建应用、换掉链接）：
+
+```bash
+python scripts/publish_sync.py
+```
+
+再用 `workbuddy_sites_deploy` 发布 `C:\Users\14024\WorkBuddy\2026-11-22-16-48-47\.workbuddy\english-daily\site`，**参数固定，不得改动**：
 
 | 参数 | 值 |
 |---|---|
@@ -101,11 +115,13 @@ python scripts/build_page.py lessons/<日期>.json   # 再 build 一次固化
 | `domainPrefix` | `daily-english-reader` |
 | `language` | `static` |
 | `entryHtml` | `index.html` |
+| `port` | `3000` |
+| `startCmd` | `python3 -m http.server 3000 --bind 0.0.0.0`（沙箱里 `$PORT` 是空串，写死端口才起得来） |
 | `userAskedToPublish` | `true` |
 
 发布成功返回的分享链接永远复用同一个，不要新建应用（新建会换链接、丢往期）。
 
-### 6. 推送企业微信（用户要求时做）
+### 7. 推送企业微信（用户要求时做）
 
 ```bash
 wecom-cli identity whoami          # 取授权真人 ID（wo 开头），只取 ID 本身
@@ -116,11 +132,18 @@ wecom-cli message aibot send --json "$(cat msg.json)"
 
 消息版式由 `make_msg.py` 固定：标题行 → 今日短文标题 + 词数 + 来源 → 一句读法说明 → 分享链接 → 第一句原文 → 6–8 个生词的「词 中文」。
 
-### 7. 收尾
+### 8. 收尾
 
 - 往 `history.md` 追加一行：`| 日期 | 主题 | 来源 | 标题 |`；
 - `cp lessons/<日期>.json archive/<日期>.json`、`cp site/index.html archive/<日期>.html`；
 - `python scripts/export_words.py` —— 把云端生词本刷进 README 的生词总表与 `words_snapshot.json`（用户可能在页面上新收藏了词）。
+- 入库并推到 GitHub：
+
+```bash
+git add lessons/<日期>.json history.md README.md words_snapshot.json scripts/ SKILL.md
+git commit -m "lesson: <日期> <标题>"
+git push
+```
 
 **推送失败时不要写 history**，留白才能让兜底任务重跑时认出「今天没发」。
 

@@ -18,8 +18,18 @@
 | `appName` | `每日英文短文` |
 | `domainPrefix` | `daily-english-reader` |
 | `language` / `entryHtml` | `static` / `index.html` |
-| 发布目录 | `<仓库>/site` |
+| 发布目录 | `C:\Users\14024\WorkBuddy\2026-11-22-16-48-47\.workbuddy\english-daily\site`（**不是** `<仓库>/site`） |
+| `startCmd` | `python3 -m http.server 3000 --bind 0.0.0.0`（沙箱里 `$PORT` 会是空串，必须写死 3000） |
 | 分享链接 | <https://daily-english-reader-43255.app.workbuddy.host/?sharecode=QUPLDDDU35> |
+
+**发布目录为什么不在仓库里**：平台按「本地目录」认应用。固定链接属于最早那个应用，它登记的目录是上面那条旧路径；从这个仓库的 `site/` 发布会另外建一个新应用、换掉链接（实测 `daily-english-reader-99122`，已弃用）。所以构建完必须先同步：
+
+```bash
+python scripts/build_page.py lessons/<日期>.json
+python scripts/publish_sync.py      # 仓库 site/ → 固定发布目录
+```
+
+再从固定发布目录发布，参数按上表。
 
 ---
 
@@ -32,6 +42,7 @@ daily-english/
 ├── scripts/
 │   ├── build_page.py         课程 JSON → site/index.html（含三项自检）
 │   ├── fix_audio.py          语音失败时多声线重试
+│   ├── publish_sync.py       仓库 site/ → 固定发布目录（链接不变的前提）
 │   ├── make_msg.py           生成企业微信推送的 markdown
 │   └── export_words.py       云端生词本 → README 生词总表 + 本地快照
 ├── assets/template.html      页面模板（样式、标签、点词、发音都在这）
@@ -95,13 +106,32 @@ python scripts/export_words.py                     # 刷新生词总表与快照
 
 <!-- WORDS:BEGIN -->
 
-共 **62** 个词，按课程日期倒序。这一节由 `scripts/export_words.py` 自动生成，不需要手动维护。
+共 **76** 个词，按课程日期倒序。这一节由 `scripts/export_words.py` 自动生成，不需要手动维护。
 
 
-**2026-12-01**（1 词）
+**2026-12-02**（7 词）
 
 | 词 | 音标 | 释义 |
 |---|---|---|
+| drones | /drəʊnz/ | 无人机，遥控飞机，无人驾驶飞行器（drone 的复数形式） |
+| reconnaissance | /rɪˈkɒnɪsns/ | 侦察 |
+| military | /ˈmɪlətri/ | 军事的，军队的 |
+| ukraine | /juːˈkreɪn/ | 乌克兰 |
+| arson | /ˈɑːsn/ | 纵火 |
+| intelligence | /ɪnˈtelɪdʒəns/ | 情报、情报机构 |
+| sabotage | /ˈsæbətɑːʒ/ | 蓄意破坏、 sabotage |
+
+**2026-12-01**（8 词）
+
+| 词 | 音标 | 释义 |
+|---|---|---|
+| auto | /ˈɔːtəʊ/ | 汽车的 |
+| tires | /ˈtaɪəz/ | 轮胎 |
+| mild | /maɪld/ | （天气）温和的、偏暖的 |
+| dating back to | /—/ | 追溯至、最早可追到 |
+| meteorologist | /ˌmiːtiəˈrɒlədʒɪst/ | 气象学家 |
+| millimetres | /ˈmɪlɪmiːtəz/ | 毫米 |
+| as of | /—/ | 截至、到……为止 |
 | ottawa | /ˈɒtəwə/ | 渥太华 |
 
 **2026-11-30**（8 词）

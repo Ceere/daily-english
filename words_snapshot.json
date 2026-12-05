@@ -1,5 +1,134 @@
 [
   {
+    "word": "drones",
+    "phone": "drəʊnz",
+    "senses": [
+      "n. 无人机，遥控飞机，无人驾驶飞行器（drone 的复数形式）；雄蜂",
+      "v. （drone 的第三人称单数）发出低沉单调的声音（多指机器、引擎、飞机等）"
+    ],
+    "lesson_date": "2026-12-02",
+    "created_at": "2026-12-02T09:01:06.835479+08:00"
+  },
+  {
+    "word": "reconnaissance",
+    "phone": "rɪˈkɒnɪsns",
+    "senses": [
+      "n. 侦察（军事用语，reconnaissance drones = 侦察无人机；口语常缩成 recon）"
+    ],
+    "lesson_date": "2026-12-02",
+    "created_at": "2026-12-02T09:01:03.715051+08:00"
+  },
+  {
+    "word": "military",
+    "phone": "ˈmɪlətri",
+    "senses": [
+      "adj. 军事的，军队的；陆军的",
+      "n. 军人，军方"
+    ],
+    "lesson_date": "2026-12-02",
+    "created_at": "2026-12-02T09:00:26.892345+08:00"
+  },
+  {
+    "word": "ukraine",
+    "phone": "juːˈkreɪn",
+    "senses": [
+      "n. 乌克兰（2022 年 2 月遭俄罗斯全面入侵，欧洲多国为其提供军援）"
+    ],
+    "lesson_date": "2026-12-02",
+    "created_at": "2026-12-02T09:00:20.408367+08:00"
+  },
+  {
+    "word": "arson",
+    "phone": "ˈɑːsn",
+    "senses": [
+      "n. 纵火（法律用语，指故意放火烧毁财物的行为；an arson attack 一起纵火袭击）"
+    ],
+    "lesson_date": "2026-12-02",
+    "created_at": "2026-12-02T08:59:58.882524+08:00"
+  },
+  {
+    "word": "intelligence",
+    "phone": "ɪnˈtelɪdʒəns",
+    "senses": [
+      "n. 情报、情报机构（此处不是「智力」；intelligence service 情报部门）"
+    ],
+    "lesson_date": "2026-12-02",
+    "created_at": "2026-12-02T08:58:33.998588+08:00"
+  },
+  {
+    "word": "sabotage",
+    "phone": "ˈsæbətɑːʒ",
+    "senses": [
+      "n. 蓄意破坏、 sabotage（多指针对设施、设备的暗中破坏，带政治或军事目的；acts of sabotage 破坏行动）"
+    ],
+    "lesson_date": "2026-12-02",
+    "created_at": "2026-12-02T08:58:09.930811+08:00"
+  },
+  {
+    "word": "auto",
+    "phone": "ˈɔːtəʊ",
+    "senses": [
+      "adj. 汽车的",
+      "n. 汽车"
+    ],
+    "lesson_date": "2026-12-01",
+    "created_at": "2026-12-01T20:11:20.412369+08:00"
+  },
+  {
+    "word": "tires",
+    "phone": "ˈtaɪəz",
+    "senses": [
+      "n. 轮胎（美式拼写，英式作 tyre；winter tires 冬季轮胎，加拿大冬天必换）"
+    ],
+    "lesson_date": "2026-12-01",
+    "created_at": "2026-12-01T20:07:01.128766+08:00"
+  },
+  {
+    "word": "mild",
+    "phone": "maɪld",
+    "senses": [
+      "adj. （天气）温和的、偏暖的（mild weather 暖冬；也形容味道「淡的」、性情「温和的」）"
+    ],
+    "lesson_date": "2026-12-01",
+    "created_at": "2026-12-01T19:48:46.561816+08:00"
+  },
+  {
+    "word": "dating back to",
+    "phone": "",
+    "senses": [
+      "追溯至、最早可追到（data dating back to 1938 = 可回溯到 1938 年的数据；date back to 常用主动形式）"
+    ],
+    "lesson_date": "2026-12-01",
+    "created_at": "2026-12-01T19:40:24.333179+08:00"
+  },
+  {
+    "word": "meteorologist",
+    "phone": "ˌmiːtiəˈrɒlədʒɪst",
+    "senses": [
+      "n. 气象学家（meteorology 气象学 + -ist 表人；报道里接受采访的专家）"
+    ],
+    "lesson_date": "2026-12-01",
+    "created_at": "2026-12-01T19:35:08.775525+08:00"
+  },
+  {
+    "word": "millimetres",
+    "phone": "ˈmɪlɪmiːtəz",
+    "senses": [
+      "n. 毫米（1 毫米 = 0.1 厘米；降雨量按毫米计，64.3 毫米是一场不小的雨）"
+    ],
+    "lesson_date": "2026-12-01",
+    "created_at": "2026-12-01T19:34:14.777742+08:00"
+  },
+  {
+    "word": "as of",
+    "phone": "",
+    "senses": [
+      "截至、到……为止（后面直接跟时间点，交代统计的截止日期；as of Nov. 30 即「截至 11 月 30 日」）"
+    ],
+    "lesson_date": "2026-12-01",
+    "created_at": "2026-12-01T19:33:39.92553+08:00"
+  },
+  {
     "word": "ottawa",
     "phone": "ˈɒtəwə",
     "senses": [

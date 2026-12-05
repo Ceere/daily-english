@@ -1,0 +1,509 @@
+{
+ "title": "欧元区通胀降幅超预期，欧洲央行仍打算 12 月加息",
+ "date": "2026-12-03",
+ "topic": "经济 Economy",
+ "source": "Reuters · 2026-12-02",
+ "keywords": [
+  "inflation",
+  "outlook",
+  "entrenched",
+  "surge",
+  "evidence",
+  "elevated",
+  "tilted",
+  "upside"
+ ],
+ "phrases": [
+  {
+   "t": "rate hike",
+   "phone": "",
+   "senses": [
+    "加息（rate 利率 + hike 上调；a rate hike 一次加息，hike 在财经新闻里专指「上调利率」）"
+   ]
+  },
+  {
+   "t": "second-round effects",
+   "phone": "",
+   "senses": [
+    "二轮效应（第一轮是能源、食品涨价本身；第二轮指成本上涨传导到工资和服务价格，让通胀反复、难以回落）"
+   ]
+  },
+  {
+   "t": "tilted to the upside",
+   "phone": "",
+   "senses": [
+    "偏向上行（风险天平向「涨」的一侧倾斜，即物价更可能高于预期而不是低于预期）"
+   ]
+  },
+  {
+   "t": "little to no evidence",
+   "phone": "",
+   "senses": [
+    "几乎没有证据（little to no = 少到可以忽略，比 little 更彻底）"
+   ]
+  },
+  {
+   "t": "in an interview",
+   "phone": "",
+   "senses": [
+    "在一次采访中（interview 前用 in；媒体常写 said in an interview 交代消息来源）"
+   ]
+  }
+ ],
+ "glosses": {
+  "bigger-than-expected": {
+   "phone": "ˈbɪɡə ðæn ɪkˈspektɪd",
+   "senses": [
+    "adj. 大于预期的（复合形容词：bigger + than + expected；a bigger-than-expected drop 降幅比预期更大）"
+   ],
+   "lemma": ""
+  },
+  "euro": {
+   "phone": "ˈjʊərəʊ",
+   "senses": [
+    "n. 欧元（euro zone 欧元区，指以欧元为法定货币的欧盟国家）"
+   ],
+   "lemma": ""
+  },
+  "ecb": {
+   "phone": "ˌiː siː ˈbiː",
+   "senses": [
+    "n. 欧洲央行（European Central Bank 的缩写，负责欧元区货币政策）"
+   ],
+   "lemma": ""
+  },
+  "kocher": {
+   "phone": "ˈkɒxər",
+   "senses": [
+    "n. 科赫尔（Martin Kocher，奥地利央行行长，欧洲央行管理委员会成员）"
+   ],
+   "lemma": ""
+  },
+  "austria's": {
+   "phone": "ˈɒstriəz",
+   "senses": [
+    "n. 奥地利的（Austria 的所有格；Austria's central bank 奥地利央行）"
+   ],
+   "lemma": ""
+  },
+  "policymaker": {
+   "phone": "ˈpɒləsimeɪkə(r)",
+   "senses": [
+    "n. 政策制定者（此处指参与利率决策的央行官员；ECB policymaker 欧洲央行决策者）"
+   ],
+   "lemma": ""
+  },
+  "entrenched": {
+   "phone": "ɪnˈtrentʃt",
+   "senses": [
+    "adj. 根深蒂固的（become entrenched 固化下来，指高通胀长期赖着不走）"
+   ],
+   "lemma": "entrench"
+  },
+  "energy-driven": {
+   "phone": "ˈenədʒi ˈdrɪvn",
+   "senses": [
+    "adj. 能源驱动的（energy-driven inflation surge 由能源价格推动的通胀飙升）"
+   ],
+   "lemma": ""
+  },
+  "surge": {
+   "phone": "sɜːdʒ",
+   "senses": [
+    "n. 激增、飙升（a surge in prices 物价飙升；作动词是「猛涨、涌动」）"
+   ],
+   "lemma": ""
+  },
+  "second-round": {
+   "phone": "ˈsekənd raʊnd",
+   "senses": [
+    "adj. 第二轮的（second-round effects 二轮效应：成本先涨，再通过工资与服务价格传导开）"
+   ],
+   "lemma": ""
+  },
+  "hike": {
+   "phone": "haɪk",
+   "senses": [
+    "n. 加息（rate hike 加息；原义「徒步远行、大幅提高」，财经语境里专指上调利率）"
+   ],
+   "lemma": ""
+  },
+  "economists": {
+   "phone": "ɪˈkɒnəmɪsts",
+   "senses": [
+    "n. 经济学家（economist 的复数）"
+   ],
+   "lemma": "economist"
+  },
+  "upside": {
+   "phone": "ˈʌpsaɪd",
+   "senses": [
+    "n. 上行、上涨的一面（upside risks 上行风险，即物价可能比预期涨得更多）"
+   ],
+   "lemma": ""
+  },
+  "tilted": {
+   "phone": "ˈtɪltɪd",
+   "senses": [
+    "v. 倾斜（be tilted to the upside 偏向上行；tilt 本义「使倾斜」）"
+   ],
+   "lemma": "tilt"
+  },
+  "elevated": {
+   "phone": "ˈelɪveɪtɪd",
+   "senses": [
+    "adj. 高企的、偏高的（elevated inflation 通胀处于高位；原义「被举高的」）"
+   ],
+   "lemma": "elevate"
+  },
+  "outlook": {
+   "phone": "ˈaʊtlʊk",
+   "senses": [
+    "n. 前景、展望（the outlook 对经济或物价走势的判断）"
+   ],
+   "lemma": ""
+  },
+  "evidence": {
+   "phone": "ˈevɪdəns",
+   "senses": [
+    "n. 证据（little to no evidence 几乎没有证据，后常接 that 从句说明是什么的证据）"
+   ],
+   "lemma": ""
+  },
+  "fundamentally": {
+   "phone": "ˌfʌndəˈmentəli",
+   "senses": [
+    "adv. 根本上、彻底地（not fundamentally alter 没有从根本上改变）"
+   ],
+   "lemma": ""
+  },
+  "inflation": {
+   "phone": "ɪnˈfleɪʃn",
+   "senses": [
+    "n. 通货膨胀（物价总体水平持续上涨；euro zone inflation 欧元区通胀率）"
+   ],
+   "lemma": ""
+  },
+  "alter": {
+   "phone": "ˈɔːltə(r)",
+   "senses": [
+    "v. 改变、改动（比 change 正式，常指部分的、细微的改变）"
+   ],
+   "lemma": ""
+  },
+  "wages": {
+   "phone": "ˈweɪdʒɪz",
+   "senses": [
+    "n. 工资（wage 的复数，谈整体工资水平时常用复数）"
+   ],
+   "lemma": "wage"
+  },
+  "generating": {
+   "phone": "ˈdʒenəreɪtɪŋ",
+   "senses": [
+    "v. 产生、引发（generate 的现在分词；generate effects 产生效应）"
+   ],
+   "lemma": "generate"
+  },
+  "prevent": {
+   "phone": "prɪˈvent",
+   "senses": [
+    "v. 阻止（prevent A from doing B 阻止 A 做 B）"
+   ],
+   "lemma": ""
+  }
+ },
+ "sentences": [
+  {
+   "en": "A bigger-than-expected drop in euro zone inflation in November does not fundamentally alter the outlook and a rate hike may be needed this month given upside risks from wages, food and energy, European Central Bank policymaker Martin Kocher said.",
+   "zh": "欧洲央行决策者马丁·科赫尔表示，欧元区 11 月通胀降幅大于预期，但这并没有从根本上改变前景；考虑到工资、食品和能源带来的上行风险，本月可能仍然需要加息。",
+   "grammar": "<b>先找主句</b>：这句是「引述结构」，真正的主句被推到了句末——European Central Bank policymaker Martin Kocher（主语）+ said（谓语）。前面一长串都是 said 的<b>宾语</b>，that 被省略后整块提到句首，这是新闻英语交代消息来源的常见写法。<br><b>宾语内部有两个并列分句</b>，用 and 连接：① A bigger-than-expected drop … alter the outlook；② a rate hike may be needed this month。<br><b>第一分句主干</b>：drop（主语，中心词）+ does not fundamentally alter（谓语）+ the outlook（宾语）。主语后面挂了三个后置定语——in euro zone inflation（什么的下降）、in November（何时）、以及前面的形容词 bigger-than-expected；does 是助动词，与 not 一起构成否定，后面的动词必须用<b>原形</b> alter。<br><b>第二分句</b>：a rate hike（主语）+ may be needed（谓语），<b>情态动词 + 被动语态</b>——「可能被需要」，也就是「可能需要加息」。被动是因为说话人关心的是「要不要加」，而不是「谁加」。<br><b>given</b>：这里是<b>介词</b>，不是 give 的过去分词，意思是「考虑到、鉴于」，等于 considering，引导原因状语，后面接名词短语 upside risks。<br><b>from wages, food and energy</b>：介词短语修饰 risks，说明风险来自哪三处；三个名词并列，and 只出现在最后两项之间。<br><b>bigger-than-expected</b>：<b>复合形容词</b>作定语，由「比较级 + than + 过去分词」拼成，中间必须加连字符，否则读者会把 bigger 当表语。",
+   "parse": [
+    {
+     "t": "A bigger-than-expected ",
+     "r": "s",
+     "g": 0
+    },
+    {
+     "t": "drop ",
+     "r": "s",
+     "g": 0
+    },
+    {
+     "t": "in ",
+     "r": "s",
+     "g": 0
+    },
+    {
+     "t": "euro zone inflation ",
+     "r": "s",
+     "g": 0
+    },
+    {
+     "t": "in November ",
+     "r": "s",
+     "g": 0
+    },
+    {
+     "t": "does not fundamentally alter ",
+     "r": "v",
+     "g": 1
+    },
+    {
+     "t": "the outlook ",
+     "r": "o",
+     "g": 2
+    },
+    {
+     "t": "and ",
+     "r": "cc",
+     "g": 3
+    },
+    {
+     "t": "a rate hike ",
+     "r": "s",
+     "g": 4
+    },
+    {
+     "t": "may be needed ",
+     "r": "v",
+     "g": 5
+    },
+    {
+     "t": "this month ",
+     "r": "m",
+     "g": 6
+    },
+    {
+     "t": "given ",
+     "r": "m",
+     "g": 7
+    },
+    {
+     "t": "upside risks ",
+     "r": "m",
+     "g": 7
+    },
+    {
+     "t": "from wages, ",
+     "r": "m",
+     "g": 7
+    },
+    {
+     "t": "food ",
+     "r": "m",
+     "g": 8
+    },
+    {
+     "t": "and ",
+     "r": "cc",
+     "g": 9
+    },
+    {
+     "t": "energy, ",
+     "r": "m",
+     "g": 10
+    },
+    {
+     "t": "European Central Bank policymaker ",
+     "r": "s",
+     "g": 11
+    },
+    {
+     "t": "Martin Kocher ",
+     "r": "s",
+     "g": 11
+    },
+    {
+     "t": "said.",
+     "r": "v",
+     "g": 12
+    }
+   ]
+  },
+  {
+   "en": "The ECB has raised interest rates twice this year to prevent an energy-driven inflation surge from becoming entrenched and economists expect a further hike on December 17, even if data shows little to no evidence that higher energy costs are generating second-round effects.",
+   "zh": "欧洲央行今年已两次加息，以防这轮由能源推动的通胀飙升固化下来；经济学家预计 12 月 17 日还会再加一次，尽管数据显示几乎没有证据表明能源成本上升正在产生二轮效应。",
+   "grammar": "<b>主干一</b>：The ECB（主语）+ has raised（谓语）+ interest rates（宾语）。<b>现在完成时</b> has raised 表示「今年到目前为止已经做了两次」，强调累积到现在的结果，而不是某一次动作。<br><b>twice this year</b>：频度 + 时间状语，放在宾语后面。<br><b>to prevent … from becoming entrenched</b>：<b>不定式作目的状语</b>——加息的目的是防止通胀固化。这里套了 prevent A from doing B 的固定结构：A 是 an energy-driven inflation surge，from 后接<b>动名词</b> becoming，entrenched 作 becoming 的表语（「变得根深蒂固」）。<br><b>主干二</b>：and 连接第二个分句，economists（主语）+ expect（谓语）+ a further hike（宾语）。further 在这里不是「更远」，而是「再一次、进一步」。<br><b>on December 17</b>：时间状语，修饰这次加息，说明市场预期它发生在哪一天。<br><b>even if</b>：<b>让步状语从句</b>——「即使……」。它承认一个对己方不利的事实，但仍然坚持前面的判断：数据不给力，加息预期照样成立。<br><b>little to no evidence</b>：little 本身就带否定意味（「几乎没有」），to no 是进一步加强，整块相当于 almost no evidence。<br><b>that higher energy costs are generating second-round effects</b>：<b>同位语从句</b>，说明 evidence 的具体内容。判断依据是：that 在从句里不作任何成分，只起连接作用；换成 which 句子就散了——这是同位语从句与定语从句最实用的区分法。<br><b>时态</b>：主句用现在完成时（今年以来的动作），expect、shows、are generating 用一般现在时（当前的预期与仍在发生的过程）。",
+   "parse": [
+    {
+     "t": "The ECB ",
+     "r": "s",
+     "g": 0
+    },
+    {
+     "t": "has raised ",
+     "r": "v",
+     "g": 1
+    },
+    {
+     "t": "interest rates ",
+     "r": "o",
+     "g": 2
+    },
+    {
+     "t": "twice ",
+     "r": "m",
+     "g": 3
+    },
+    {
+     "t": "this year ",
+     "r": "m",
+     "g": 3
+    },
+    {
+     "t": "to prevent ",
+     "r": "m",
+     "g": 4
+    },
+    {
+     "t": "an energy-driven inflation surge ",
+     "r": "m",
+     "g": 4
+    },
+    {
+     "t": "from becoming ",
+     "r": "m",
+     "g": 5
+    },
+    {
+     "t": "entrenched ",
+     "r": "m",
+     "g": 5
+    },
+    {
+     "t": "and ",
+     "r": "cc",
+     "g": 6
+    },
+    {
+     "t": "economists ",
+     "r": "s",
+     "g": 7
+    },
+    {
+     "t": "expect ",
+     "r": "v",
+     "g": 8
+    },
+    {
+     "t": "a further hike ",
+     "r": "o",
+     "g": 9
+    },
+    {
+     "t": "on December 17, ",
+     "r": "m",
+     "g": 10
+    },
+    {
+     "t": "even if ",
+     "r": "c",
+     "g": 11
+    },
+    {
+     "t": "data ",
+     "r": "cs",
+     "g": 12
+    },
+    {
+     "t": "shows ",
+     "r": "cv",
+     "g": 13
+    },
+    {
+     "t": "little to no evidence ",
+     "r": "co",
+     "g": 14
+    },
+    {
+     "t": "that ",
+     "r": "c",
+     "g": 15
+    },
+    {
+     "t": "higher energy costs ",
+     "r": "cs",
+     "g": 16
+    },
+    {
+     "t": "are generating ",
+     "r": "cv",
+     "g": 17
+    },
+    {
+     "t": "second-round effects.",
+     "r": "co",
+     "g": 18
+    }
+   ]
+  },
+  {
+   "en": "\"Inflation risks are still elevated; they are still tilted to the upside,\" Kocher, Austria's central bank chief, said in an interview.",
+   "zh": "“通胀风险依然高企，而且仍偏向上行，”奥地利央行行长科赫尔在一次采访中说。",
+   "grammar": "<b>语序</b>：引语在前、引述动词在后（said 在句末），这是书面新闻最常用的引语格式；主语 Kocher 夹在引语和 said 之间，读的时候要在两个逗号处稍作停顿。<br><b>引语内部是两个并列分句</b>，用<b>分号</b>连接：① Inflation risks are still elevated；② they are still tilted to the upside。分号表示两句关系紧密、共用一个主语话题，比句号更紧、比逗号更松。第二句的 they 回指 inflation risks。<br><b>are still elevated</b>：<b>系表结构</b>，elevated 是过去分词转化的形容词作表语，表示状态而不是动作——「处于高位」。<br><b>are still tilted to the upside</b>：同样是系表结构，tilted 描写风险天平的状态（「是倾斜的」），to the upside 是介词短语说明往哪边倾斜。别理解成被动语态的「被倾斜」。<br><b>Kocher, Austria's central bank chief,</b>：<b>同位语</b>，用一对逗号插入，交代这人是谁；去掉它句子照样完整。<br><b>said in an interview</b>：一般过去时，因为说的是已经完成的采访动作；in an interview 是<b>方式状语</b>，也是新闻交代消息来源的固定说法。<br><b>标点</b>：英文引语里的逗号放在<b>后引号之内</b>（upside,”），中文习惯放在引号之外，翻译时要调整。",
+   "parse": [
+    {
+     "t": "\"Inflation risks ",
+     "r": "s",
+     "g": 0
+    },
+    {
+     "t": "are still ",
+     "r": "v",
+     "g": 1
+    },
+    {
+     "t": "elevated; ",
+     "r": "p",
+     "g": 2
+    },
+    {
+     "t": "they ",
+     "r": "s",
+     "g": 3
+    },
+    {
+     "t": "are still ",
+     "r": "v",
+     "g": 4
+    },
+    {
+     "t": "tilted ",
+     "r": "p",
+     "g": 5
+    },
+    {
+     "t": "to the upside,\" ",
+     "r": "p",
+     "g": 5
+    },
+    {
+     "t": "Kocher, ",
+     "r": "s",
+     "g": 6
+    },
+    {
+     "t": "Austria's ",
+     "r": "s",
+     "g": 7
+    },
+    {
+     "t": "central bank chief, ",
+     "r": "s",
+     "g": 7
+    },
+    {
+     "t": "said ",
+     "r": "v",
+     "g": 8
+    },
+    {
+     "t": "in an interview.",
+     "r": "m",
+     "g": 9
+    }
+   ]
+  }
+ ]
+}

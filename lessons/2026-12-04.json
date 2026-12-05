@@ -1,0 +1,371 @@
+{
+ "title": "第 104 届全国圣诞树点灯：一场从 1923 年点到现在的外交草坪仪式",
+ "date": "2026-12-04",
+ "topic": "日常新闻 Daily news",
+ "source": "AP · 2026-12-03",
+ "keywords": [
+  "lighting",
+  "ceremony",
+  "spectators",
+  "tradition",
+  "paused",
+  "holiday",
+  "exceptions"
+ ],
+ "phrases": [
+  {
+   "t": "ring in",
+   "phone": "",
+   "senses": [
+    "迎来、揭开（ring in the holiday season 即「迎接假日季」；ring in the new year 也是常见搭配）"
+   ]
+  },
+  {
+   "t": "took place",
+   "phone": "",
+   "senses": [
+    "举行、发生（take place 是不及物搭配，不能说 be taken place；过去式 took place）"
+   ]
+  },
+  {
+   "t": "year after year",
+   "phone": "",
+   "senses": [
+    "年复一年（强调连续多年、不间断；与 for years 的「多年」语气不同）"
+   ]
+  },
+  {
+   "t": "in front of",
+   "phone": "",
+   "senses": [
+    "在……前面（空间位置；也可引申为「当着……的面」，如 in front of the audience）"
+   ]
+  }
+ ],
+ "glosses": {
+  "donald": {
+   "phone": "ˈdɒnəld",
+   "senses": [
+    "n. 唐纳德（男子名；Donald Trump 即美国总统特朗普）"
+   ],
+   "lemma": ""
+  },
+  "trump": {
+   "phone": "trʌmp",
+   "senses": [
+    "n. 特朗普（姓氏；此处指美国总统 Donald Trump）"
+   ],
+   "lemma": ""
+  },
+  "melania": {
+   "phone": "məˈlɑːniə",
+   "senses": [
+    "n. 梅拉尼娅（Melania Trump，美国第一夫人）"
+   ],
+   "lemma": ""
+  },
+  "th": {
+   "phone": "",
+   "senses": [
+    "序数词后缀（加在数字后表示「第几」，104th 读 one hundred and fourth，即第 104 届）"
+   ],
+   "lemma": ""
+  },
+  "calvin": {
+   "phone": "ˈkælvɪn",
+   "senses": [
+    "n. 卡尔文（男子名；Calvin Coolidge 是美国第 30 任总统）"
+   ],
+   "lemma": ""
+  },
+  "coolidge": {
+   "phone": "ˈkuːlɪdʒ",
+   "senses": [
+    "n. 柯立芝（姓氏；1923 年主持首次圣诞树点灯仪式的美国总统）"
+   ],
+   "lemma": ""
+  },
+  "washington": {
+   "phone": "ˈwɒʃɪŋtən",
+   "senses": [
+    "n. 华盛顿（此处指美国首都华盛顿特区，点灯仪式所在地；也指华盛顿州或开国总统）"
+   ],
+   "lemma": ""
+  },
+  "covid": {
+   "phone": "ˈkəʊvɪd",
+   "senses": [
+    "n. 新冠（COVID-19 的简称，coronavirus disease 2019；2020 年点灯仪式因此取消现场观众）"
+   ],
+   "lemma": ""
+  },
+  "ii": {
+   "phone": "",
+   "senses": [
+    "num. 罗马数字 2（World War II 即第二次世界大战，读 World War Two）"
+   ],
+   "lemma": ""
+  },
+  "balsam": {
+   "phone": "ˈbɔːlsəm",
+   "senses": [
+    "n. 香脂冷杉（balsam fir，北美常见的常绿针叶树，因香气得名，是圣诞树常用树种）"
+   ],
+   "lemma": ""
+  },
+  "fir": {
+   "phone": "fɜː",
+   "senses": [
+    "n. 冷杉（一种针叶树；balsam fir 香脂冷杉，圣诞树的经典树种）"
+   ],
+   "lemma": ""
+  }
+ },
+ "sentences": [
+  {
+   "en": "President Donald Trump and first lady Melania Trump helped ring in the holiday season Thursday at the 104th National Christmas Tree lighting ceremony.",
+   "zh": "周四，特朗普总统与第一夫人梅拉尼娅在白宫南侧出席第 104 届全国圣诞树点灯仪式，为假日季拉开序幕。",
+   "grammar": "<b>主干</b>：President Donald Trump and first lady Melania Trump（并列主语）+ helped（谓语）+ ring in the holiday season（宾语）。<br><b>头衔 + 人名的写法</b>：President Donald Trump 头衔在前、人名在后，中间不加逗号；first lady 是「第一夫人」的固定说法，首字母通常小写，作头衔修饰 Melania Trump。<br><b>help do sth</b>：help 后面接<b>省略 to 的不定式</b>，help ring in 等于 help to ring in——「帮忙把……迎来」，引申为「为……揭幕」。<br><b>ring in</b>：<b>短语动词</b>，本义是「敲钟迎来」，新年、节日语境里专指「迎接、开启」。<br><b>Thursday / at the … ceremony</b>：两个<b>状语</b>，一个交代时间（报纸体常省略介词 on，直接写 Thursday），一个交代场合。<br><b>104th</b>：序数词，读 one hundred and fourth；这种「第几届」的数字最能体现一项传统的年头。",
+   "parse": [
+    {
+     "t": "President Donald Trump ",
+     "r": "s",
+     "g": 0
+    },
+    {
+     "t": "and ",
+     "r": "cc",
+     "g": 1
+    },
+    {
+     "t": "first lady Melania Trump ",
+     "r": "s",
+     "g": 2
+    },
+    {
+     "t": "helped ",
+     "r": "v",
+     "g": 3
+    },
+    {
+     "t": "ring in ",
+     "r": "v",
+     "g": 3
+    },
+    {
+     "t": "the holiday season ",
+     "r": "o",
+     "g": 4
+    },
+    {
+     "t": "Thursday ",
+     "r": "m",
+     "g": 5
+    },
+    {
+     "t": "at the 104th National Christmas Tree lighting ceremony.",
+     "r": "m",
+     "g": 6
+    }
+   ]
+  },
+  {
+   "en": "The first tree lighting took place on Christmas Eve in 1923, when President Calvin Coolidge lit a 48-foot (15-meter) balsam fir in front of 3,000 spectators.",
+   "zh": "首次圣诞树点灯是在 1923 年的平安夜，卡尔文·柯立芝总统在 3000 名观众面前点亮了一棵 48 英尺（15 米）高的香脂冷杉。",
+   "grammar": "<b>主干</b>：The first tree lighting（主语）+ took place（谓语）——「首次点灯举行」。take place 是<b>不及物</b>短语，没有被动语态。<br><b>on Christmas Eve in 1923</b>：两个<b>时间状语</b>，一个说日子（平安夜），一个说年份。on 用于具体某一天或某天的早晚。<br><b>when 定语从句</b>：when President Calvin Coolidge lit…，修饰 1923，说明「那一年发生了什么」；这是<b>非限制性定语从句</b>，用逗号隔开，去掉不影响主句成立。<br><b>lit</b>：light 的过去式，此处是「点亮」；注意 light 的过去式有 lit / lighted 两种，lit 更常用。<br><b>48-foot (15-meter)</b>：数词 + 连字符 + 名词构成<b>复合形容词</b>，作定语时名词用单数；括号里的 15-meter 是给公制读者的换算。<br><b>in front of</b>：介词短语作<b>地点状语</b>，「在……面前」——既交代位置，也暗示这是一场公开仪式。",
+   "parse": [
+    {
+     "t": "The first tree lighting ",
+     "r": "s",
+     "g": 0
+    },
+    {
+     "t": "took place ",
+     "r": "v",
+     "g": 1
+    },
+    {
+     "t": "on Christmas Eve ",
+     "r": "m",
+     "g": 2
+    },
+    {
+     "t": "in 1923, ",
+     "r": "m",
+     "g": 3
+    },
+    {
+     "t": "when ",
+     "r": "c",
+     "g": 4
+    },
+    {
+     "t": "President Calvin Coolidge ",
+     "r": "cs",
+     "g": 5
+    },
+    {
+     "t": "lit ",
+     "r": "cv",
+     "g": 6
+    },
+    {
+     "t": "a 48-foot (15-meter) balsam fir ",
+     "r": "co",
+     "g": 7
+    },
+    {
+     "t": "in front of ",
+     "r": "m",
+     "g": 8
+    },
+    {
+     "t": "3,000 spectators.",
+     "r": "m",
+     "g": 8
+    }
+   ]
+  },
+  {
+   "en": "The lighting ceremony has been carried out year after year — drawing thousands to Washington — with a few exceptions during times of war and national tragedy.",
+   "zh": "此后这一仪式年年举行，吸引成千上万人来到华盛顿，只在战争与全国性悲剧时期有过少数几次例外。",
+   "grammar": "<b>主干</b>：The lighting ceremony（主语）+ has been carried out（谓语，被动）。<br><b>现在完成时的被动</b>：has been carried out 强调「从过去一直延续到现在」，而且动作是被举办的——仪式本身不会「举行自己」。<br><b>year after year</b>：<b>时间状语</b>，表示「一年接一年」，比 every year 更强调连续不断的意味。<br><b>破折号中的 drawing…</b>：<b>现在分词短语作结果状语</b>，说明「年年举行」带来的结果——把成千上万人吸引到华盛顿；逻辑主语是前面整件事，所以用主动的 -ing 形式。<br><b>with a few exceptions</b>：<b>with 复合结构</b>作伴随状语，「只有少数例外」。介词 with + 名词 + 介词短语，是英文里压缩信息的常用手段。<br><b>times of war and national tragedy</b>：and 连接两个并列名词短语，都作 times of 的宾语；national tragedy 指肯尼迪遇刺这类全国性事件。",
+   "parse": [
+    {
+     "t": "The lighting ceremony ",
+     "r": "s",
+     "g": 0
+    },
+    {
+     "t": "has been carried out ",
+     "r": "v",
+     "g": 1
+    },
+    {
+     "t": "year after year ",
+     "r": "m",
+     "g": 2
+    },
+    {
+     "t": "— drawing ",
+     "r": "m",
+     "g": 3
+    },
+    {
+     "t": "thousands ",
+     "r": "m",
+     "g": 3
+    },
+    {
+     "t": "to Washington ",
+     "r": "m",
+     "g": 3
+    },
+    {
+     "t": "— with ",
+     "r": "m",
+     "g": 4
+    },
+    {
+     "t": "a few exceptions ",
+     "r": "m",
+     "g": 4
+    },
+    {
+     "t": "during times ",
+     "r": "m",
+     "g": 4
+    },
+    {
+     "t": "of war ",
+     "r": "m",
+     "g": 4
+    },
+    {
+     "t": "and ",
+     "r": "cc",
+     "g": 5
+    },
+    {
+     "t": "national tragedy.",
+     "r": "m",
+     "g": 6
+    }
+   ]
+  },
+  {
+   "en": "In 2020, due to COVID-19 concerns, the lighting did not have a live audience.",
+   "zh": "2020 年，出于对新冠疫情的担忧，点灯仪式没有设现场观众。",
+   "grammar": "<b>主干</b>：the lighting（主语）+ did not have（谓语）+ a live audience（宾语）。<br><b>due to</b>：<b>介词短语</b>，表示原因，比 because of 更正式；放在句首用逗号隔开，交代「为什么没有观众」。<br><b>did not have</b>：一般过去时的否定，用助动词 did + 动词原形；这里不能用 had not，因为叙述的是一次的安排，而不是「到某时还没有」。<br><b>live</b>：形容词，读 /laɪv/，「现场直播的、现场的」；live audience 即「现场观众」。注意与动词 live /lɪv/「居住」读音不同。",
+   "parse": [
+    {
+     "t": "In 2020, ",
+     "r": "m",
+     "g": 0
+    },
+    {
+     "t": "due to ",
+     "r": "m",
+     "g": 1
+    },
+    {
+     "t": "COVID-19 concerns, ",
+     "r": "m",
+     "g": 1
+    },
+    {
+     "t": "the lighting ",
+     "r": "s",
+     "g": 2
+    },
+    {
+     "t": "did not have ",
+     "r": "v",
+     "g": 3
+    },
+    {
+     "t": "a live audience.",
+     "r": "o",
+     "g": 4
+    }
+   ]
+  },
+  {
+   "en": "And the tradition was paused for a few years during World War II.",
+   "zh": "二战期间，这一传统也曾中断数年。",
+   "grammar": "<b>And 开头</b>：新闻与叙事文体里常用 And 承接上文，表示「此外、还有一点」，不是语法错误；本书里一律单独成块标「连」。<br><b>被动语态</b>：was paused 是<b>一般过去时的被动</b>，因为重点是「传统被中断」这个事实，谁下的令并不重要。<br><b>for a few years</b>：for + 时间段，表示持续多久；a few 是「几年」，比 several 更口语。<br><b>during World War II</b>：during + 事件名词，表示「在……期间」；二战读 World War Two，不读「World War Two」以外的形式。<br><b>时态对照</b>：上一句 2020 年、这一句二战，都用<b>一般过去时</b>，因为都是历史上已结束的单独事件。",
+   "parse": [
+    {
+     "t": "And ",
+     "r": "cc",
+     "g": 0
+    },
+    {
+     "t": "the tradition ",
+     "r": "s",
+     "g": 1
+    },
+    {
+     "t": "was paused ",
+     "r": "v",
+     "g": 2
+    },
+    {
+     "t": "for a few years ",
+     "r": "m",
+     "g": 3
+    },
+    {
+     "t": "during ",
+     "r": "m",
+     "g": 4
+    },
+    {
+     "t": "World War II.",
+     "r": "m",
+     "g": 4
+    }
+   ]
+  }
+ ]
+}

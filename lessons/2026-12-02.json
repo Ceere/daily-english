@@ -1,0 +1,465 @@
+{
+ "title": "爱沙尼亚关掉全部五个对俄口岸：情报部门指俄方策划纵火与破坏",
+ "date": "2026-12-02",
+ "topic": "政治与政策 Politics & policy",
+ "source": "AP · 2026-12-01",
+ "keywords": [
+  "sabotage",
+  "defense",
+  "intelligence",
+  "arson",
+  "attempted",
+  "reconnaissance",
+  "crossings"
+ ],
+ "phrases": [
+  {
+   "t": "blamed on",
+   "phone": "",
+   "senses": [
+    "把……归咎于（blame sth on sb：blamed the acts on Russia = 把这些破坏归咎于俄罗斯；被动式 be blamed on 更常见）"
+   ],
+   "audio": {
+    "us": "audio/2026-12-02/e7758a906870.mp3",
+    "uk": "audio/2026-12-02/283485eaea07.mp3"
+   }
+  },
+  {
+   "t": "part of",
+   "phone": "",
+   "senses": [
+    "……的一部分（part of a wider campaign = 一场更大行动的一部分；前面常省略 which is）"
+   ],
+   "audio": {
+    "us": "audio/2026-12-02/f77058525ec7.mp3",
+    "uk": "audio/2026-12-02/c4d29d9c8319.mp3"
+   }
+  },
+  {
+   "t": "decided to close",
+   "phone": "",
+   "senses": [
+    "决定关闭（decide 后接不定式作宾语：decide to do sth，不能说 decide doing）"
+   ],
+   "audio": {
+    "us": "audio/2026-12-02/5af8a91acfce.mp3",
+    "uk": "audio/2026-12-02/2d427075c3b2.mp3"
+   }
+  }
+ ],
+ "glosses": {
+  "estonia's": {
+   "phone": "esˈtəʊniəz",
+   "senses": [
+    "n. 爱沙尼亚的（波罗的海国家，2004 年加入欧盟与北约，与俄罗斯接壤）"
+   ],
+   "lemma": ""
+  },
+  "estonian": {
+   "phone": "esˈtəʊniən",
+   "senses": [
+    "adj. 爱沙尼亚的（Estonian defense company = 爱沙尼亚的防务公司）"
+   ],
+   "lemma": ""
+  },
+  "russia": {
+   "phone": "ˈrʌʃə",
+   "senses": [
+    "n. 俄罗斯（横跨欧亚的国家，与爱沙尼亚东部接壤）"
+   ],
+   "lemma": ""
+  },
+  "russia's": {
+   "phone": "ˈrʌʃəz",
+   "senses": [
+    "n. 俄罗斯的（Russia's intelligence services = 俄罗斯的情报机构）"
+   ],
+   "lemma": ""
+  },
+  "moscow": {
+   "phone": "ˈmɒskəʊ",
+   "senses": [
+    "n. 莫斯科（俄罗斯首都；新闻里常用首都代指俄罗斯政府）"
+   ],
+   "lemma": ""
+  },
+  "europe": {
+   "phone": "ˈjʊərəp",
+   "senses": [
+    "n. 欧洲（across Europe = 在整个欧洲范围内）"
+   ],
+   "lemma": ""
+  },
+  "tallinn": {
+   "phone": "ˈtælɪn",
+   "senses": [
+    "n. 塔林（爱沙尼亚首都，位于波罗的海芬兰湾南岸）"
+   ],
+   "lemma": ""
+  },
+  "ukraine": {
+   "phone": "juːˈkreɪn",
+   "senses": [
+    "n. 乌克兰（2022 年 2 月遭俄罗斯全面入侵，欧洲多国为其提供军援）"
+   ],
+   "lemma": ""
+  },
+  "kapo": {
+   "phone": "ˈkɑːpəʊ",
+   "senses": [
+    "n. 卡波（爱沙尼亚内部安全局的简称，相当于该国的国内情报机构）"
+   ],
+   "lemma": ""
+  },
+  "country's": {
+   "phone": "ˈkʌntriz",
+   "senses": [
+    "n. 该国的（country 的所有格；the country's domestic intelligence service = 该国国内情报机构）"
+   ],
+   "lemma": ""
+  },
+  "sabotage": {
+   "phone": "ˈsæbətɑːʒ",
+   "senses": [
+    "n. 蓄意破坏、 sabotage（多指针对设施、设备的暗中破坏，带政治或军事目的；acts of sabotage 破坏行动）"
+   ],
+   "lemma": ""
+  },
+  "targeting": {
+   "phone": "ˈtɑːɡɪtɪŋ",
+   "senses": [
+    "v. 以……为目标、针对（target 的现在分词；targeting the defense sector = 针对国防部门）"
+   ],
+   "lemma": "target"
+  },
+  "defense": {
+   "phone": "dɪˈfens",
+   "senses": [
+    "n. 国防、防务（美式拼写，英式作 defence；the defense sector 国防产业）"
+   ],
+   "lemma": ""
+  },
+  "intelligence": {
+   "phone": "ɪnˈtelɪdʒəns",
+   "senses": [
+    "n. 情报、情报机构（此处不是「智力」；intelligence service 情报部门）"
+   ],
+   "lemma": ""
+  },
+  "arson": {
+   "phone": "ˈɑːsn",
+   "senses": [
+    "n. 纵火（法律用语，指故意放火烧毁财物的行为；an arson attack 一起纵火袭击）"
+   ],
+   "lemma": ""
+  },
+  "attempted": {
+   "phone": "əˈtemptɪd",
+   "senses": [
+    "adj. 未遂的（attempted attack = 未遂袭击；attempted murder 杀人未遂，是新闻固定说法）"
+   ],
+   "lemma": ""
+  },
+  "reconnaissance": {
+   "phone": "rɪˈkɒnɪsns",
+   "senses": [
+    "n. 侦察（军事用语，reconnaissance drones = 侦察无人机；口语常缩成 recon）"
+   ],
+   "lemma": ""
+  },
+  "crossings": {
+   "phone": "ˈkrɒsɪŋz",
+   "senses": [
+    "n. 过境点、口岸（border crossings 边境口岸；crossing 由 cross「穿过」加 -ing 构成）"
+   ],
+   "lemma": "crossing"
+  }
+ },
+ "sentences": [
+  {
+   "en": "Estonia's border with Russia was closed Tuesday following acts of sabotage targeting the defense sector that the country's domestic intelligence service blamed on Russia, part of a wider campaign by Moscow across Europe.",
+   "zh": "爱沙尼亚与俄罗斯的边境周二关闭。此前发生了一系列针对国防部门的破坏行动，该国国内情报机构把这些行动归咎于俄罗斯，认为它们是莫斯科在整个欧洲更大行动的一部分。",
+   "grammar": "<b>主干</b>：Estonia's border with Russia（主语）+ was closed（谓语）——「边境被关闭」。<br><b>时态语态</b>：was closed 是<b>一般过去时的被动语态</b>。新闻导语常用「was + 过去分词」交代刚发生的事，至于「谁关的」并不重要——政府下的令不言自明，重点落在「关了」这个结果上。<br><b>following</b>：这里是<b>介词</b>，不是分词，意思是「在……之后」，后面接名词短语 acts of sabotage；它交代关闭的直接原因，相当于 after。<br><b>targeting the defense sector</b>：<b>现在分词短语作后置定语</b>，修饰 acts，等于 which targeted the defense sector。用主动形式，因为破坏行动本身「以国防部门为目标」。<br><b>that the country's domestic intelligence service blamed on Russia</b>：<b>定语从句</b>，先行词其实是 acts of sabotage，因为中间的 targeting 短语插进来，从句被隔开了（分隔定语从句）。that 在从句里作 blamed 的<b>宾语</b>：blame sth on sb 即「把某事归咎于某人」。<br><b>part of a wider campaign…</b>：<b>同位语</b>（前面省略了 which is），补充说明这些破坏行动的性质——不是孤立事件，而是莫斯科在全欧洲行动的一部分。<br><b>中文语序</b>：英文先把结论「边境关闭」摆出来，再用 following 引出原因；中文习惯先讲原因，所以译文把「破坏行动」提到前面。",
+   "parse": [
+    {
+     "t": "Estonia's ",
+     "r": "s",
+     "g": 0
+    },
+    {
+     "t": "border ",
+     "r": "s",
+     "g": 0
+    },
+    {
+     "t": "with ",
+     "r": "s",
+     "g": 0
+    },
+    {
+     "t": "Russia ",
+     "r": "s",
+     "g": 0
+    },
+    {
+     "t": "was closed ",
+     "r": "v",
+     "g": 1
+    },
+    {
+     "t": "Tuesday ",
+     "r": "m",
+     "g": 2
+    },
+    {
+     "t": "following ",
+     "r": "m",
+     "g": 3
+    },
+    {
+     "t": "acts ",
+     "r": "m",
+     "g": 3
+    },
+    {
+     "t": "of sabotage ",
+     "r": "m",
+     "g": 3
+    },
+    {
+     "t": "targeting ",
+     "r": "m",
+     "g": 3
+    },
+    {
+     "t": "the defense sector ",
+     "r": "m",
+     "g": 3
+    },
+    {
+     "t": "that ",
+     "r": "c",
+     "g": 4
+    },
+    {
+     "t": "the country's ",
+     "r": "cs",
+     "g": 5
+    },
+    {
+     "t": "domestic intelligence service ",
+     "r": "cs",
+     "g": 5
+    },
+    {
+     "t": "blamed ",
+     "r": "cv",
+     "g": 6
+    },
+    {
+     "t": "on Russia, ",
+     "r": "m",
+     "g": 7
+    },
+    {
+     "t": "part ",
+     "r": "p",
+     "g": 8
+    },
+    {
+     "t": "of a wider campaign ",
+     "r": "p",
+     "g": 8
+    },
+    {
+     "t": "by Moscow ",
+     "r": "p",
+     "g": 8
+    },
+    {
+     "t": "across Europe.",
+     "r": "p",
+     "g": 8
+    }
+   ],
+   "audio": {
+    "us": "audio/2026-12-02/6665fa3e4b1d.mp3"
+   }
+  },
+  {
+   "en": "Estonia's internal security service, KAPO, said Russia's intelligence services were behind an arson attack in Tallinn in August on a defense company which produces military vehicles for Ukraine.",
+   "zh": "爱沙尼亚内部安全局（KAPO）表示，8 月塔林一家为乌克兰生产军用车辆的防务公司遭纵火，幕后是俄罗斯情报机构。",
+   "grammar": "<b>主干</b>：Estonia's internal security service（主语）+ said（谓语）+ 宾语从句。<br><b>KAPO</b>：<b>同位语</b>，用逗号隔开，说明前面那个机构名称的简称，读的时候稍作停顿。<br><b>省略 that 的宾语从句</b>：said 后面从 Russia's 一直到句末都是宾语，that 被省掉了。新闻英语里 say、think 后的 that 经常省略。<br><b>behind</b>：<b>表语</b>。本义「在……后面」，这里引申为「是……的幕后主使」——behind an attack 即「袭击是它干的」。这是理解全句的关键。<br><b>an arson attack in Tallinn in August on a defense company</b>：中心词是 attack，后面挂了三层修饰——地点（in Tallinn）、时间（in August）、对象（on a defense company）。英文可以这样一路往后堆，中文必须拆开重排。<br><b>which produces military vehicles for Ukraine</b>：<b>定语从句</b>，修饰 company，which 作<b>从句主语</b>。用<b>一般现在时</b> produces，因为这家公司平时就生产军用车辆，是长期状况，不是那一次袭击的事。<br><b>时态呼应</b>：主句 said 是过去时，从句 were 也用过去时，保持<b>时态一致</b>；中文靠「表示」和上下文体现，动词没有形态变化。",
+   "parse": [
+    {
+     "t": "Estonia's ",
+     "r": "s",
+     "g": 0
+    },
+    {
+     "t": "internal security service, ",
+     "r": "s",
+     "g": 0
+    },
+    {
+     "t": "KAPO, ",
+     "r": "s",
+     "g": 0
+    },
+    {
+     "t": "said ",
+     "r": "v",
+     "g": 1
+    },
+    {
+     "t": "Russia's ",
+     "r": "cs",
+     "g": 2
+    },
+    {
+     "t": "intelligence services ",
+     "r": "cs",
+     "g": 2
+    },
+    {
+     "t": "were ",
+     "r": "cv",
+     "g": 3
+    },
+    {
+     "t": "behind ",
+     "r": "cp",
+     "g": 4
+    },
+    {
+     "t": "an arson attack ",
+     "r": "cp",
+     "g": 4
+    },
+    {
+     "t": "in Tallinn ",
+     "r": "m",
+     "g": 5
+    },
+    {
+     "t": "in August ",
+     "r": "m",
+     "g": 6
+    },
+    {
+     "t": "on a defense company ",
+     "r": "cp",
+     "g": 7
+    },
+    {
+     "t": "which ",
+     "r": "c",
+     "g": 8
+    },
+    {
+     "t": "produces ",
+     "r": "cv",
+     "g": 9
+    },
+    {
+     "t": "military vehicles ",
+     "r": "co",
+     "g": 10
+    },
+    {
+     "t": "for Ukraine.",
+     "r": "co",
+     "g": 10
+    }
+   ],
+   "audio": {
+    "us": "audio/2026-12-02/184a5ed3e92a.mp3"
+   }
+  },
+  {
+   "en": "Following an attempted attack in November on another Estonian defense company that produces attack and reconnaissance drones, officials decided to close all five border crossings with Russia.",
+   "zh": "11 月，另一家生产攻击与侦察无人机的爱沙尼亚防务公司又遭未遂袭击，此后官员决定关闭与俄罗斯之间的全部五个边境口岸。",
+   "grammar": "<b>主干</b>：officials（主语）+ decided（谓语）+ to close…（宾语）。<br><b>Following</b>：<b>介词</b>，等于 after，「在……之后」，引导的整个名词短语作<b>时间状语</b>放在句首；后面接的是 an attempted attack，不是从句。<br><b>attempted</b>：<b>过去分词作定语</b>，修饰 attack，「未遂的」——已发生但没成功。attempted attack、attempted murder 都是新闻里的固定搭配。<br><b>that produces attack and reconnaissance drones</b>：<b>定语从句</b>修饰 company，that 作<b>从句主语</b>；produces 用一般现在时，说明这家公司的主业。attack 与 reconnaissance 两个名词并列修饰 drones，<b>and 单独成块</b>，读作「攻击无人机和侦察无人机」。<br><b>decided to close</b>：decide 后面接<b>不定式作宾语</b>，不能换成动名词（decided closing ✗）。这个不定式说明决定的内容，也就是关闭口岸。<br><b>all five border crossings</b>：all + 数词 + 复数名词，「全部五个」。爱沙尼亚与俄罗斯之间一共五个过境点，全关意味着陆路通道彻底中断。<br><b>close 的词义</b>：这里是「关闭」，不是「靠近」；close 作形容词才是「近的」。<br><b>句子节奏</b>：前半句用长状语交代起因，逗号后才是主句，读者要等很久才等到 officials——这是英文新闻常用的「先因后果」结构。",
+   "parse": [
+    {
+     "t": "Following ",
+     "r": "m",
+     "g": 0
+    },
+    {
+     "t": "an attempted attack ",
+     "r": "m",
+     "g": 0
+    },
+    {
+     "t": "in November ",
+     "r": "m",
+     "g": 1
+    },
+    {
+     "t": "on another ",
+     "r": "m",
+     "g": 2
+    },
+    {
+     "t": "Estonian defense company ",
+     "r": "m",
+     "g": 2
+    },
+    {
+     "t": "that ",
+     "r": "c",
+     "g": 3
+    },
+    {
+     "t": "produces ",
+     "r": "cv",
+     "g": 4
+    },
+    {
+     "t": "attack ",
+     "r": "co",
+     "g": 5
+    },
+    {
+     "t": "and ",
+     "r": "cc",
+     "g": 6
+    },
+    {
+     "t": "reconnaissance drones, ",
+     "r": "co",
+     "g": 7
+    },
+    {
+     "t": "officials ",
+     "r": "s",
+     "g": 8
+    },
+    {
+     "t": "decided ",
+     "r": "v",
+     "g": 9
+    },
+    {
+     "t": "to close ",
+     "r": "o",
+     "g": 10
+    },
+    {
+     "t": "all five border crossings ",
+     "r": "o",
+     "g": 10
+    },
+    {
+     "t": "with Russia.",
+     "r": "o",
+     "g": 10
+    }
+   ],
+   "audio": {
+    "us": "audio/2026-12-02/517fc02de4c0.mp3"
+   }
+  }
+ ]
+}

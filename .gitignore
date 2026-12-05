@@ -13,3 +13,7 @@ msg.json
 Thumbs.db
 __pycache__/
 *.pyc
+
+# 工作区本地数据与应用标记（机器相关，不入库）
+.workbuddy/
+*.genie
