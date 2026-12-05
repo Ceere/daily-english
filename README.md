@@ -98,6 +98,8 @@ python scripts/build_all.py
 
 发布这台机器上的应用：`python scripts/publish_sync.py` 打印目录 → 用该目录发布，返回的 `shareLink` 就是这台机器的固定链接，之后每期都往它上面覆盖。
 
+定时任务不随仓库走：新机器要在 WorkBuddy 里另建一个每天 8:00 的计划，让它读本仓库的 `SKILL.md` 按 0–8 步执行（先 `git pull --rebase`、查 `history.md` 幂等、构建验收、`publish_sync.py` + 发布、写 history/归档、`git push`）。
+
 ---
 
 ## 生词本

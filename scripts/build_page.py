@@ -199,6 +199,22 @@ def ensure_audio(lesson):
         if got:
             p["audio"] = got
 
+    # 这个日期下被引用不到的 mp3 都是旧文本留下的，清掉，保证任何机器构建出的
+    # audio/<日期>/ 内容一致（发布目录是整目录镜像，多出文件就成了差异）
+    used = set()
+    for s in lesson.get("sentences", []):
+        if s.get("audio", {}).get("us"):
+            used.add(os.path.basename(s["audio"]["us"]))
+    for p in lesson.get("phrases", []) or []:
+        for v in (p.get("audio") or {}).values():
+            used.add(os.path.basename(v))
+    for name in os.listdir(folder):
+        if name.endswith(".mp3") and name not in used:
+            try:
+                os.remove(os.path.join(folder, name))
+            except OSError:
+                pass
+
     prune_audio()
     print("音频 新生成 %d / 复用 %d / 失败 %d" % (stat["made"], stat["reused"], stat["failed"]))
     return stat
