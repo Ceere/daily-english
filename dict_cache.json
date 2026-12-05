@@ -1,0 +1,4137 @@
+{
+ "the": {
+  "phone": "ðə; ði",
+  "senses": [
+   "art. 这；那",
+   "adv. 更加（用于比较级，最高级前）"
+  ],
+  "lemma": ""
+ },
+ "supreme": {
+  "phone": "suːˈpriːm; sjuːˈpriːm",
+  "senses": [
+   "adj. 最高的，至高无上的；（政府、司法或军事机构）拥有最高权力的",
+   "n. 奶油沙司"
+  ],
+  "lemma": ""
+ },
+ "court": {
+  "phone": "kɔːt",
+  "senses": [
+   "n. 法院，法庭；球场",
+   "v. 奉承，讨好；设法取得，追求"
+  ],
+  "lemma": ""
+ },
+ "on": {
+  "phone": "ɒn",
+  "senses": [
+   "prep. 在……上（表示接触、附着、由……支撑或移动到……上）；向，朝，对着",
+   "adv. 在上面；穿上，穿着"
+  ],
+  "lemma": ""
+ },
+ "tuesday": {
+  "phone": "ˈtjuːzdeɪ; ˈtjuːzdi",
+  "senses": [
+   "n. 星期二"
+  ],
+  "lemma": ""
+ },
+ "weighed": {
+  "phone": "weɪd",
+  "senses": [
+   "v. weigh 的过去式和过去分词：称重，量重量（确定某物的重量）；重量为，重"
+  ],
+  "lemma": "weigh"
+ },
+ "whether": {
+  "phone": "ˈweðə(r)",
+  "senses": [
+   "conj. 是否（表选择或可能性）；不管，无论",
+   "pron. <古>两个中的哪一个"
+  ],
+  "lemma": ""
+ },
+ "can": {
+  "phone": "kæn; kən",
+  "senses": [
+   "v. （表示有能力做或能够发生）能，会；（表示可能性）可以，能",
+   "n. 罐，听；（装液体、垃圾等带盖的）金属容器，塑料容器"
+  ],
+  "lemma": ""
+ },
+ "a": {
+  "phone": "ə; eɪ",
+  "senses": [
+   "art. 一；任一"
+  ],
+  "lemma": ""
+ },
+ "pilot's": {
+  "phone": "",
+  "senses": [
+   "n. 试点研究，初步研究，预试验：在进行正式研究之前进行的小规模研究，旨在测试研究方法的可行性和有效"
+  ],
+  "lemma": ""
+ },
+ "plane": {
+  "phone": "pleɪn",
+  "senses": [
+   "n. 飞机；（几何学中的）平面",
+   "adj. 平的，平坦的；二维平面的，二维空间的"
+  ],
+  "lemma": ""
+ },
+ "after": {
+  "phone": "ˈɑːftə(r)",
+  "senses": [
+   "prep. 在……之后；紧接着",
+   "conj. 在……以后"
+  ],
+  "lemma": ""
+ },
+ "he": {
+  "phone": "hiː; hi",
+  "senses": [
+   "pron. 他；（泛指的）人",
+   "n. 男性，男子；雄性动物"
+  ],
+  "lemma": ""
+ },
+ "tried": {
+  "phone": "traɪd",
+  "senses": [
+   "adj. 经过验证的，可靠的",
+   "v. 试图，努力；试用，试做，试验"
+  ],
+  "lemma": "try"
+ },
+ "to": {
+  "phone": "tuː; tə",
+  "senses": [
+   "prep. 朝；位于……",
+   "adv. （门等）关上"
+  ],
+  "lemma": ""
+ },
+ "illegally": {
+  "phone": "ɪˈliːɡəli",
+  "senses": [
+   "adv. 非法地，违法地"
+  ],
+  "lemma": ""
+ },
+ "transport": {
+  "phone": "ˈtrænspɔːt; trænˈspɔːt",
+  "senses": [
+   "n. 运输，运送；交通工具，运输方式",
+   "v. （用交通工具）运输，运送；（以自然方式）运输，传播"
+  ],
+  "lemma": ""
+ },
+ "passenger's": {
+  "phone": "",
+  "senses": [
+   "n. 乘客座位，副驾驶座（汽车等车辆中驾驶员旁边供乘客乘坐的前排座位）"
+  ],
+  "lemma": ""
+ },
+ "of": {
+  "phone": "ɒv; əv",
+  "senses": [
+   "prep. ……的，属于；……的一部分"
+  ],
+  "lemma": ""
+ },
+ "beer": {
+  "phone": "bɪə(r)",
+  "senses": [
+   "n. 啤酒；一杯（或一瓶，一罐）啤酒",
+   "【名】 （Beer）（法、德、俄、罗、捷、瑞典）贝尔，（英、西、南非）比尔（人名）"
+  ],
+  "lemma": ""
+ },
+ "village": {
+  "phone": "ˈvɪlɪdʒ",
+  "senses": [
+   "n. 乡村，村庄；在乡村的，乡村的"
+  ],
+  "lemma": ""
+ },
+ "that": {
+  "phone": "ðæt",
+  "senses": [
+   "det. 那，那个；那，那种",
+   "pron. 那，那个；那，那种"
+  ],
+  "lemma": ""
+ },
+ "alcohol": {
+  "phone": "ˈælkəhɒl",
+  "senses": [
+   "n. 含酒精饮品，酒；酒精，乙醇"
+  ],
+  "lemma": ""
+ },
+ "case": {
+  "phone": "keɪs",
+  "senses": [
+   "n. 具体情况，实例；病例，病案",
+   "v. 围绕，包盖；（盗抢前）探察，踩点儿"
+  ],
+  "lemma": ""
+ },
+ "could": {
+  "phone": "kʊd; kəd",
+  "senses": [
+   "v. （礼貌地请求许可）可以，能；（礼貌地请求别人做事）能，能否",
+   "v. 能（can的过去式）"
+  ],
+  "lemma": ""
+ },
+ "national": {
+  "phone": "ˈnæʃnəl; ˈnæʃənəl",
+  "senses": [
+   "adj. 国家的，全国的；国家所有的，国立的",
+   "n. 国民，侨民；全国性比赛"
+  ],
+  "lemma": ""
+ },
+ "standard": {
+  "phone": "ˈstændəd",
+  "senses": [
+   "n. （品质的）标准，水平，规范；正常的水平，应达到的标准",
+   "adj. 普通的，标准的；（大小、尺寸、式样等）常规的，一般性的"
+  ],
+  "lemma": ""
+ },
+ "for": {
+  "phone": "fɔː(r); fə(r)",
+  "senses": [
+   "prep. （表示对象、用途等）给，对；为了，以帮助",
+   "conj. 因为，由于"
+  ],
+  "lemma": ""
+ },
+ "what": {
+  "phone": "wɒt",
+  "senses": [
+   "det. 什么，什么样的；（指数量的全部）所……的",
+   "pron. 什么；（感叹）多么"
+  ],
+  "lemma": ""
+ },
+ "constitutes": {
+  "phone": "",
+  "senses": [
+   "v. 构成，组成（constitute 的第三人称单数形式）；等于，可被视为"
+  ],
+  "lemma": "constitute"
+ },
+ "an": {
+  "phone": "æn; ən",
+  "senses": [
+   "det. 一个（用于元音前）",
+   "art. 一（在元音音素前）"
+  ],
+  "lemma": ""
+ },
+ "excessive": {
+  "phone": "ɪkˈsesɪv; ekˈsesɪv",
+  "senses": [
+   "adj. 过度的，过多的"
+  ],
+  "lemma": ""
+ },
+ "fine": {
+  "phone": "faɪn",
+  "senses": [
+   "adj. 令人满意的，可以接受的；值得崇敬的",
+   "adv. 很，很好；精致地，精美地"
+  ],
+  "lemma": ""
+ },
+ "or": {
+  "phone": "ɔː(r)",
+  "senses": [
+   "conj. （用以引出另一种可能性）或，或者，还是；（用于否定动词后）也不",
+   "n. （电子）（逻辑电路的）或（OR）；（纹章）金色，黄色"
+  ],
+  "lemma": ""
+ },
+ "property": {
+  "phone": "ˈprɒpəti",
+  "senses": [
+   "n. 所有物，财产；地产，房地产"
+  ],
+  "lemma": ""
+ },
+ "justices": {
+  "phone": "ˈdʒʌstɪsɪz",
+  "senses": [
+   "n. 法官，大法官（justice 的复数）"
+  ],
+  "lemma": "justice"
+ },
+ "across": {
+  "phone": "əˈkrɒs",
+  "senses": [
+   "adv. 从一边到另一边；在……对面",
+   "prep. 从一边到另一边；横过，穿过"
+  ],
+  "lemma": ""
+ },
+ "ideological": {
+  "phone": "ˌaɪdiəˈlɒdʒɪkl",
+  "senses": [
+   "adj. 思想体系的，意识形态的"
+  ],
+  "lemma": ""
+ },
+ "spectrum": {
+  "phone": "ˈspektrəm",
+  "senses": [
+   "n. 范围，幅度；光谱"
+  ],
+  "lemma": ""
+ },
+ "appeared": {
+  "phone": "əˈpɪəd",
+  "senses": [
+   "v. 似乎，看来，显得；出现，显现"
+  ],
+  "lemma": "appear"
+ },
+ "be": {
+  "phone": "biː; bi",
+  "senses": [
+   "aux. 被（用于被动语态）；正，正在（用于进行时）",
+   "v. 是；有，存在"
+  ],
+  "lemma": ""
+ },
+ "skeptical": {
+  "phone": "ˈskeptɪk(ə)l",
+  "senses": [
+   "adj. 不相信的，持怀疑态度的；（哲）怀疑论的，不可知论的"
+  ],
+  "lemma": ""
+ },
+ "year-old": {
+  "phone": "",
+  "senses": [
+   "adj. 一岁的；用于数词后构成复合形容词时表示……岁",
+   "n. ……岁的人（尤指孩子）"
+  ],
+  "lemma": ""
+ },
+ "pilot": {
+  "phone": "ˈpaɪlət",
+  "senses": [
+   "n. 飞行员；领航员",
+   "adj. 试点的；（电信）控制引导信号"
+  ],
+  "lemma": ""
+ },
+ "claims": {
+  "phone": "kleɪmz",
+  "senses": [
+   "n. 声称，说法；要求，请求权",
+   "v. 要求，索取，申领，索赔；声称，主张（claim 的第三人称单数形式）"
+  ],
+  "lemma": "claim"
+ },
+ "his": {
+  "phone": "hɪz; ɪz",
+  "senses": [
+   "det. 他的，它的（指雄性动物）",
+   "pron. 他的"
+  ],
+  "lemma": ""
+ },
+ "violates": {
+  "phone": "ˈvaɪəleɪts",
+  "senses": [
+   "v. 违反，违背，违犯（法律、协议、规则、承诺等）；侵犯，侵害（隐私、权利、安宁等）"
+  ],
+  "lemma": "violate"
+ },
+ "constitutional": {
+  "phone": "ˌkɒnstɪˈtjuːʃənl; ˌkɒnstəˈtjuːʃənəl",
+  "senses": [
+   "adj. 宪法的；宪法规定的，合乎宪法的",
+   "n. <旧>保健散步"
+  ],
+  "lemma": ""
+ },
+ "protections": {
+  "phone": "prəˈtekʃnz",
+  "senses": [
+   "n. 保护（protection 的复数），保护措施、保障；（电气、自动化）保护动作"
+  ],
+  "lemma": "protection"
+ },
+ "against": {
+  "phone": "əˈɡenst; əˈɡeɪnst",
+  "senses": [
+   "prep. 反对；（行为）违背……"
+  ],
+  "lemma": ""
+ },
+ "fines": {
+  "phone": "faɪnz",
+  "senses": [
+   "n. 罚款，罚金（fine 的复数）；细粉，粉末",
+   "v. 对……处以罚款，处……以罚金（fine 的第三人称单数）；使精细"
+  ],
+  "lemma": "fine"
+ },
+ "you": {
+  "phone": "juː",
+  "senses": [
+   "pron. 你；你们",
+   "n. （柬）尤；（东南亚国家华语）猷"
+  ],
+  "lemma": ""
+ },
+ "take": {
+  "phone": "teɪk",
+  "senses": [
+   "v. 携带，拿走；带去，引领",
+   "n. （一次拍摄的）镜头，场景；收入量"
+  ],
+  "lemma": ""
+ },
+ "so": {
+  "phone": "səʊ",
+  "senses": [
+   "adv. （表程度）如此，这么；也一样（用于倒装）",
+   "conj. 所以，因此；以便，为了（表目的）"
+  ],
+  "lemma": ""
+ },
+ "can't": {
+  "phone": "kɑːnt",
+  "senses": [
+   "contr. 不能（can not）"
+  ],
+  "lemma": ""
+ },
+ "bring": {
+  "phone": "brɪŋ",
+  "senses": [
+   "v. 拿来，带来；使……转入（新的话题）",
+   "【名】 （Bring）（英、瑞典）布林（人名）"
+  ],
+  "lemma": ""
+ },
+ "more": {
+  "phone": "mɔː(r)",
+  "senses": [
+   "det. （数、量等）更多的，更大的（much、a lot of 和 many 的比较级）",
+   "pron. （数、量等）更多的，更大的（much、a lot of 和 many 的比较级）"
+  ],
+  "lemma": "much"
+ },
+ "into": {
+  "phone": "ˈɪntuː",
+  "senses": [
+   "prep. 到……里面；触及，碰撞",
+   "【名】 （Into）（美）因托（人名）"
+  ],
+  "lemma": ""
+ },
+ "town": {
+  "phone": "taʊn",
+  "senses": [
+   "n. 城镇，市镇；（生活、工作或刚提到的）城镇",
+   "【名】 （Town）（英）汤（人名）"
+  ],
+  "lemma": ""
+ },
+ "said": {
+  "phone": "sed",
+  "senses": [
+   "adj. <法律>上述的，该……",
+   "v. 说，讲；宣称，说明"
+  ],
+  "lemma": ""
+ },
+ "it": {
+  "phone": "ɪt",
+  "senses": [
+   "pron. 它，这，那（指已提到或将提及的事物、无生命的东西、动物、植物、活动、经验、抽象观念等）",
+   "n. （捉迷藏等儿童游戏中的）捉人者，找人者；意大利苦艾酒，味美思酒"
+  ],
+  "lemma": ""
+ },
+ "just": {
+  "phone": "dʒʌst",
+  "senses": [
+   "adv. 正好，恰好；正当……时",
+   "adj. 正义的，公平的；应得的，合理的"
+  ],
+  "lemma": ""
+ },
+ "kind": {
+  "phone": "kaɪnd",
+  "senses": [
+   "n. 种类；同类的人",
+   "adj. 宽容的，体贴的，亲切友好的；温和的，无害的"
+  ],
+  "lemma": ""
+ },
+ "has": {
+  "phone": "hæz; həz; əz",
+  "senses": [
+   "v. 有，吃，得到，从事，允许，雇用，享有（have的第三人称单数）；（亲属关系中）接受"
+  ],
+  "lemma": "have"
+ },
+ "dollar": {
+  "phone": "ˈdɒlə(r)",
+  "senses": [
+   "n. 美元；元（美国、加拿大、澳大利亚等许多国家的货币单位，1 dollar = 100 cents）"
+  ],
+  "lemma": ""
+ },
+ "held": {
+  "phone": "held",
+  "senses": [
+   "v. hold 的过去式和过去分词，可译为“抓住，托住”“按住，捂住”“拥抱”“举行”等",
+   "adj. 被控制的，被占领的，被持有的（常作定语并用于复合词…"
+  ],
+  "lemma": "hold"
+ },
+ "near": {
+  "phone": "nɪə(r)",
+  "senses": [
+   "adv. 距离不远，在附近；不久，很快",
+   "prep. 在......附近，靠近；接近（某时间、某事件）"
+  ],
+  "lemma": ""
+ },
+ "month": {
+  "phone": "mʌnθ",
+  "senses": [
+   "n. 月，月份；一个月的时间"
+  ],
+  "lemma": ""
+ },
+ "high": {
+  "phone": "haɪ",
+  "senses": [
+   "adj. 高的；富含……的",
+   "n. 最高水平，最大数量；兴奋，高兴"
+  ],
+  "lemma": ""
+ },
+ "friday": {
+  "phone": "ˈfraɪdeɪ; ˈfraɪdi",
+  "senses": [
+   "n. 星期五；忠仆"
+  ],
+  "lemma": ""
+ },
+ "having": {
+  "phone": "ˈhævɪŋ",
+  "senses": [
+   "v. 有，拥有，具有（have 的现在分词／动名词）；接动作性名词表示进行、经历、吃、喝等"
+  ],
+  "lemma": "have"
+ },
+ "risen": {
+  "phone": "ˈrɪzn",
+  "senses": [
+   "v. rise 的过去分词：升高，上涨；站起来，起立",
+   "adj. （太阳、月亮等天体）升起的，即位于地平线以上的；复活的，死而复生的（多用于宗教语境）"
+  ],
+  "lemma": "rise"
+ },
+ "over": {
+  "phone": "ˈəʊvə(r)",
+  "senses": [
+   "adv. 向下，倒下；翻过，翻转",
+   "prep. 盖在……上面；悬在……上面"
+  ],
+  "lemma": ""
+ },
+ "past": {
+  "phone": "pɑːst",
+  "senses": [
+   "adj. 过去的，昔日的；刚过去的，刚结束的",
+   "n. 过去，昔日（the past）；往事，经历"
+  ],
+  "lemma": ""
+ },
+ "eight": {
+  "phone": "eɪt",
+  "senses": [
+   "num. 八；八个",
+   "adj. 八的"
+  ],
+  "lemma": ""
+ },
+ "sessions": {
+  "phone": "ˈseʃ(ə)nz",
+  "senses": [
+   "n. 会议；会期（session 的复数）"
+  ],
+  "lemma": "session"
+ },
+ "as": {
+  "phone": "æz; əz",
+  "senses": [
+   "prep. 作为；以……身份",
+   "adv. （程度或数量上）同样，一样；例如，诸如"
+  ],
+  "lemma": "a"
+ },
+ "trade": {
+  "phone": "treɪd",
+  "senses": [
+   "n. 贸易，买卖；行业",
+   "v. 做买卖，做生意；营运，营业"
+  ],
+  "lemma": ""
+ },
+ "sent": {
+  "phone": "sent",
+  "senses": [
+   "v. 送，寄出，派遣（send 的过去式和过去分词）；驱逐离场",
+   "adj. 已寄出的，已发送的（常作定语，多用于邮件、消息等）"
+  ],
+  "lemma": "send"
+ },
+ "investors": {
+  "phone": "ɪnˈvestər",
+  "senses": [
+   "n. （经）投资者（investor 的复数），投资人，投资方"
+  ],
+  "lemma": "investor"
+ },
+ "fleeing": {
+  "phone": "ˈfliːɪŋ",
+  "senses": [
+   "v. 逃离，逃跑（flee 的现在分词/动名词）；<书面>突然消失，消逝（flee 的不及物用法）"
+  ],
+  "lemma": "flee"
+ },
+ "assets": {
+  "phone": "ˈæsets",
+  "senses": [
+   "n. 有利条件，有价值的人或物（asset 的复数）；资产，财产"
+  ],
+  "lemma": "asset"
+ },
+ "rally": {
+  "phone": "ˈræli",
+  "senses": [
+   "v. 召集，集合；公开支持（或反对）",
+   "n. 集会，大会；赛车，汽车拉力赛"
+  ],
+  "lemma": ""
+ },
+ "accelerated": {
+  "phone": "əkˈseləreɪtɪd",
+  "senses": [
+   "adj. 加速的，加快的；（教育）速成的，跳级的。",
+   "v. accelerate 的过去式和过去分词；（使）加速，加快，促进。"
+  ],
+  "lemma": "accelerate"
+ },
+ "november": {
+  "phone": "nəʊˈvembə(r)",
+  "senses": [
+   "n. 十一月；（北约音标字母）代表字母 N 的代码词"
+  ],
+  "lemma": ""
+ },
+ "when": {
+  "phone": "wen",
+  "senses": [
+   "adv. 什么时候；什么情况下",
+   "pron. 什么时候；何时（多用于 since、till、until 等之后）"
+  ],
+  "lemma": ""
+ },
+ "us": {
+  "phone": "ʌs; əs",
+  "senses": [
+   "pron. 我们"
+  ],
+  "lemma": ""
+ },
+ "data": {
+  "phone": "ˈdeɪtə; ˈdɑːtə",
+  "senses": [
+   "n. 数据，资料；（储存在计算机中的）数据资料",
+   "【名】 （Data）（日）驮太，（印、葡）达塔（人名）"
+  ],
+  "lemma": "datum"
+ },
+ "bets": {
+  "phone": "bets",
+  "senses": [
+   "abbr. 北京英语水平考试（Beijing English Testing System）",
+   "n. （俄）贝茨"
+  ],
+  "lemma": "bet"
+ },
+ "federal": {
+  "phone": "ˈfedərəl",
+  "senses": [
+   "adj. 联邦（制）的；（与）联邦政府（有关）的",
+   "n. 联邦探员，联邦政府官员；（美国南北战争时期）北部联邦政府支持者"
+  ],
+  "lemma": ""
+ },
+ "reserve": {
+  "phone": "rɪˈzɜːv",
+  "senses": [
+   "v. 预订；保留，预留",
+   "n. 储备（量），储藏（量）；含蓄，寡言"
+  ],
+  "lemma": ""
+ },
+ "would": {
+  "phone": "wʊd; wəd",
+  "senses": [
+   "v. 将，将会（will 的过去式，用于转述）；会......（用于提出意见或征求建议时）"
+  ],
+  "lemma": "will"
+ },
+ "policy": {
+  "phone": "ˈpɒləsi",
+  "senses": [
+   "n. 政策，方针；(处事) 原则，策略"
+  ],
+  "lemma": ""
+ },
+ "markets": {
+  "phone": "ˈmɑːrkɪts",
+  "senses": [
+   "n. 市场，集市（market 的复数）；商业上的市场、销路",
+   "v. 出售，推销（market 的第三人称单数）"
+  ],
+  "lemma": "market"
+ },
+ "are": {
+  "phone": "ɑː(r); ə(r)",
+  "senses": [
+   "v. 是；be 的现在时复数形式及第二人称单数形式（there are 表示“有、存在”",
+   "n. 公亩（面积单位，等于 100 平方米，符号为 a）"
+  ],
+  "lemma": "be"
+ },
+ "now": {
+  "phone": "naʊ",
+  "senses": [
+   "adv. 现在，此刻；马上，立刻",
+   "adj. 现在的；<非正式>流行的，时髦的"
+  ],
+  "lemma": ""
+ },
+ "pricing": {
+  "phone": "ˈpraɪsɪŋ",
+  "senses": [
+   "n. 定价；标价",
+   "v. 给……定价（price 的现在分词/动名词）"
+  ],
+  "lemma": "price"
+ },
+ "in": {
+  "phone": "ɪn",
+  "senses": [
+   "prep. 在……内，在……里（面），在（某地）；进……里",
+   "adv. 进入，朝里，向中间；在里头，在屋里，在家（或在工作处）"
+  ],
+  "lemma": ""
+ },
+ "december": {
+  "phone": "dɪˈsembə(r)",
+  "senses": [
+   "n. 十二月，公历（西方历法）中的第十二个月，也是一年的最后一个月"
+  ],
+  "lemma": ""
+ },
+ "risk": {
+  "phone": "rɪsk",
+  "senses": [
+   "n. 危险，风险；危险的人（或事物），隐患",
+   "v. 使遭受（失去、毁坏或伤害的）危险；冒......的危险，担......的风险"
+  ],
+  "lemma": ""
+ },
+ "intensified": {
+  "phone": "ɪnˈtensɪfaɪd",
+  "senses": [
+   "adj. 加强的，强化的",
+   "v. 增强，加剧，加强（intensify 的过去式与过去分词）"
+  ],
+  "lemma": "intensify"
+ },
+ "supporting": {
+  "phone": "səˈpɔːtɪŋ",
+  "senses": [
+   "adj. 配角的，次要的；支持的，辅助性的，配套的",
+   "v. 支持；供养（support 的现在分词）"
+  ],
+  "lemma": "support"
+ },
+ "analysts": {
+  "phone": "ˈæn(ə)lɪsts",
+  "senses": [
+   "n. 分析师，分析家；金融及市场分析师"
+  ],
+  "lemma": "analyst"
+ },
+ "year": {
+  "phone": "jɪə(r); jɜː(r)",
+  "senses": [
+   "n. 年，日历年；年，一年时间"
+  ],
+  "lemma": ""
+ },
+ "treasury": {
+  "phone": "ˈtreʒəri",
+  "senses": [
+   "n. 财政部；大量珍品，宝藏"
+  ],
+  "lemma": ""
+ },
+ "fell": {
+  "phone": "fel",
+  "senses": [
+   "n. （尤指英格兰北部的）山（冈），丘陵，高沼地；采伐的木材数量",
+   "v. 砍伐；击倒"
+  ],
+  "lemma": "fall"
+ },
+ "one-week": {
+  "phone": "wʌn wiːk",
+  "senses": [
+   "n. 一周，一星期，一个星期"
+  ],
+  "lemma": ""
+ },
+ "low": {
+  "phone": "ləʊ",
+  "senses": [
+   "adj. 低的，矮的；在底部的",
+   "adv. 在（或向）低位置；低于通常（或期望）的水平"
+  ],
+  "lemma": ""
+ },
+ "while": {
+  "phone": "waɪl",
+  "senses": [
+   "conj. 当……的时候；与……同时",
+   "n. 一段时间；同时"
+  ],
+  "lemma": ""
+ },
+ "yen": {
+  "phone": "jen",
+  "senses": [
+   "n. 日元，日圆（日本货币单位）；渴望，热望",
+   "vi. 渴望，热望"
+  ],
+  "lemma": ""
+ },
+ "steadied": {
+  "phone": "",
+  "senses": [
+   "vt. 使……固定不动；使……情绪稳定（steady 的过去式和过去分词）",
+   "vi. 变得稳定；变得镇静（steady 的过去式和过去分词）"
+  ],
+  "lemma": "steady"
+ },
+ "japanese": {
+  "phone": "ˌdʒæpəˈniːz",
+  "senses": [
+   "adj. 日本（人）的；日语的",
+   "n. 日本人；日语"
+  ],
+  "lemma": ""
+ },
+ "prices": {
+  "phone": "praisiz",
+  "senses": [
+   "n. 价格，物价（price 的复数）",
+   "v. 给……定价；查明……的价格（price 的第三人称单数）"
+  ],
+  "lemma": "price"
+ },
+ "everything": {
+  "phone": "ˈevriθɪŋ",
+  "senses": [
+   "pron. 每件事物，（有关的）一切，万事；形势，情况",
+   "n. （Everything）（印、美、澳）艾维辛（人名）"
+  ],
+  "lemma": ""
+ },
+ "from": {
+  "phone": "frɒm; frəm",
+  "senses": [
+   "prep. 从，从……起，从……开始；从……（到……）",
+   "n. （From）（美）弗罗姆（人名）"
+  ],
+  "lemma": ""
+ },
+ "changing": {
+  "phone": "ˈtʃeɪndʒɪŋ",
+  "senses": [
+   "adj. 变化中的，改变中的",
+   "v. 改变，变化；更换，替换"
+  ],
+  "lemma": "change"
+ },
+ "consumer": {
+  "phone": "kənˈsjuːmə(r)",
+  "senses": [
+   "n. 消费者，顾客，用户；食用者，使用者，消耗者"
+  ],
+  "lemma": ""
+ },
+ "and": {
+  "phone": "ænd; ənd",
+  "senses": [
+   "conj. （用于并列连接）和，与，及；（表示结果）于是，就",
+   "n. 逻辑与（AND）"
+  ],
+  "lemma": ""
+ },
+ "there": {
+  "phone": "ðeə(r); ðə",
+  "senses": [
+   "adv. 在那里；在那边",
+   "int. 你瞧"
+  ],
+  "lemma": ""
+ },
+ "is": {
+  "phone": "ɪz",
+  "senses": [
+   "v. 是（be 的第三人称单数）"
+  ],
+  "lemma": "be"
+ },
+ "makers": {
+  "phone": "",
+  "senses": [
+   "n. 迈克（美国一家公司）"
+  ],
+  "lemma": "maker"
+ },
+ "act": {
+  "phone": "ækt",
+  "senses": [
+   "v. 行动；举动，表现",
+   "n. 行为，行动；法案"
+  ],
+  "lemma": ""
+ },
+ "arrives": {
+  "phone": "",
+  "senses": [
+   "v．到达，抵达：到达某地或达到某个状态。"
+  ],
+  "lemma": "arrive"
+ },
+ "ahead": {
+  "phone": "əˈhed",
+  "senses": [
+   "adv. 在前面，朝前面；领先，占优势",
+   "adj. 在前的，提前的"
+  ],
+  "lemma": ""
+ },
+ "next": {
+  "phone": "nekst",
+  "senses": [
+   "adj. 下一个的，接下来的；（时间）紧接着来到的，下次的",
+   "adv. 紧接着，随后；仅次于"
+  ],
+  "lemma": ""
+ },
+ "meeting": {
+  "phone": "ˈmiːtɪŋ",
+  "senses": [
+   "n. 会议，集会；偶遇，会面",
+   "v. 会面；会合（meet 的现在分词形式）"
+  ],
+  "lemma": "meet"
+ },
+ "at": {
+  "phone": "æt; ət",
+  "senses": [
+   "prep. 在（表示存在或出现的地点、场所、位置、空间）；在……岁时",
+   "n. 阿特（老挝货币基本单位att）；砹（极不稳定放射性元素）"
+  ],
+  "lemma": ""
+ },
+ "unofficial": {
+  "phone": "ˌʌnəˈfɪʃl",
+  "senses": [
+   "adj. （多作定语）非官方的，未经官方批准或授权的；非正式的，未经正式程序确认的"
+  ],
+  "lemma": ""
+ },
+ "start": {
+  "phone": "stɑːt",
+  "senses": [
+   "v. 开始，着手；（使）发生",
+   "n. 开始，开端；启程，启动"
+  ],
+  "lemma": ""
+ },
+ "holiday": {
+  "phone": "ˈhɒlədeɪ; ˈhɒlədi",
+  "senses": [
+   "n. 假日；度假期",
+   "v. 度假"
+  ],
+  "lemma": ""
+ },
+ "shopping": {
+  "phone": "ˈʃɒpɪŋ",
+  "senses": [
+   "n. 购物；<英>从商店采买的东西",
+   "v. 购物；逛商店"
+  ],
+  "lemma": "shop"
+ },
+ "season": {
+  "phone": "ˈsiːzn",
+  "senses": [
+   "n. 季节；（某种特殊气候的）季",
+   "v. 加调料，给……调味；给……增添趣味"
+  ],
+  "lemma": ""
+ },
+ "well": {
+  "phone": "wel",
+  "senses": [
+   "adv. 顺利地，令人满意地；熟练地，技术好地",
+   "adj. 健康的；令人满意的"
+  ],
+  "lemma": ""
+ },
+ "thanksgiving": {
+  "phone": "ˌθæŋksˈɡɪvɪŋ",
+  "senses": [
+   "n. 感恩"
+  ],
+  "lemma": ""
+ },
+ "which": {
+  "phone": "wɪtʃ",
+  "senses": [
+   "pron. 哪一个，哪一些；（指明事物）……的那个，……的那些",
+   "det. 哪一个，哪一些；（指明事物）……的那个，……的那些"
+  ],
+  "lemma": ""
+ },
+ "may": {
+  "phone": "meɪ",
+  "senses": [
+   "aux. 可能，也许（表示某情况是可能的）；可以（征求同意或表示允许）",
+   "n. 山楂花；五月（May）"
+  ],
+  "lemma": ""
+ },
+ "expensive": {
+  "phone": "ɪkˈspensɪv",
+  "senses": [
+   "adj. 花钱多的，昂贵的；（错误或决定）代价高的"
+  ],
+  "lemma": ""
+ },
+ "this": {
+  "phone": "ðɪs",
+  "senses": [
+   "pron. 这，这个；这样",
+   "adj. 这，这个（离说话人较近的）"
+  ],
+  "lemma": ""
+ },
+ "rising": {
+  "phone": "ˈraɪzɪŋ",
+  "senses": [
+   "adj. （级别、地位或声誉）提高的；升起的，增加的，向上斜的",
+   "n. 造反，起义；上升"
+  ],
+  "lemma": "rise"
+ },
+ "food": {
+  "phone": "fuːd",
+  "senses": [
+   "n. （植物生长的）养料；食物，食品"
+  ],
+  "lemma": ""
+ },
+ "business": {
+  "phone": "ˈbɪznəs",
+  "senses": [
+   "n. 商业，买卖，生意；商务，公事"
+  ],
+  "lemma": ""
+ },
+ "group": {
+  "phone": "ɡruːp",
+  "senses": [
+   "n. 集体，团体；组，群",
+   "v. （使）成组，聚集；将……分类"
+  ],
+  "lemma": ""
+ },
+ "will": {
+  "phone": "wɪl",
+  "senses": [
+   "v. 将，将要；请（请求某人做某事）",
+   "n. 意志，决心，毅力；意愿，心愿"
+  ],
+  "lemma": ""
+ },
+ "release": {
+  "phone": "rɪˈliːs",
+  "senses": [
+   "v. 释放，放走；放开，松开",
+   "n. 释放，获释；排放，泄漏"
+  ],
+  "lemma": ""
+ },
+ "its": {
+  "phone": "ɪts",
+  "senses": [
+   "pron. 它的，其（it 的所有格形式）"
+  ],
+  "lemma": ""
+ },
+ "survey": {
+  "phone": "ˈsɜːveɪ; səˈveɪ",
+  "senses": [
+   "n. 民意调查，民意测验；考察，调查",
+   "v. 做民意测验，做民意调查；（尤指认真地）审视，检查"
+  ],
+  "lemma": ""
+ },
+ "economists": {
+  "phone": "ɪˈkɑːnəmɪsts",
+  "senses": [
+   "n. 经济学者，经济学家（economist 的复数形式）"
+  ],
+  "lemma": "economist"
+ },
+ "expect": {
+  "phone": "ɪkˈspekt",
+  "senses": [
+   "v. 期待；预计"
+  ],
+  "lemma": ""
+ },
+ "show": {
+  "phone": "ʃəʊ",
+  "senses": [
+   "v. 显示，表明；给……看，出示",
+   "n. 演出，歌舞表演；（电视或广播）节目"
+  ],
+  "lemma": ""
+ },
+ "remains": {
+  "phone": "rɪˈmeɪnz",
+  "senses": [
+   "n. 剩余物，残留物；遗体，遗骸",
+   "v. 仍然是，保持不变；逗留，留下"
+  ],
+  "lemma": "remain"
+ },
+ "inflation": {
+  "phone": "ɪnˈfleɪʃ(ə)n",
+  "senses": [
+   "n. 通货膨胀，通胀率；充气，膨胀，增大"
+  ],
+  "lemma": ""
+ },
+ "puts": {
+  "phone": "pʊts",
+  "senses": [
+   "v. 放置，安放；使处于（某种状态），使受到影响",
+   "n. 卖出选择权，看跌期权（put 的复数，金融中指 put options）"
+  ],
+  "lemma": "put"
+ },
+ "united": {
+  "phone": "juˈnaɪtɪd",
+  "senses": [
+   "adj. 团结的，统一的；共同的，一致的",
+   "v. （使）联合，（使）团结（unite 的过去式和过去分词形式）"
+  ],
+  "lemma": "unite"
+ },
+ "states": {
+  "phone": "steɪts",
+  "senses": [
+   "n. 状态，状况；国家",
+   "vt. 陈述，说明（state 的第三人称单数）；规定，公布，载明（state 的第三人称单数）"
+  ],
+  "lemma": "state"
+ },
+ "another": {
+  "phone": "əˈnʌðə(r)",
+  "senses": [
+   "det. （同类的）另一，又一；（不同类的）另外一个，其他一个",
+   "pron. 又一个，再一个；另一个，另一种"
+  ],
+  "lemma": ""
+ },
+ "soccer": {
+  "phone": "ˈsɒkə(r)",
+  "senses": [
+   "n. 英式足球，足球"
+  ],
+  "lemma": ""
+ },
+ "world": {
+  "phone": "wɜːld",
+  "senses": [
+   "n. 世界，地球，天下；星球，天体",
+   "adj. 世界上最重要的，世界闻名的；世界（性）的"
+  ],
+  "lemma": ""
+ },
+ "cup": {
+  "phone": "kʌp",
+  "senses": [
+   "n. 杯子；一杯（的量）",
+   "v. （用手）做成杯状；窝起手掌托住"
+  ],
+  "lemma": ""
+ },
+ "with": {
+  "phone": "wɪð",
+  "senses": [
+   "prep. 和……在一起，与……一同；用，以"
+  ],
+  "lemma": ""
+ },
+ "kingdom": {
+  "phone": "ˈkɪŋdəm",
+  "senses": [
+   "n. 王国；自然三界之一",
+   "【名】 （Kingdom）（英）金德姆（人名）"
+  ],
+  "lemma": ""
+ },
+ "set": {
+  "phone": "set",
+  "senses": [
+   "v. 放，置；使开始",
+   "n. 一组（类似的东西）；一组（配套使用的东西）"
+  ],
+  "lemma": ""
+ },
+ "follow": {
+  "phone": "ˈfɒləʊ",
+  "senses": [
+   "v. 跟着，跟随；跟踪",
+   "n. 跟随，追随"
+  ],
+  "lemma": ""
+ },
+ "four": {
+  "phone": "fɔː(r)",
+  "senses": [
+   "num. 四，四个",
+   "n. 四个人（或事）的一组；（板球）四分的一击"
+  ],
+  "lemma": ""
+ },
+ "years": {
+  "phone": "",
+  "senses": [
+   "n. 年，日历年，一年时间（year 的复数）"
+  ],
+  "lemma": "year"
+ },
+ "later": {
+  "phone": "ˈleɪtə(r)",
+  "senses": [
+   "adv. 后来，随后；<美，非正式>再见，回头见",
+   "adj. 较晚的，以后的；较新式的，较现代的"
+  ],
+  "lemma": "late"
+ },
+ "monday": {
+  "phone": "ˈmʌndeɪ; ˈmʌndi",
+  "senses": [
+   "n. 星期一，周一",
+   "adv. 在星期一，在周一"
+  ],
+  "lemma": ""
+ },
+ "u": {
+  "phone": "juː",
+  "senses": [
+   "n. 铀（化学元素）；英语字母中的第二十一个字母"
+  ],
+  "lemma": ""
+ },
+ "s": {
+  "phone": "es",
+  "senses": [
+   "n. 字母 s, 英语字母表中第十九个字母",
+   "abbr. 圣人，圣徒（Saint）；（尤指服装的尺码）小号的（small）"
+  ],
+  "lemma": ""
+ },
+ "project": {
+  "phone": "ˈprɒdʒekt; prəˈdʒekt",
+  "senses": [
+   "n. 项目，计划；（学校的）课题，研究项目",
+   "v. 预计，推算；计划，规划"
+  ],
+  "lemma": ""
+ },
+ "together": {
+  "phone": "təˈɡeðə(r)",
+  "senses": [
+   "adv. 在一起，共同；以使接触（或相结合），到一起",
+   "adj. <非正式>自信而有条理的，沉稳的；（两人）结婚的，有性关系（或恋爱关系）的"
+  ],
+  "lemma": ""
+ },
+ "k": {
+  "phone": "keɪ",
+  "senses": [
+   "n. 字母 k",
+   "abbr. 千（kilo-）"
+  ],
+  "lemma": ""
+ },
+ "led": {
+  "phone": "led",
+  "senses": [
+   "v. 领导；通向"
+  ],
+  "lemma": "lead"
+ },
+ "by": {
+  "phone": "baɪ",
+  "senses": [
+   "prep. 由，被；通过，凭借……",
+   "adv. 经过"
+  ],
+  "lemma": ""
+ },
+ "was": {
+  "phone": "wɒz; wəz",
+  "senses": [
+   "vt. 是；在（am、is 的过去式）"
+  ],
+  "lemma": "be"
+ },
+ "also": {
+  "phone": "ˈɔːlsəʊ",
+  "senses": [
+   "adv. 此外，而且；也，同样",
+   "conj. 另外，又"
+  ],
+  "lemma": ""
+ },
+ "winning": {
+  "phone": "ˈwɪnɪŋ",
+  "senses": [
+   "adj. （常作定语）获胜的，胜利的；（票券、奖项等）中奖的，获奖的",
+   "v. （win 的现在分词/动名词）在战斗、比赛、游戏等中赢，获胜；赢得（奖品等）"
+  ],
+  "lemma": "win"
+ },
+ "candidates": {
+  "phone": "ˈkændɪdəts",
+  "senses": [
+   "n. 候选人，申请者，应征人员（candidate 的复数）；考生，应试者"
+  ],
+  "lemma": "candidate"
+ },
+ "president": {
+  "phone": "ˈprezɪdənt",
+  "senses": [
+   "n. 总统，国家主席；（机构、俱乐部、学院等的）负责人，会长，院长，主席"
+  ],
+  "lemma": ""
+ },
+ "promised": {
+  "phone": "ˈprɒmɪst",
+  "senses": [
+   "v. promise 的过去式和过去分词：允诺，许诺，答应；预示",
+   "adj. 被承诺的，约定的，应许的；〈古〉许配的，已订婚的"
+  ],
+  "lemma": "promise"
+ },
+ "commercially": {
+  "phone": "kəˈmɜːʃəli",
+  "senses": [
+   "adv. 商业上，从商业角度看；可买到地，商店有售地"
+  ],
+  "lemma": ""
+ },
+ "successful": {
+  "phone": "səkˈsesfl",
+  "senses": [
+   "adj. 成功的，如愿以偿的；事业有成的，飞黄腾达的"
+  ],
+  "lemma": ""
+ },
+ "tournaments": {
+  "phone": "ˈtɜːrnəmənt",
+  "senses": [
+   "n. 锦标赛，联赛；（历史）骑士比武（tournament 的复数）"
+  ],
+  "lemma": "tournament"
+ },
+ "all": {
+  "phone": "ɔːl",
+  "senses": [
+   "det. 全部；每一个",
+   "adj. 全部的；每一个的"
+  ],
+  "lemma": ""
+ },
+ "feature": {
+  "phone": "ˈfiːtʃə(r)",
+  "senses": [
+   "n. 特点，特征；五官，面貌（特征）",
+   "v. 以……为特色，以……为主要组成；起重要作用，占重要地位"
+  ],
+  "lemma": ""
+ },
+ "teams": {
+  "phone": "tiːmz",
+  "senses": [
+   "n. （游戏或体育运动的）队，小组；团队，工作组（team 的复数）",
+   "v. 协作，合作；组队（team 的第三人称单数，常与 up 连用）"
+  ],
+  "lemma": "team"
+ },
+ "first": {
+  "phone": "fɜːst",
+  "senses": [
+   "det. 第一位的，最先的；首（次）的",
+   "adv. 第一，最初；起初"
+  ],
+  "lemma": ""
+ },
+ "time": {
+  "phone": "taɪm",
+  "senses": [
+   "n. （以分钟、小时、天等计量的）时间；（钟表上的）时刻",
+   "v. 为……安排时间；把握（击球、射门等）的时机"
+  ],
+  "lemma": ""
+ },
+ "line": {
+  "phone": "laɪn",
+  "senses": [
+   "n. 线，线条；（运动场地的）场界，场地线",
+   "v. 沿……形成行（或列、排）；给……安衬里，铺，垫"
+  ],
+  "lemma": ""
+ },
+ "governor": {
+  "phone": "ˈɡʌvənə(r)",
+  "senses": [
+   "n. 州长，省长，总督；理事，董事"
+  ],
+  "lemma": ""
+ },
+ "have": {
+  "phone": "hæv; həv",
+  "senses": [
+   "v. 拥有；有（想法、主意、观点等）",
+   "n. <非正式>有钱人（the haves）；<英，非正式>诈骗"
+  ],
+  "lemma": ""
+ },
+ "department": {
+  "phone": "dɪˈpɑːtmənt",
+  "senses": [
+   "n. （组织或机构中的）部，司，系，处，科；（商场里的）部"
+  ],
+  "lemma": ""
+ },
+ "housing": {
+  "phone": "ˈhaʊzɪŋ",
+  "senses": [
+   "n. 房屋，住宅；住房供给，住房建设",
+   "v. 覆盖；给……房子住"
+  ],
+  "lemma": "house"
+ },
+ "urban": {
+  "phone": "ˈɜːbən",
+  "senses": [
+   "adj. 城市的，城镇的；黑人音乐的",
+   "【名】 （Urban）（英）厄本，（法）于尔邦（人名）"
+  ],
+  "lemma": ""
+ },
+ "development": {
+  "phone": "dɪˈveləpmənt",
+  "senses": [
+   "n. 发育，成长，发达；发展，进步"
+  ],
+  "lemma": ""
+ },
+ "rule": {
+  "phone": "ruːl",
+  "senses": [
+   "n. 规章，条例；（语言、科学等的）规则，法则",
+   "v. 统治，管辖；支配，控制"
+  ],
+  "lemma": ""
+ },
+ "families": {
+  "phone": "ˈfæmɪlɪz",
+  "senses": [
+   "n. 家庭（family 的复数）；家人，家属"
+  ],
+  "lemma": "family"
+ },
+ "if": {
+  "phone": "ɪf",
+  "senses": [
+   "conj. 如果，假如，要是；每当，无论何时",
+   "n. 条件，设想；不确定的情况（常用复数 ifs）"
+  ],
+  "lemma": ""
+ },
+ "any": {
+  "phone": "ˈeni",
+  "senses": [
+   "det. 任何的，任一的；一点，些许",
+   "pron. 任何一个；任何数量，任一数额"
+  ],
+  "lemma": ""
+ },
+ "member": {
+  "phone": "ˈmembə(r)",
+  "senses": [
+   "n. 成员，一分子；会员"
+  ],
+  "lemma": ""
+ },
+ "lacks": {
+  "phone": "læks",
+  "senses": [
+   "v. 缺乏，不足（lack 的第三人称单数形式）"
+  ],
+  "lemma": "lack"
+ },
+ "status": {
+  "phone": "ˈsteɪtəs",
+  "senses": [
+   "n. 法律地位（或身份）；（尤指在社会中的）地位，身份"
+  ],
+  "lemma": ""
+ },
+ "say": {
+  "phone": "seɪ",
+  "senses": [
+   "vt. 说，讲；宣称，说明",
+   "n. 发言权，决定权"
+  ],
+  "lemma": ""
+ },
+ "up": {
+  "phone": "ʌp",
+  "senses": [
+   "adv. 向上，由低向高；到楼上",
+   "prep. 往较高处，向较高处；沿着……，顺着……"
+  ],
+  "lemma": ""
+ },
+ "citizens": {
+  "phone": "ˈsɪtəznz",
+  "senses": [
+   "n. 公民（citizen 的复数）；市民，城镇居民"
+  ],
+  "lemma": "citizen"
+ },
+ "public": {
+  "phone": "ˈpʌblɪk",
+  "senses": [
+   "adj. 公众的，大众的；公共的，公用的",
+   "n. 公众，大众（the public）；志趣相投（或从事同一类活动、具有共同特征）的群体"
+  ],
+  "lemma": ""
+ },
+ "including": {
+  "phone": "ɪnˈkluːdɪŋ",
+  "senses": [
+   "prep. 包括，包含",
+   "v. 包含；把……列为一部分，把……算入（include 的现在分词形式）"
+  ],
+  "lemma": "include"
+ },
+ "new": {
+  "phone": "njuː",
+  "senses": [
+   "adj. 新出现的，新兴的；新买的",
+   "adv. （用于构成复合词）新的，新近的"
+  ],
+  "lemma": ""
+ },
+ "joined": {
+  "phone": "dʒɔɪnd",
+  "senses": [
+   "v. （join 的过去式和过去分词）加入，参加；连接，接合",
+   "adj. 连接在一起的，联合的，结合的"
+  ],
+  "lemma": "join"
+ },
+ "suit": {
+  "phone": "suːt",
+  "senses": [
+   "n. 套装，西装；（从事特定活动时穿的）成套服装",
+   "v. （服装、风格、颜色）使显得漂亮，与……相配；对（某人）方便，满足（某人）需要，合（某人）心意"
+  ],
+  "lemma": ""
+ },
+ "taking": {
+  "phone": "ˈteɪkɪŋ",
+  "senses": [
+   "n. 取得；捕获",
+   "adj. 可爱的，迷人的，吸引人的；会传染的（用于疾病等）"
+  ],
+  "lemma": "take"
+ },
+ "current": {
+  "phone": "ˈkʌrənt",
+  "senses": [
+   "adj. 现行的，当前的；通用的，流行的",
+   "n. 水流，气流；电流"
+  ],
+  "lemma": ""
+ },
+ "takes": {
+  "phone": "teɪks",
+  "senses": [
+   "vt. take 的第三人称单数现在时；取走",
+   "n. take 的复数名词：（影视、录音）镜头，片段；（非正式）看法，解读"
+  ],
+  "lemma": "take"
+ },
+ "require": {
+  "phone": "rɪˈkwaɪə(r)",
+  "senses": [
+   "v. 需要；要求做（某事），规定"
+  ],
+  "lemma": ""
+ },
+ "people": {
+  "phone": "ˈpiːp(ə)l",
+  "senses": [
+   "n. 人，人类；人们，大家（the people）",
+   "v. 居住在，定居于；充满，充斥着（某种类型的人）"
+  ],
+  "lemma": ""
+ },
+ "their": {
+  "phone": "ðeə(r); ðə",
+  "senses": [
+   "det. 他们的；她们的",
+   "n. （Their）（英）蒂尔"
+  ],
+  "lemma": ""
+ },
+ "planned": {
+  "phone": "plænd",
+  "senses": [
+   "adj. 有计划的；根据计划的",
+   "v. 计划，筹划；打算"
+  ],
+  "lemma": "plan"
+ },
+ "how": {
+  "phone": "haʊ",
+  "senses": [
+   "adv. 怎样，如何；（指状况、情况）好否，怎么样",
+   "conj. 怎样，如何；以任何方式，无论用什么方法"
+  ],
+  "lemma": ""
+ },
+ "her": {
+  "phone": "hɜː(r); hə(r)",
+  "senses": [
+   "pron. 她（she的宾格）；她的（she的所有格）",
+   "n. （法）埃尔（人名）"
+  ],
+  "lemma": ""
+ },
+ "family": {
+  "phone": "ˈfæməli",
+  "senses": [
+   "n. 家，家庭；家属，亲属",
+   "adj. 家庭的；一家所有的"
+  ],
+  "lemma": ""
+ },
+ "spend": {
+  "phone": "spend",
+  "senses": [
+   "v. 度过，花（时间）；花（钱），花费",
+   "n. 花费，开销"
+  ],
+  "lemma": ""
+ },
+ "she": {
+  "phone": "ʃiː; ʃi",
+  "senses": [
+   "pron. 她（主格，指女性或女孩；亦泛指未标明性别的人）",
+   "n. 女人；雌性动物（复数 shes）"
+  ],
+  "lemma": ""
+ },
+ "had": {
+  "phone": "hæd; həd; əd",
+  "senses": [
+   "aux. 已经（用于过去完成时态）",
+   "v. 拥有；有（想法、主意、观点等）"
+  ],
+  "lemma": "have"
+ },
+ "make": {
+  "phone": "meɪk",
+  "senses": [
+   "v. 制造；制定，拟定",
+   "n. （机器、设备等的）品牌，型号；结构，构造"
+  ],
+  "lemma": ""
+ },
+ "some": {
+  "phone": "sʌm; səm",
+  "senses": [
+   "det. 若干，一些；某个，某种",
+   "pron. 有些，一部分"
+  ],
+  "lemma": ""
+ },
+ "difficult": {
+  "phone": "ˈdɪfɪkəlt",
+  "senses": [
+   "adj. 困难的，费力的；不友好的，难对付的"
+  ],
+  "lemma": ""
+ },
+ "decisions": {
+  "phone": "dɪˈsɪʒnz",
+  "senses": [
+   "n. 决定（decision 的复数）；（管理）决策"
+  ],
+  "lemma": "decision"
+ },
+ "because": {
+  "phone": "bɪˈkəz; bɪˈkɒz",
+  "senses": [
+   "conj. （说明原因）因为，由于；（作出解释）因为"
+  ],
+  "lemma": ""
+ },
+ "gas": {
+  "phone": "ɡæs",
+  "senses": [
+   "n. 气体；气体燃料",
+   "v. 用毒气杀死；闲聊，空谈"
+  ],
+  "lemma": ""
+ },
+ "drive": {
+  "phone": "draɪv",
+  "senses": [
+   "v. 驾车送（人）；迫使，驱使",
+   "n. 驱车出行；强烈欲望，本能需求"
+  ],
+  "lemma": ""
+ },
+ "home": {
+  "phone": "həʊm",
+  "senses": [
+   "n. 家，住宅；（可买卖的）房子，寓所",
+   "adj. 家庭的，家用的；在家里做（或进行）的"
+  ],
+  "lemma": ""
+ },
+ "state": {
+  "phone": "steɪt",
+  "senses": [
+   "n. 状态，状况；紧张，焦虑",
+   "adj. 州的；国事的，国事礼仪的"
+  ],
+  "lemma": ""
+ },
+ "celebrate": {
+  "phone": "ˈselɪbreɪt; ˈseləbreɪt",
+  "senses": [
+   "v. 庆祝，庆贺；赞扬，赞美"
+  ],
+  "lemma": ""
+ },
+ "husband": {
+  "phone": "ˈhʌzbənd",
+  "senses": [
+   "n. 丈夫",
+   "v. 节约使用"
+  ],
+  "lemma": ""
+ },
+ "three": {
+  "phone": "θriː",
+  "senses": [
+   "num. 三（基数词）",
+   "n. 三，三个；由三个组成的一组（复数 threes）"
+  ],
+  "lemma": ""
+ },
+ "kids": {
+  "phone": "kidz",
+  "senses": [
+   "n. （kid 的复数）<非正式>小孩，孩子；<非正式>年轻人",
+   "v. （kid 的第三人称单数）<非正式>开玩笑，拿……开玩笑，（善意地）取笑；（山羊）产羔"
+  ],
+  "lemma": "kid"
+ },
+ "serving": {
+  "phone": "ˈsɜːvɪŋ",
+  "senses": [
+   "n. （食物或饮料的）一人份",
+   "adj. 上菜用的，分菜肴用的；目前任职的，（尤指）现役的"
+  ],
+  "lemma": "serve"
+ },
+ "breast": {
+  "phone": "brest",
+  "senses": [
+   "n. 乳房；胸部，胸脯",
+   "v. 登上……的顶部；挺胸顶着……"
+  ],
+  "lemma": ""
+ },
+ "whole": {
+  "phone": "həʊl",
+  "senses": [
+   "adj. 全部的，整个的；完整的，完好无损的",
+   "n. 整体，全部"
+  ],
+  "lemma": ""
+ },
+ "americans": {
+  "phone": "",
+  "senses": [
+   "n. 花旗布"
+  ],
+  "lemma": "American"
+ },
+ "like": {
+  "phone": "laɪk",
+  "senses": [
+   "prep. 像，如同；符合……的方式",
+   "v. 喜欢，喜爱；希望，想要"
+  ],
+  "lemma": ""
+ },
+ "see": {
+  "phone": "siː",
+  "senses": [
+   "v. 看见，看到；有视力，看得见",
+   "n. 主教教区"
+  ],
+  "lemma": ""
+ },
+ "higher": {
+  "phone": "ˈhaɪə(r)",
+  "senses": [
+   "adj. 更高的，较高的（high 的比较级）",
+   "adv. 更高地，较高地（high 的比较级）"
+  ],
+  "lemma": "high"
+ },
+ "almost": {
+  "phone": "ˈɔːlməʊst",
+  "senses": [
+   "adv. 几乎，差不多"
+  ],
+  "lemma": ""
+ },
+ "everywhere": {
+  "phone": "ˈevriweə(r)",
+  "senses": [
+   "adv. 到处，处处",
+   "n. 每个地方，所有地方"
+  ],
+  "lemma": ""
+ },
+ "they": {
+  "phone": "ðeɪ",
+  "senses": [
+   "pron. 第三人称复数主格代词：他们（男性或男女混合群体），她们（全女性群体），它们（动物、事物等）"
+  ],
+  "lemma": "she"
+ },
+ "look": {
+  "phone": "lʊk",
+  "senses": [
+   "v. 看；寻找",
+   "n. 看；寻找，搜索"
+  ],
+  "lemma": ""
+ },
+ "weather": {
+  "phone": "ˈweðə(r)",
+  "senses": [
+   "n. 天气，气象；恶劣天气（指寒冷、潮湿等），自然力",
+   "v. （受风吹雨打而）（使）褪色，（使）风化；平安度过（困境）"
+  ],
+  "lemma": ""
+ },
+ "day": {
+  "phone": "deɪ",
+  "senses": [
+   "n. 一天；白昼，白天",
+   "adj. 白昼的，日间的；（人）日间工作的，上白班的"
+  ],
+  "lemma": ""
+ },
+ "much": {
+  "phone": "mʌtʃ",
+  "senses": [
+   "det. 许多",
+   "pron. 许多；优秀的事物"
+  ],
+  "lemma": "most"
+ },
+ "air": {
+  "phone": "eə(r)",
+  "senses": [
+   "n. 大气，空气；空中，天空",
+   "v. 使公开，宣扬；（使）通风"
+  ],
+  "lemma": ""
+ },
+ "travel": {
+  "phone": "ˈtrævl",
+  "senses": [
+   "v. （尤指长途）旅行；走动，移动",
+   "n. 旅行；（出国）旅游"
+  ],
+  "lemma": ""
+ },
+ "warnings": {
+  "phone": "",
+  "senses": [
+   "n. 警告，警告信息，警报（warning 的复数形式）"
+  ],
+  "lemma": "warning"
+ },
+ "issued": {
+  "phone": "ˈɪʃuːd",
+  "senses": [
+   "v. 发布，发表，发出；<正式>发给，分发，配发",
+   "adj. 已发行的（股票、证券等）；已签发的（证件、文件等）"
+  ],
+  "lemma": "issue"
+ },
+ "those": {
+  "phone": "ðəʊz",
+  "senses": [
+   "det. 那些（that 的复数；用于复数可数名词前，指已提及、双方共知或较远的人或事物）",
+   "pron. 那些（that 的复数；单独指代已提及或语境中明确的人或事物）"
+  ],
+  "lemma": "that"
+ },
+ "roads": {
+  "phone": "rəʊdz",
+  "senses": [
+   "n. 道路（road 的复数），公路；（航海）开敞或半开敞锚地，即泊地（常用复数）"
+  ],
+  "lemma": "road"
+ },
+ "parade": {
+  "phone": "pəˈreɪd",
+  "senses": [
+   "n. 游行；列队表演，展示",
+   "v. 游行；（使）列队行进，接受检阅"
+  ],
+  "lemma": ""
+ },
+ "postponed": {
+  "phone": "pəˈspəʊnd",
+  "senses": [
+   "v. 延期，缓办（postpone 的过去式和过去分词）",
+   "adj. 被推迟的，延期的"
+  ],
+  "lemma": "postpone"
+ },
+ "statement": {
+  "phone": "ˈsteɪtmənt",
+  "senses": [
+   "n. 声明，报告；说明，说法，表态",
+   "vt. 对儿童进行特殊教育评估认定"
+  ],
+  "lemma": ""
+ },
+ "postponing": {
+  "phone": "",
+  "senses": [
+   "v. 推迟，延期（postpone 的现在分词）",
+   "n. 推迟，延期（postpone 的动名词）"
+  ],
+  "lemma": "postpone"
+ },
+ "event": {
+  "phone": "ɪˈvent",
+  "senses": [
+   "n. 事件，大事；社交场合，既定活动"
+  ],
+  "lemma": ""
+ },
+ "until": {
+  "phone": "ənˈtɪl",
+  "senses": [
+   "conj. 到……时，直到……为止",
+   "prep. 到……时，直到……为止；直到（某处）"
+  ],
+  "lemma": ""
+ },
+ "saturday": {
+  "phone": "ˈsætədeɪ",
+  "senses": [
+   "n. 星期六，周六"
+  ],
+  "lemma": ""
+ },
+ "consulting": {
+  "phone": "kənˈsʌltɪŋ",
+  "senses": [
+   "adj. 咨询的，顾问的",
+   "n. 咨询业，顾问业"
+  ],
+  "lemma": "consult"
+ },
+ "city": {
+  "phone": "ˈsɪti",
+  "senses": [
+   "n. 城市，都市；市民，全市居民"
+  ],
+  "lemma": ""
+ },
+ "officials": {
+  "phone": "əˈfɪʃ(ə)lz",
+  "senses": [
+   "n. 官员，行政人员（official 的复数）；裁判人员"
+  ],
+  "lemma": "official"
+ },
+ "strengthening": {
+  "phone": "ˈstreŋθnɪŋ",
+  "senses": [
+   "n. 加强，增强，加固（的过程或行为）",
+   "adj. 强化的，增强体力的；走强的，变强的（用于经济、货币、需求、风力等）"
+  ],
+  "lemma": "strengthen"
+ },
+ "storm": {
+  "phone": "stɔːm",
+  "senses": [
+   "n. 暴风雨，暴风雪，风暴；（感情或反应的）爆发，迸发",
+   "v. 猛烈攻击，突然袭击；气冲冲地走"
+  ],
+  "lemma": ""
+ },
+ "raised": {
+  "phone": "reɪzd",
+  "senses": [
+   "adj. （地方）抬高的，凸起的；（身体部位）抬起的",
+   "v. 举起，使升高；提高，增加"
+  ],
+  "lemma": "raise"
+ },
+ "worries": {
+  "phone": "ˈwʌrɪs",
+  "senses": [
+   "n. 忧虑，担心；烦恼，令人担忧的事（worries 为 worry 的复数形式）",
+   "v. 担心；使担心，使烦恼，困扰（worries 为 worry 的第三人称单数形式）"
+  ],
+  "lemma": "worry"
+ },
+ "about": {
+  "phone": "əˈbaʊt",
+  "senses": [
+   "adv. 大约；几乎",
+   "prep. 关于，对于；目的是"
+  ],
+  "lemma": ""
+ },
+ "annual": {
+  "phone": "ˈænjuəl",
+  "senses": [
+   "adj. 一年一度的；年度的",
+   "n. 一年生植物；年刊，年鉴"
+  ],
+  "lemma": ""
+ },
+ "balloons": {
+  "phone": "bəˈluːn",
+  "senses": [
+   "n. 气球；热气球，轻气球（balloon 的复数形式）",
+   "v. 乘气球上升，乘热气球飞行（balloon 的第三人称单数形式）；如气球般膨胀"
+  ],
+  "lemma": "balloon"
+ },
+ "canyons": {
+  "phone": "ˈkænjənz",
+  "senses": [
+   "n. （地理）峡谷（canyon 的复数）"
+  ],
+  "lemma": "canyon"
+ },
+ "between": {
+  "phone": "bɪˈtwiːn",
+  "senses": [
+   "prep. （空间上）在……中间；（时间上）在……之间",
+   "adv. （空间或时间上）介于……之间（in between）"
+  ],
+  "lemma": ""
+ },
+ "skyscrapers": {
+  "phone": "ˈskaɪskreɪpəz",
+  "senses": [
+   "n. 摩天大楼，摩天大厦（skyscraper 的复数形式）"
+  ],
+  "lemma": "skyscraper"
+ },
+ "meanwhile": {
+  "phone": "ˈmiːnwaɪl",
+  "senses": [
+   "adv. 与此同时；在此期间",
+   "n. 其间，其时"
+  ],
+  "lemma": ""
+ },
+ "strong": {
+  "phone": "strɒŋ",
+  "senses": [
+   "adj. 强壮的，健壮的；坚固的，结实的",
+   "adv. 强劲地，猛烈地"
+  ],
+  "lemma": ""
+ },
+ "winds": {
+  "phone": "wɪndz; waɪndz",
+  "senses": [
+   "n. 风，气流；趋势，潮流",
+   "v. 缠绕，卷绕，绕住或缠住；给…上发条"
+  ],
+  "lemma": "wind"
+ },
+ "heavy": {
+  "phone": "ˈhevi",
+  "senses": [
+   "adj. 重的，沉的；大量的，严重的",
+   "n. 保镖，打手；（电影或戏剧中的）反派"
+  ],
+  "lemma": ""
+ },
+ "rain": {
+  "phone": "reɪn",
+  "senses": [
+   "n. 雨，雨水；（热带地区的）雨季（the rains）",
+   "v. 下雨；（使）大量降落，雨点般落下"
+  ],
+  "lemma": ""
+ },
+ "flooding": {
+  "phone": "ˈflʌdɪŋ",
+  "senses": [
+   "n. 洪水泛滥；（医学）子宫大量出血，尤指产后出血"
+  ],
+  "lemma": "flood"
+ },
+ "affecting": {
+  "phone": "əˈfektɪŋ",
+  "senses": [
+   "adj. 动人的，感人的",
+   "v. 影响；（疾病）侵袭，感染"
+  ],
+  "lemma": "affect"
+ },
+ "both": {
+  "phone": "bəʊθ",
+  "senses": [
+   "det. 双方，两者",
+   "pron. 两者"
+  ],
+  "lemma": ""
+ },
+ "coasts": {
+  "phone": "kəʊsts",
+  "senses": [
+   "n. （海洋）海岸；海滨（coast 的复数）",
+   "v. 靠惯性滑行；顺势前进（coast 的第三人称单数）"
+  ],
+  "lemma": "coast"
+ },
+ "declared": {
+  "phone": "dɪˈkleəd",
+  "senses": [
+   "adj. 正式宣布的，公开声明的",
+   "v. 公布，宣告；声称，宣称"
+  ],
+  "lemma": "declare"
+ },
+ "wednesday": {
+  "phone": "ˈwenzdeɪ",
+  "senses": [
+   "n. 星期三"
+  ],
+  "lemma": ""
+ },
+ "night": {
+  "phone": "naɪt",
+  "senses": [
+   "n. 夜间，夜晚；晚上，傍晚",
+   "adj. 夜晚的；夜晚使用的"
+  ],
+  "lemma": ""
+ },
+ "most": {
+  "phone": "məʊst",
+  "senses": [
+   "det. （数量上）最多，最大（ much, a lot of, many 的最高级）；大多数",
+   "pron. （数量上）最多，最大（ much, a lot of, many 的最高级）；大多数"
+  ],
+  "lemma": "sardonic"
+ },
+ "police": {
+  "phone": "pəˈliːs",
+  "senses": [
+   "n. 警察部门；警察",
+   "v. 巡查，维护治安；监督，管制"
+  ],
+  "lemma": ""
+ },
+ "other": {
+  "phone": "ˈʌðə(r)",
+  "senses": [
+   "adj. （表示与已知的人或事物不同）别的，另外的；（表示在与已知的人或事物同一类中）别的，另外的",
+   "pron. （表示与已知的人或事物不同）另外；（表示在与已知的人或事物同一类中）另外"
+  ],
+  "lemma": ""
+ },
+ "work": {
+  "phone": "wɜːk",
+  "senses": [
+   "n. 工作，职业；劳动，活计",
+   "v. 工作，干活儿；从事体力（或脑力）劳动"
+  ],
+  "lemma": ""
+ },
+ "certain": {
+  "phone": "ˈsɜːtn",
+  "senses": [
+   "adj. 必然的，必定的；确定的，无疑的",
+   "pron. 某些，某几个"
+  ],
+  "lemma": ""
+ },
+ "keep": {
+  "phone": "kiːp",
+  "senses": [
+   "v. （使）保持，（使）留在；继续，重复",
+   "n. 生活必需品，生活费用；城堡主楼"
+  ],
+  "lemma": ""
+ },
+ "long": {
+  "phone": "lɒŋ",
+  "senses": [
+   "adj. 长的；长久的，长期的",
+   "adv. 长久地，长期地；很久（以前或以后）"
+  ],
+  "lemma": ""
+ },
+ "should": {
+  "phone": "ʃʊd; ʃəd",
+  "senses": [
+   "v. （用于纠正别人）应该；（用于建议）该，可以"
+  ],
+  "lemma": ""
+ },
+ "avoid": {
+  "phone": "əˈvɔɪd",
+  "senses": [
+   "v. 避免，防止；回避，避开"
+  ],
+  "lemma": ""
+ },
+ "school": {
+  "phone": "skuːl",
+  "senses": [
+   "n. （中、小）学校；全校师生",
+   "v. 教育，培养（儿童）；训练，教育"
+  ],
+  "lemma": ""
+ },
+ "steps": {
+  "phone": "steps",
+  "senses": [
+   "n. 台阶，阶梯，楼梯；脚步，步伐",
+   "v. 踏，踩；走，迈步"
+  ],
+  "lemma": "step"
+ },
+ "artificial": {
+  "phone": "ˌɑːtɪˈfɪʃ(ə)l",
+  "senses": [
+   "adj. 人造的，人工的；人为的"
+  ],
+  "lemma": ""
+ },
+ "intelligence": {
+  "phone": "ɪnˈtelɪdʒəns; ɪnˈtelədʒəns",
+  "senses": [
+   "n. 智力，才智；智能"
+  ],
+  "lemma": ""
+ },
+ "considering": {
+  "phone": "kənˈsɪdərɪŋ",
+  "senses": [
+   "prep. 考虑到，鉴于",
+   "conj. 考虑到，鉴于"
+  ],
+  "lemma": "consider"
+ },
+ "dropping": {
+  "phone": "ˈdrɒpɪŋ",
+  "senses": [
+   "n. 掉落；空投",
+   "v. 落下，滴下；下降，减少"
+  ],
+  "lemma": "drop"
+ },
+ "products": {
+  "phone": "ˈprɒdʌkts",
+  "senses": [
+   "n. 产品，商品（product 的复数）；产物"
+  ],
+  "lemma": "product"
+ },
+ "unless": {
+  "phone": "ənˈles",
+  "senses": [
+   "conj. 除非，除非在……情况下；若非，如果不",
+   "prep. 除……之外；除……之外"
+  ],
+  "lemma": ""
+ },
+ "company": {
+  "phone": "ˈkʌmpəni",
+  "senses": [
+   "n. 公司；陪伴，同伴",
+   "v. <古>结交，交往；<古>陪伴"
+  ],
+  "lemma": ""
+ },
+ "gives": {
+  "phone": "ɡɪvz",
+  "senses": [
+   "n. 付出；弯曲",
+   "v. 给；产生"
+  ],
+  "lemma": "give"
+ },
+ "them": {
+  "phone": "ðem; ðəm",
+  "senses": [
+   "pron. 他们，她们，它们；他/她（代替 him 或 her，指性别不明或无需指明性别的单数人"
+  ],
+  "lemma": ""
+ },
+ "whose": {
+  "phone": "huːz",
+  "senses": [
+   "pron. 谁的（疑问代词）；其，……的（关系代词）",
+   "det. 谁的（限定词）；其，……的（关系限定词）"
+  ],
+  "lemma": ""
+ },
+ "computers": {
+  "phone": "kəmˈpjuːtəz",
+  "senses": [
+   "n. 电脑，计算机（computer 的复数）"
+  ],
+  "lemma": "computer"
+ },
+ "learning": {
+  "phone": "ˈlɜːnɪŋ",
+  "senses": [
+   "n. 学习；知识，学问",
+   "v. 学习，学会；得知，获悉"
+  ],
+  "lemma": "learn"
+ },
+ "tools": {
+  "phone": "tuːlz",
+  "senses": [
+   "n. 工具（tool 的复数形式）；方法，手段（比喻用法）",
+   "v. 用工具加工；给……装配工具（tool 的第三人称单数形式）"
+  ],
+  "lemma": "tool"
+ },
+ "deeply": {
+  "phone": "ˈdiːpli",
+  "senses": [
+   "adv. 很，非常；深刻地，深沉地"
+  ],
+  "lemma": ""
+ },
+ "classrooms": {
+  "phone": "ˈklɑːsruːmz",
+  "senses": [
+   "n. 教室（classroom 的复数）"
+  ],
+  "lemma": "classroom"
+ },
+ "major": {
+  "phone": "ˈmeɪdʒə(r)",
+  "senses": [
+   "adj. 重大的，主要的；严重的",
+   "n. 主修科目，专业；陆军少校，（美国）空军少校"
+  ],
+  "lemma": ""
+ },
+ "step": {
+  "phone": "step",
+  "senses": [
+   "n. 迈步，脚步；台阶，梯级",
+   "v. 跨步，迈步；踏，踩"
+  ],
+  "lemma": ""
+ },
+ "known": {
+  "phone": "nəʊn",
+  "senses": [
+   "adj. 已知的，已发现的；知名的，出了名的",
+   "v. 知道（know 的过去分词形式）"
+  ],
+  "lemma": "know"
+ },
+ "move": {
+  "phone": "muːv",
+  "senses": [
+   "v. （使）改变位置，（使）移动；搬家，搬迁",
+   "n. 措施，行动；移动，活动"
+  ],
+  "lemma": ""
+ },
+ "makes": {
+  "phone": "meɪks",
+  "senses": [
+   "v. 做，制作，制造；使，使得，让（make 的第三人称单数）",
+   "n. 品牌，型号，种类；品质"
+  ],
+  "lemma": "make"
+ },
+ "largest": {
+  "phone": "ˈlɑːdʒɪst",
+  "senses": [
+   "adj. 最大的；最大量的（large 的最高级）"
+  ],
+  "lemma": "large"
+ },
+ "not": {
+  "phone": "nɒt",
+  "senses": [
+   "adv. 表示否定，不（常与动词或助动词连用构成否定句，也可表示部分否定或代替前面已出现的否定内容）",
+   "n. “非”（计算机、逻辑学中逻辑运算的一种，即逻辑非）"
+  ],
+  "lemma": ""
+ },
+ "search": {
+  "phone": "sɜːtʃ",
+  "senses": [
+   "v. 搜查，搜寻；搜查（地方，车辆），搜……的身",
+   "n. 搜寻，搜查；探索，寻求"
+  ],
+  "lemma": ""
+ },
+ "product": {
+  "phone": "ˈprɒdʌkt",
+  "senses": [
+   "n. 产品，制品；（自然、化学或工业过程的）生成物"
+  ],
+  "lemma": ""
+ },
+ "education": {
+  "phone": "ˌedʒuˈkeɪʃn",
+  "senses": [
+   "n. （尤指学校）教育；培养，训练"
+  ],
+  "lemma": ""
+ },
+ "consumers": {
+  "phone": "kənˈsjuːməz",
+  "senses": [
+   "n. consumer 的复数：消费者，顾客，用户；消耗者"
+  ],
+  "lemma": "consumer"
+ },
+ "spent": {
+  "phone": "spent",
+  "senses": [
+   "adj. 用过已废的，失效的；筋疲力尽的",
+   "v. 用，花（钱）；花费，度过（一段时间）"
+  ],
+  "lemma": "spend"
+ },
+ "amount": {
+  "phone": "əˈmaʊnt",
+  "senses": [
+   "n. 数量，量；金额，钱数",
+   "v. 达到，总计（amount to）；等于，意味着（amount to）"
+  ],
+  "lemma": ""
+ },
+ "online": {
+  "phone": "ˌɒnˈlaɪn",
+  "senses": [
+   "adj. （产品、服务或信息）在线的，网上的；（计算机）联机的",
+   "adv. 在网上，利用网际网路（购买、获得等）；联机地，在电脑操控下"
+  ],
+  "lemma": ""
+ },
+ "black": {
+  "phone": "blæk",
+  "senses": [
+   "adj. 黑的，黑色的；黑色人种的",
+   "n. 黑，黑色；<冒犯>黑人"
+  ],
+  "lemma": ""
+ },
+ "fewer": {
+  "phone": "ˈfjuːə(r)",
+  "senses": [
+   "adj. 较少的",
+   "pron. 更少的人（或物）"
+  ],
+  "lemma": "few"
+ },
+ "shopped": {
+  "phone": "ʃɒpt",
+  "senses": [
+   "v. 购物，买东西（shop 的过去式和过去分词）"
+  ],
+  "lemma": "shop"
+ },
+ "person": {
+  "phone": "ˈpɜːs(ə)n",
+  "senses": [
+   "n. 人；自然人，法人",
+   "【名】 （Person）（法、俄、德、瑞典）佩尔松，（英）珀森（人名）"
+  ],
+  "lemma": ""
+ },
+ "single": {
+  "phone": "ˈsɪŋɡl",
+  "senses": [
+   "adj. 单一的，单个的；单身的，未婚的",
+   "n. 单曲唱片；（板球中的）一分打，（棒球中的）一垒打"
+  ],
+  "lemma": ""
+ },
+ "busiest": {
+  "phone": "ˈbɪziːst",
+  "senses": [
+   "adj. 最忙的，最繁忙的（busy 的最高级形式）"
+  ],
+  "lemma": "busy"
+ },
+ "stores": {
+  "phone": "stɔːz",
+  "senses": [
+   "n. （store 的复数形式）商店，店铺；贮藏，存货，备用品",
+   "v. （store 的第三人称单数形式）储存，存放；容纳"
+  ],
+  "lemma": "store"
+ },
+ "according": {
+  "phone": "əˈkɔːdɪŋ",
+  "senses": [
+   "prep. 按照，根据，依照（according to，后接名词或名词短语）",
+   "conj. 根据，取决于（according as，后接从句）"
+  ],
+  "lemma": "accord"
+ },
+ "figures": {
+  "phone": "ˈfɪɡəz",
+  "senses": [
+   "n. （figure 的复数）数字，统计数字；人物，重要人物，名人",
+   "v. （figure 的第三人称单数）<非正式>认为，估计；<北美>计算，算出"
+  ],
+  "lemma": "figure"
+ },
+ "released": {
+  "phone": "rɪˈli:st",
+  "senses": [
+   "v. 释放，放走；放开，松开",
+   "adj. 已释放的；已发布的（由 release 的过去分词转化而来）"
+  ],
+  "lemma": "release"
+ },
+ "excluding": {
+  "phone": "ɪkˈskluːdɪŋ",
+  "senses": [
+   "prep. 不包括……，除……之外，将……排除在外",
+   "v. 排除，除外，拒绝（exclude 的现在分词/动名词形式）"
+  ],
+  "lemma": "exclude"
+ },
+ "gasoline": {
+  "phone": "ˈɡæsəliːn",
+  "senses": [
+   "n. <美>汽油（=gasolene）"
+  ],
+  "lemma": ""
+ },
+ "automobiles": {
+  "phone": "ˈɔːtəməbiːlz",
+  "senses": [
+   "n. 汽车（automobile 的复数形式）"
+  ],
+  "lemma": "automobile"
+ },
+ "sales": {
+  "phone": "seɪlz",
+  "senses": [
+   "adj. （多用作定语）销售的，售货的，有关销售的",
+   "n. 销售（sale 的复数）；销售量"
+  ],
+  "lemma": "sale"
+ },
+ "were": {
+  "phone": "wɜː(r); wə(r)",
+  "senses": [
+   "v. 是，在（are 的过去式）",
+   "n. （英、肯）沃尔"
+  ],
+  "lemma": "be"
+ },
+ "compared": {
+  "phone": "kəmˈpeəd",
+  "senses": [
+   "v. compare 的过去式和过去分词：比较，对照"
+  ],
+  "lemma": "compare"
+ },
+ "last": {
+  "phone": "lɑːst",
+  "senses": [
+   "adj. 最后的；最近的，上一个的",
+   "v. 持续；持久"
+  ],
+  "lemma": "late"
+ },
+ "year's": {
+  "phone": "",
+  "senses": [
+   "n. year 的所有格/属格形式"
+  ],
+  "lemma": ""
+ },
+ "tracks": {
+  "phone": "træks",
+  "senses": [
+   "n. [铁路]轨道，铁轨（track 的复数）；足迹，踪迹，车辙（人或动物、车辆留下的痕迹）",
+   "v. 跟踪，追踪，监测（track 的第三人称单数）；make tracks（非正式）离开，匆匆离去"
+  ],
+  "lemma": "track"
+ },
+ "payment": {
+  "phone": "ˈpeɪmənt",
+  "senses": [
+   "n. 支付款项，支付额；付款，支付"
+  ],
+  "lemma": ""
+ },
+ "forms": {
+  "phone": "fɔːmz",
+  "senses": [
+   "n. 形式；外形，形状",
+   "v. 构成，组成；形成，产生"
+  ],
+  "lemma": "form"
+ },
+ "cash": {
+  "phone": "kæʃ",
+  "senses": [
+   "n. 现款，现金；金钱，资金",
+   "v. 兑现（支票）；支付现款"
+  ],
+  "lemma": ""
+ },
+ "total": {
+  "phone": "ˈtəʊt(ə)l",
+  "senses": [
+   "adj. 总的，全部的；完全的，绝对的",
+   "v. 总数达，总计；把……加起来"
+  ],
+  "lemma": ""
+ },
+ "billion": {
+  "phone": "ˈbɪljən",
+  "senses": [
+   "num. 十亿；<旧>万亿",
+   "n. 十亿；亿万，大量（billions）"
+  ],
+  "lemma": ""
+ },
+ "exceeded": {
+  "phone": "ɪkˈsi:dɪd",
+  "senses": [
+   "v. 超过（exceed 的过去式和过去分词）；越出，超出（权限、限制等）"
+  ],
+  "lemma": "exceed"
+ },
+ "ago": {
+  "phone": "əˈɡəʊ",
+  "senses": [
+   "adv. 以前，从前",
+   "adj. 以前的"
+  ],
+  "lemma": ""
+ },
+ "expressed": {
+  "phone": "ɪkˈsprest",
+  "senses": [
+   "v. express 的过去式和过去分词：表达（自己的意见、感情等）；（用符号等）表示",
+   "adj. 明确表达的，明示的，显式的"
+  ],
+  "lemma": "express"
+ },
+ "war": {
+  "phone": "wɔː(r)",
+  "senses": [
+   "n. 战争，战争状态；竞争，斗争，对抗",
+   "v. 进行战争，斗争"
+  ],
+  "lemma": ""
+ },
+ "affects": {
+  "phone": "əˈfekts",
+  "senses": [
+   "v. affect 的第三人称单数形式：影响；使感动",
+   "n. affect 的复数形式：感情，情绪反应"
+  ],
+  "lemma": "affect"
+ },
+ "goods": {
+  "phone": "ɡʊdz",
+  "senses": [
+   "n. 商品；动产，私人财产"
+  ],
+  "lemma": "good"
+ },
+ "did": {
+  "phone": "dɪd",
+  "senses": [
+   "v. 做（do 的过去式）；用作助动词，构成一般过去时的疑问句、否定句和强调结构（后接动词原形）"
+  ],
+  "lemma": "do"
+ },
+ "account": {
+  "phone": "əˈkaʊnt",
+  "senses": [
+   "n. 账户，户头；客户，老主顾",
+   "v. 把……视作，认为；解释，说明（account for）"
+  ],
+  "lemma": ""
+ },
+ "growth": {
+  "phone": "ɡrəʊθ",
+  "senses": [
+   "n. 成长，生长；增长，发展",
+   "adj. 发展的，增长的"
+  ],
+  "lemma": ""
+ },
+ "snow": {
+  "phone": "snəʊ",
+  "senses": [
+   "n. 雪，积雪；降雪，一场雪",
+   "v. 下雪，飘雪；<美，非正式>（用花言巧语）蒙骗，使相信"
+  ],
+  "lemma": ""
+ },
+ "recorded": {
+  "phone": "rɪˈkɔːdɪd",
+  "senses": [
+   "v. record 的过去式和过去分词：记录，记载；录制",
+   "adj. 记录下来的；已登记的"
+  ],
+  "lemma": "record"
+ },
+ "airport": {
+  "phone": "ˈeəpɔːt",
+  "senses": [
+   "n. 机场，航空站 （港）；空旅通俗读物"
+  ],
+  "lemma": ""
+ },
+ "throughout": {
+  "phone": "θruːˈaʊt",
+  "senses": [
+   "prep. 遍及，到处；自始至终，贯穿整个时期",
+   "adv. 遍及，到处；自始至终，贯穿整个时期"
+  ],
+  "lemma": ""
+ },
+ "but": {
+  "phone": "bʌt; bət",
+  "senses": [
+   "conj. 而，相反；（用于表示歉意）但是",
+   "prep. 除了，除……外"
+  ],
+  "lemma": ""
+ },
+ "change": {
+  "phone": "tʃeɪndʒ",
+  "senses": [
+   "v. 改变，变化；更换，替换",
+   "n. 变化，变革；找回的钱，零钱"
+  ],
+  "lemma": ""
+ },
+ "says": {
+  "phone": "sez",
+  "senses": [
+   "v. 说；讲（动词 say 的第三人称单数现在时形式）"
+  ],
+  "lemma": ""
+ },
+ "seen": {
+  "phone": "siːn",
+  "senses": [
+   "v. see 的过去分词，意为“看见，看到”（用于完成时或被动结构，也可表示明白；观看",
+   "n. （Seen）森（人名）"
+  ],
+  "lemma": "see"
+ },
+ "absolutely": {
+  "phone": "ˈæbsəluːtli",
+  "senses": [
+   "adv. 绝对地，完全地；确实地，极其"
+  ],
+  "lemma": ""
+ },
+ "no": {
+  "phone": "nəʊ",
+  "senses": [
+   "adv. 不，完全不（也常用于比较级前，表示并不、一点也不）",
+   "int. （用于否定的回答或陈述）不，没有，不行；（纠正刚说的话）不对"
+  ],
+  "lemma": ""
+ },
+ "based": {
+  "phone": "beɪst",
+  "senses": [
+   "adj. （以某事）为基础的，为根据的；在……居住（或工作）的，基地（或总部）在……的",
+   "v. 以……为基础；把基地设在……（base 的过去式和过去分词形式）"
+  ],
+  "lemma": "base"
+ },
+ "historical": {
+  "phone": "hɪˈstɒrɪk(ə)l",
+  "senses": [
+   "adj. （有关）历史的；历史学的"
+  ],
+  "lemma": ""
+ },
+ "dating": {
+  "phone": "ˈdeɪtɪŋ",
+  "senses": [
+   "adj. 介绍婚姻的",
+   "n. 约会"
+  ],
+  "lemma": "date"
+ },
+ "back": {
+  "phone": "bæk",
+  "senses": [
+   "n. 后面，后部；背部",
+   "adj. 后面的，位于后部的；偏远的，偏僻的"
+  ],
+  "lemma": ""
+ },
+ "ni": {
+  "phone": "ˌen ˈaɪ",
+  "senses": [
+   "abbr. （英国）国民保险制度（National Insurance）",
+   "n. （化学元素）镍（Ni）"
+  ],
+  "lemma": ""
+ },
+ "o": {
+  "phone": "əʊ",
+  "senses": [
+   "int. 哦，啊（表示惊讶、痛苦、恐惧、赞叹等，对上帝祷告时或旧时对权威人士说话时使用）（等于oh）",
+   "n. 英语字母表的第15个字母；（说电话号码等时表示）零; O 型（一种常见血型）"
+  ],
+  "lemma": "ok"
+ },
+ "pattern": {
+  "phone": "ˈpæt(ə)n",
+  "senses": [
+   "n. 模式，方式；图案，花样",
+   "v. 用图案装饰，给……加上花样；仿照，模仿"
+  ],
+  "lemma": ""
+ },
+ "behind": {
+  "phone": "bɪˈhaɪnd",
+  "senses": [
+   "prep. 在（或向）……的后面；落后于",
+   "adv. 在后面；留在原地"
+  ],
+  "lemma": ""
+ },
+ "month's": {
+  "phone": "",
+  "senses": [
+   "月薪：一个人在一个月内所得到的工资或薪水。"
+  ],
+  "lemma": ""
+ },
+ "auto": {
+  "phone": "ˈɔːtəʊ",
+  "senses": [
+   "adj. 汽车的",
+   "n. 汽车"
+  ],
+  "lemma": ""
+ },
+ "shop": {
+  "phone": "ʃɒp",
+  "senses": [
+   "n. 商店，店铺；作坊，工场",
+   "v. 购物；<英，非正式>举报，告发"
+  ],
+  "lemma": ""
+ },
+ "little": {
+  "phone": "ˈlɪtl",
+  "senses": [
+   "adj. 小的，比较小的；用于强调对某人或某物的意见",
+   "det. 一点儿，少得几乎没有；少量的，一些"
+  ],
+  "lemma": ""
+ },
+ "slowed": {
+  "phone": "",
+  "senses": [
+   "v. （使）变慢（slow 的过去式和过去分词）"
+  ],
+  "lemma": "slow"
+ },
+ "usually": {
+  "phone": "ˈjuːʒuəli; ˈjuːʒəli",
+  "senses": [
+   "adv. 通常地，经常地"
+  ],
+  "lemma": ""
+ },
+ "winter": {
+  "phone": "ˈwɪntə(r)",
+  "senses": [
+   "n. 冬季，（天文）从冬至点到春分点的期间；<文>年，岁",
+   "adj. 冬天的，冬天出现的；用于冬天的"
+  ],
+  "lemma": ""
+ },
+ "job": {
+  "phone": "dʒɒb",
+  "senses": [
+   "n. 工作，职业；零工，任务",
+   "v. 刺，捅；（尤指经纪人小规模操作）买卖股票"
+  ],
+  "lemma": ""
+ },
+ "openings": {
+  "phone": "ˈoʊpənɪŋz",
+  "senses": [
+   "n. openings 是 opening 的复数形式：开口，缺口，孔洞；职位空缺，空缺岗位"
+  ],
+  "lemma": "opening"
+ },
+ "unexpectedly": {
+  "phone": "ˌʌnɪkˈspektɪdli",
+  "senses": [
+   "adv. 出乎意料地，意外地"
+  ],
+  "lemma": ""
+ },
+ "increased": {
+  "phone": "ɪnˈkriːst",
+  "senses": [
+   "v. 增长，增强，增大（increase 的过去式和过去分词）",
+   "adj. 增加的，增多的，增强的"
+  ],
+  "lemma": "increase"
+ },
+ "october": {
+  "phone": "ɒkˈtəʊbə(r); ɒkˈtəʊbə",
+  "senses": [
+   "n. [天] 十月"
+  ],
+  "lemma": ""
+ },
+ "hitting": {
+  "phone": "ˈhɪtɪŋ",
+  "senses": [
+   "n. 击中，击打或碰撞的动作",
+   "v. （hit 的现在分词）击打；碰撞"
+  ],
+  "lemma": "hit"
+ },
+ "highest": {
+  "phone": "haɪɪst",
+  "senses": [
+   "adj. 最高的",
+   "adv. 最高地，最高"
+  ],
+  "lemma": "high"
+ },
+ "level": {
+  "phone": "ˈlevl",
+  "senses": [
+   "n. 数量，程度；标准，水平",
+   "adj. 平坦的，水平的；相同价值的，相同地位的"
+  ],
+  "lemma": ""
+ },
+ "nearly": {
+  "phone": "ˈnɪəli",
+  "senses": [
+   "adv. 几乎，差不多；密切地，亲密地"
+  ],
+  "lemma": ""
+ },
+ "pointing": {
+  "phone": "ˈpɔɪntɪŋ",
+  "senses": [
+   "v. 指向；表明（point 的现在分词）",
+   "n. （勾墙砖、石缝用的）灰泥，灰浆；勾缝"
+  ],
+  "lemma": "point"
+ },
+ "continued": {
+  "phone": "kənˈtɪnjuːd",
+  "senses": [
+   "adj. 持续的，频繁的",
+   "v. （使）继续，（使）延续；继续说，接着说"
+  ],
+  "lemma": "continue"
+ },
+ "labor": {
+  "phone": "ˈleɪbə(r)",
+  "senses": [
+   "n. 劳动，工作，劳作；劳工，劳动力",
+   "vi. 劳动，努力，苦干；分娩"
+  ],
+  "lemma": ""
+ },
+ "market": {
+  "phone": "ˈmɑːkɪt; ˈmɑːkət",
+  "senses": [
+   "n. 集市，市场；交易，交易量",
+   "v. 推销，促销；出售"
+  ],
+  "lemma": ""
+ },
+ "even": {
+  "phone": "ˈiːv(ə)n",
+  "senses": [
+   "adj. 平坦的，水平的；平静的，平和的",
+   "adv. 甚至，即使；更加，愈加"
+  ],
+  "lemma": ""
+ },
+ "hiring": {
+  "phone": "ˈhaɪərɪŋ",
+  "senses": [
+   "n. 雇用；租用",
+   "v. 租用；雇用"
+  ],
+  "lemma": "hire"
+ },
+ "weakened": {
+  "phone": "ˈwiːkənd",
+  "senses": [
+   "v. weaken 的过去式和过去分词：使变弱，削弱，变弱",
+   "adj. 变弱的，衰弱的，被削弱的"
+  ],
+  "lemma": "weaken"
+ },
+ "report": {
+  "phone": "rɪˈpɔːt",
+  "senses": [
+   "n. 报告，汇报；新闻报道",
+   "v. 报道；据说，传闻"
+  ],
+  "lemma": ""
+ },
+ "showed": {
+  "phone": "ʃəʊd",
+  "senses": [
+   "v. 显示；表现"
+  ],
+  "lemma": "show"
+ },
+ "second": {
+  "phone": "ˈsekənd; sɪˈkɒnd",
+  "senses": [
+   "num. 第二（的），第二个（的）；（重要性、规模、质量等）居第二位的",
+   "n. 秒（时间单位）；片刻，瞬间"
+  ],
+  "lemma": ""
+ },
+ "straight": {
+  "phone": "streɪt",
+  "senses": [
+   "adj. 直的，笔直的；端正的，竖直的",
+   "adv. 直线地，径直地；竖直地，直立地"
+  ],
+  "lemma": ""
+ },
+ "lowest": {
+  "phone": "ˈləʊɪst",
+  "senses": [
+   "adj. 最低的，最小的，最底下的（low 的最高级）；地位或等级最低的，最不重要的",
+   "adv. 最低地，最靠近地面地"
+  ],
+  "lemma": "low"
+ },
+ "since": {
+  "phone": "sɪns",
+  "senses": [
+   "prep. 自……以后，自……以来；（表示气愤）何曾，什么时候",
+   "conj. 在……以后，自……以来；因为，由于，既然"
+  ],
+  "lemma": ""
+ },
+ "june": {
+  "phone": "dʒuːn",
+  "senses": [
+   "n. 六月；琼（女名）"
+  ],
+  "lemma": ""
+ },
+ "jobs": {
+  "phone": "dˈʒɒbz",
+  "senses": [
+   "n. 工作（job 的复数形式）"
+  ],
+  "lemma": "job"
+ },
+ "every": {
+  "phone": "ˈevri",
+  "senses": [
+   "det. 每个，每一；每……之中的",
+   "【名】 （Every）（美、荷、瑞典）埃夫里（人名）"
+  ],
+  "lemma": ""
+ },
+ "unemployed": {
+  "phone": "ˌʌnɪmˈplɔɪd",
+  "senses": [
+   "adj. 未被雇用的，失业的；（物）闲置的，未用的",
+   "n. 失业者（the unemployed）"
+  ],
+  "lemma": ""
+ },
+ "september": {
+  "phone": "sepˈtembə(r)",
+  "senses": [
+   "n. 九月"
+  ],
+  "lemma": ""
+ },
+ "measure": {
+  "phone": "ˈmeʒə(r)",
+  "senses": [
+   "n. 措施，办法；适量，适度",
+   "v. 测量；（指尺寸、长短、数量等）量度为"
+  ],
+  "lemma": ""
+ },
+ "demand": {
+  "phone": "dɪˈmɑːnd",
+  "senses": [
+   "v. 强烈要求；需要，需求",
+   "n. 坚决的要求；需求，需求量"
+  ],
+  "lemma": ""
+ },
+ "million": {
+  "phone": "ˈmɪljən",
+  "senses": [
+   "num. 一百万，一百万个",
+   "n. 百万，百万个（人或物）；许多，无数"
+  ],
+  "lemma": ""
+ },
+ "department's": {
+  "phone": "",
+  "senses": [
+   "n. 百货商店，百货公司，百货商场：按商品类别分设部门或楼层、经营多种商品的大型零售商店。"
+  ],
+  "lemma": ""
+ },
+ "statistics": {
+  "phone": "stəˈtɪstɪks",
+  "senses": [
+   "n. 统计学；统计数字（statistic 的复数形式）"
+  ],
+  "lemma": "statistic"
+ },
+ "polled": {
+  "phone": "pəʊld",
+  "senses": [
+   "v. （poll 的过去式及过去分词）对……作民意调查，征询意见；（候选人、政党等）获得票数",
+   "adj. （牛、羊等）被剪去毛的；无角的"
+  ],
+  "lemma": "poll"
+ },
+ "forecast": {
+  "phone": "ˈfɔːkɑːst",
+  "senses": [
+   "v. 预测，预报",
+   "n. 预测，预报"
+  ],
+  "lemma": ""
+ },
+ "open": {
+  "phone": "ˈəʊpən",
+  "senses": [
+   "adj. 开放的，营业的；开着的，敞开的",
+   "v. 开，打开；开封，开启"
+  ],
+  "lemma": ""
+ },
+ "positions": {
+  "phone": "pəˈzɪʃnz",
+  "senses": [
+   "n. 位置，地点（position 的复数）；定位",
+   "v. 放置，把……放在合适位置，给……定位（position 的第三人称单数）"
+  ],
+  "lemma": "position"
+ },
+ "lady": {
+  "phone": "ˈleɪdi",
+  "senses": [
+   "n. （尤为表示礼貌或尊敬的指称）女士；淑女"
+  ],
+  "lemma": ""
+ },
+ "helped": {
+  "phone": "helpt",
+  "senses": [
+   "v. 帮助（help 的过去式和过去分词）"
+  ],
+  "lemma": "help"
+ },
+ "ring": {
+  "phone": "rɪŋ",
+  "senses": [
+   "n. 戒指，指环；环状物，圈形物",
+   "v. 包围；<英>绕……画圆，把……圈起来"
+  ],
+  "lemma": ""
+ },
+ "thursday": {
+  "phone": "ˈθɜːzdeɪ",
+  "senses": [
+   "n. 星期四（星期三之后、星期五之前的一天；正式拼写首字母通常大写，常与介词 on 连用"
+  ],
+  "lemma": ""
+ },
+ "christmas": {
+  "phone": "ˈkrɪsməs",
+  "senses": [
+   "n. 圣诞节；圣诞节期间"
+  ],
+  "lemma": ""
+ },
+ "tree": {
+  "phone": "triː",
+  "senses": [
+   "n. 树（乔木）；树状物",
+   "vt. 把（动物）赶上树；使陷入困境"
+  ],
+  "lemma": ""
+ },
+ "lighting": {
+  "phone": "ˈlaɪtɪŋ",
+  "senses": [
+   "n. 照明；灯光布置，灯光效果",
+   "v. 照明；点燃（light 的现在分词形式）"
+  ],
+  "lemma": "light"
+ },
+ "ceremony": {
+  "phone": "ˈserəməni; ˈserɪməni",
+  "senses": [
+   "n. 仪式，典礼；礼节，礼仪，客套"
+  ],
+  "lemma": ""
+ },
+ "took": {
+  "phone": "tʊk",
+  "senses": [
+   "v. 拿；取"
+  ],
+  "lemma": "take"
+ },
+ "place": {
+  "phone": "pleɪs",
+  "senses": [
+   "n. 地点，场所；城镇（或建筑物等）",
+   "v. 放置；使处于某种境地"
+  ],
+  "lemma": ""
+ },
+ "eve": {
+  "phone": "iːv",
+  "senses": [
+   "n. 前夕，前一天；傍晚，黄昏"
+  ],
+  "lemma": ""
+ },
+ "lit": {
+  "phone": "lɪt",
+  "senses": [
+   "v. 点亮，照亮；点燃，点火",
+   "adj. 被照亮的，亮着的；点燃的，烧着的（light 的过去分词）"
+  ],
+  "lemma": "light"
+ },
+ "foot": {
+  "phone": "fʊt",
+  "senses": [
+   "n. 脚，足；英尺",
+   "comb. 有……只脚（的），用……脚（或足的）(-footed)"
+  ],
+  "lemma": ""
+ },
+ "meter": {
+  "phone": "ˈmiːtə(r)",
+  "senses": [
+   "n. 计量器，仪，表；停车收费器",
+   "v. 用仪表计量（测量），通过计量器计（价）"
+  ],
+  "lemma": ""
+ },
+ "front": {
+  "phone": "frʌnt",
+  "senses": [
+   "n. 前面，正面；前线，前方",
+   "adj. 前面的，正面的；（足球等）踢前锋的"
+  ],
+  "lemma": ""
+ },
+ "spectators": {
+  "phone": "spekˈtetər",
+  "senses": [
+   "n. 观众，旁观者（spectator 的复数形式）"
+  ],
+  "lemma": "spectator"
+ },
+ "been": {
+  "phone": "biːn; bɪn",
+  "senses": [
+   "v. 是，有（be 的过去分词）；用于 have been to 结构，去过，到过",
+   "n. （Been）<美>贝恩（人名）"
+  ],
+  "lemma": "be"
+ },
+ "carried": {
+  "phone": "ˈkærid",
+  "senses": [
+   "v. 拿；提"
+  ],
+  "lemma": "carry"
+ },
+ "out": {
+  "phone": "aʊt",
+  "senses": [
+   "adv. 出现；向外",
+   "prep. 从……里面出去，离开"
+  ],
+  "lemma": ""
+ },
+ "drawing": {
+  "phone": "ˈdrɔːɪŋ",
+  "senses": [
+   "n. 图画，素描画；绘画（艺术），制图技巧",
+   "v. 画；拉"
+  ],
+  "lemma": "draw"
+ },
+ "thousands": {
+  "phone": "",
+  "senses": [
+   "n. 数千（thousand 的复数）"
+  ],
+  "lemma": "thousand"
+ },
+ "few": {
+  "phone": "fjuː",
+  "senses": [
+   "det. 一些，几个；很少，不多，几乎没有",
+   "pron. 一些人（或物）；很少的人（或物）"
+  ],
+  "lemma": ""
+ },
+ "exceptions": {
+  "phone": "ɪkˈsepʃnz",
+  "senses": [
+   "n. 例外，例外的人、事物或情况（exception 的复数形式）"
+  ],
+  "lemma": "exception"
+ },
+ "during": {
+  "phone": "ˈdjʊərɪŋ",
+  "senses": [
+   "prep. 在……期间；在……期间的某个时候",
+   "【名】 （During）（英、美、瑞）迪兰（人名）"
+  ],
+  "lemma": ""
+ },
+ "times": {
+  "phone": "taɪmz",
+  "senses": [
+   "prep. 乘以",
+   "v. 乘，乘以"
+  ],
+  "lemma": "time"
+ },
+ "tragedy": {
+  "phone": "ˈtrædʒədi",
+  "senses": [
+   "n. 悲惨事件，惨剧；悲剧（作品）"
+  ],
+  "lemma": ""
+ },
+ "due": {
+  "phone": "djuː",
+  "senses": [
+   "adj. 到期的，预期的；应有的，应得的",
+   "adv. 正对着"
+  ],
+  "lemma": ""
+ },
+ "covid-": {
+  "phone": "ˈkoʊvɪd",
+  "senses": [
+   "n. 冠状病毒病"
+  ],
+  "lemma": ""
+ },
+ "concerns": {
+  "phone": "kənˈsɜːnz",
+  "senses": [
+   "v. 涉及，与……相关；让……担心",
+   "n. 担心；关心的事，关注点"
+  ],
+  "lemma": "concern"
+ },
+ "live": {
+  "phone": "lɪv; laɪv",
+  "senses": [
+   "v. 生存，活着；生活在",
+   "adj. 活的，有生命的；含乳酸菌的"
+  ],
+  "lemma": ""
+ },
+ "audience": {
+  "phone": "ˈɔːdiəns",
+  "senses": [
+   "n. 观众，听众；读者"
+  ],
+  "lemma": ""
+ },
+ "tradition": {
+  "phone": "trəˈdɪʃn",
+  "senses": [
+   "n. 传统，惯例；传统故事，传说，传统信仰"
+  ],
+  "lemma": ""
+ },
+ "paused": {
+  "phone": "pɔːzd",
+  "senses": [
+   "v. 暂停；停顿（pause 的过去式及过去分词）",
+   "adj. 已暂停的；中止的"
+  ],
+  "lemma": "pause"
+ },
+ "attorney": {
+  "phone": "əˈtɜːni",
+  "senses": [
+   "n. 律师；代理人"
+  ],
+  "lemma": ""
+ },
+ "general": {
+  "phone": "ˈdʒenrəl; ˈdʒenərəl",
+  "senses": [
+   "adj. 总体的，普遍的；一般的，常规的",
+   "n. 上将，将军；半军事化管理的宗教组织（如耶稣会修士、多明我会修士或救世军）的领袖"
+  ],
+  "lemma": ""
+ },
+ "abandoned": {
+  "phone": "əˈbændənd",
+  "senses": [
+   "adj. 被抛弃的；废弃的，被丢弃的",
+   "v. 抛弃，遗弃；离弃，逃离（某地方或交通工具等）"
+  ],
+  "lemma": ""
+ },
+ "state's": {
+  "phone": "",
+  "senses": [
+   "adj. 国家支持的，政府资助的"
+  ],
+  "lemma": ""
+ },
+ "defense": {
+  "phone": "dɪˈfens",
+  "senses": [
+   "n. 防御，保卫；防御物，防御能力"
+  ],
+  "lemma": ""
+ },
+ "death": {
+  "phone": "deθ",
+  "senses": [
+   "n. 死，死亡；破灭，终止"
+  ],
+  "lemma": ""
+ },
+ "penalty": {
+  "phone": "ˈpenəlti",
+  "senses": [
+   "n. （因违反法律、规定或合同而受到的）处罚，刑罚；（行为、环境带来的）不利后果，苦难"
+  ],
+  "lemma": ""
+ },
+ "currently": {
+  "phone": "ˈkʌrəntli",
+  "senses": [
+   "adv. 现时，当前"
+  ],
+  "lemma": ""
+ },
+ "agreeing": {
+  "phone": "əˈɡriːɪŋ",
+  "senses": [
+   "v. 同意（agree 的现在分词/动名词）"
+  ],
+  "lemma": "agree"
+ },
+ "groups": {
+  "phone": "ɡruːps",
+  "senses": [
+   "n. 组，群，团体；集团",
+   "v. （使）成组，聚集；将……分类（group 的第三人称单数）"
+  ],
+  "lemma": ""
+ },
+ "went": {
+  "phone": "went",
+  "senses": [
+   "v. 去，过去（go 的过去式）；进展，进行",
+   "n. （Went）人名，又译（德、匈、荷）文特、（英）温特"
+  ],
+  "lemma": "wend"
+ },
+ "challenge": {
+  "phone": "ˈtʃælɪndʒ; ˈtʃæləndʒ",
+  "senses": [
+   "n. 挑战，难题；挑战书，比赛邀请",
+   "v. 挑战，向……下战书；质疑，拒绝接受"
+  ],
+  "lemma": ""
+ },
+ "capital": {
+  "phone": "ˈkæpɪt(ə)l",
+  "senses": [
+   "n. 资本，资金；资本家，资方",
+   "adj. 可处死刑的；大写的"
+  ],
+  "lemma": ""
+ },
+ "punishment": {
+  "phone": "ˈpʌnɪʃmənt",
+  "senses": [
+   "n. 惩罚手段，处罚；粗暴对待，糟蹋"
+  ],
+  "lemma": ""
+ },
+ "tainted": {
+  "phone": "ˈteɪntɪd",
+  "senses": [
+   "adj. 受污染的，受感染的，腐坏的（常指食物、水、血液等因污染、感染或变质而不安全）"
+  ],
+  "lemma": "taint"
+ },
+ "racial": {
+  "phone": "ˈreɪʃl",
+  "senses": [
+   "adj. 种族关系的，种族之间的；人种的，种族的"
+  ],
+  "lemma": ""
+ },
+ "ultimately": {
+  "phone": "ˈʌltɪmətli",
+  "senses": [
+   "adv. 最终，最后；根本上，最重要地"
+  ],
+  "lemma": ""
+ },
+ "agrees": {
+  "phone": "əˈɡriːz",
+  "senses": [
+   "v. agree 的第三人称单数现在时形式：同意，赞同；达成一致意见，商定"
+  ],
+  "lemma": "agree"
+ },
+ "position": {
+  "phone": "pəˈzɪʃn",
+  "senses": [
+   "n. 位置，方位；姿势，安置方式",
+   "v. 安置，使处于；为（产品）定位"
+  ],
+  "lemma": ""
+ },
+ "prosecutors": {
+  "phone": "ˈprɑːsɪkjuːtərz",
+  "senses": [
+   "n. 检察官，公诉人（prosecutor 的复数）；起诉人，告发者（prosecutor 的复数）"
+  ],
+  "lemma": "prosecutor"
+ },
+ "longer": {
+  "phone": "lɒŋɡə(r)",
+  "senses": [
+   "adj. 更长的，较长的，更久的（long 的比较级）",
+   "adv. 更久地，更长时间地（long 作副词的比较级）"
+  ],
+  "lemma": "long"
+ },
+ "able": {
+  "phone": "ˈeɪb(ə)l",
+  "senses": [
+   "adj. 能够，有能力的；聪明能干的，精通（某事）的",
+   "【名】 （Able）（英）埃布尔，（伊朗）阿布勒（人名）"
+  ],
+  "lemma": ""
+ },
+ "seek": {
+  "phone": "siːk",
+  "senses": [
+   "v. 寻找；寻求，谋求"
+  ],
+  "lemma": ""
+ },
+ "convicted": {
+  "phone": "kənˈvɪktɪd",
+  "senses": [
+   "adj. 被判有罪的，已定罪的；已被判刑的",
+   "v. convict 的过去式及过去分词：证明……有罪，宣判（某人）有罪；（旧用法）使（某人）知罪"
+  ],
+  "lemma": "convict"
+ },
+ "crimes": {
+  "phone": "kraɪmz",
+  "senses": [
+   "n. 犯罪，罪行（crime 的复数形式）"
+  ],
+  "lemma": "crime"
+ },
+ "instead": {
+  "phone": "ɪnˈsted",
+  "senses": [
+   "adv. 代替，顶替，反而"
+  ],
+  "lemma": ""
+ },
+ "face": {
+  "phone": "feɪs",
+  "senses": [
+   "n. 脸，面部；面部表情，脸色",
+   "v. 面临，遭遇；正视，面对"
+  ],
+  "lemma": ""
+ },
+ "life": {
+  "phone": "laɪf",
+  "senses": [
+   "n. 生命；人命，性命",
+   "adj. 生命的；一生的，终身的"
+  ],
+  "lemma": ""
+ },
+ "prison": {
+  "phone": "ˈprɪz(ə)n",
+  "senses": [
+   "n. 监狱，牢房；监禁，监狱制度",
+   "v. <文>禁锢，关押"
+  ],
+  "lemma": ""
+ },
+ "without": {
+  "phone": "wɪˈðaʊt",
+  "senses": [
+   "prep. 没有，缺乏；不使用，不借助",
+   "adv. 没有，缺乏；在外面"
+  ],
+  "lemma": ""
+ },
+ "possibility": {
+  "phone": "ˌpɒsəˈbɪləti",
+  "senses": [
+   "n. 可能，可能性；可能的选项，可能的途径"
+  ],
+  "lemma": ""
+ },
+ "parole": {
+  "phone": "pəˈrəʊl",
+  "senses": [
+   "n. 假释，有条件的释放；（语言学）言语",
+   "v. 准许假释，使获假释"
+  ],
+  "lemma": ""
+ },
+ "filing": {
+  "phone": "ˈfaɪlɪŋ",
+  "senses": [
+   "n. 存档，归档；存档档案，归档记录",
+   "v. 把（文件等）归档；提出（诉讼），提出（申请），送交（备案）"
+  ],
+  "lemma": "file"
+ },
+ "marks": {
+  "phone": "mɑːks",
+  "senses": [
+   "n. （mark 的复数）标记，记号，符号；痕迹，污点",
+   "v. （mark 的第三人称单数）标志，表示，纪念；作记号，标示"
+  ],
+  "lemma": "mark"
+ },
+ "latest": {
+  "phone": "ˈleɪtɪst",
+  "senses": [
+   "adj. 最近的，最新的；<古>最迟的，最后的",
+   "n. 最新事物，最新消息（the latest）；最迟，最晚（at the latest）"
+  ],
+  "lemma": "late"
+ },
+ "under": {
+  "phone": "ˈʌndə(r)",
+  "senses": [
+   "prep. 在（或到、通过）……下面；在……表面下，由……覆盖着",
+   "adv. 在下面；在下面穿过"
+  ],
+  "lemma": ""
+ },
+ "democratic": {
+  "phone": "ˌdeməˈkrætɪk",
+  "senses": [
+   "adj. 平等的，有民主精神的；民主政体的"
+  ],
+  "lemma": ""
+ },
+ "leaders": {
+  "phone": "ˈliːdəz",
+  "senses": [
+   "n. 领袖，领导人，领导者（leader 的复数）；领导层，领导班子"
+  ],
+  "lemma": "leader"
+ },
+ "border": {
+  "phone": "ˈbɔːdə(r)",
+  "senses": [
+   "n. 国境，边界；镶边，包边",
+   "v. 接壤，毗邻；环绕，沿……的边缘"
+  ],
+  "lemma": ""
+ },
+ "closed": {
+  "phone": "kləʊzd",
+  "senses": [
+   "adj. 关着的，闭合的；闭关自守的，不愿接受新思想的",
+   "v. 关，闭；结束，终止"
+  ],
+  "lemma": "close"
+ },
+ "following": {
+  "phone": "ˈfɒləʊɪŋ",
+  "senses": [
+   "adj. 之后的，接下来的；下列的，以下的",
+   "n. 追随者，拥护者"
+  ],
+  "lemma": "follow"
+ },
+ "acts": {
+  "phone": "ækts",
+  "senses": [
+   "v. 行动；表现",
+   "n. 行为；假装"
+  ],
+  "lemma": ""
+ },
+ "sector": {
+  "phone": "ˈsektə(r)",
+  "senses": [
+   "n. 区域，部分；（尤指商业、贸易等的）部门，行业",
+   "v. 把……分成扇形"
+  ],
+  "lemma": ""
+ },
+ "domestic": {
+  "phone": "dəˈmestɪk",
+  "senses": [
+   "adj. 国内的，本国的；家用的，家庭的",
+   "n. 家庭纠纷，家庭矛盾；佣人，家仆"
+  ],
+  "lemma": ""
+ },
+ "service": {
+  "phone": "ˈsɜːvɪs",
+  "senses": [
+   "n. 公共服务系统，公共事业；（服务性行业或机构所提供的）服务",
+   "v. 维修，检修；支付（债务）利息"
+  ],
+  "lemma": ""
+ },
+ "blamed": {
+  "phone": "bleɪmd",
+  "senses": [
+   "v. blame 的过去式和过去分词：责备，谴责；归咎于",
+   "adj. 混蛋的，该死的（damned 的委婉说法，非正式）"
+  ],
+  "lemma": "blame"
+ },
+ "part": {
+  "phone": "pɑːt",
+  "senses": [
+   "n. 部分；某物的部分（局部）",
+   "v. （使）分开，（使）分离；分别"
+  ],
+  "lemma": ""
+ },
+ "wider": {
+  "phone": "ˈwaɪdə(r)",
+  "senses": [
+   "adj. 更宽的，更广阔的，更广泛的（wide 的比较级）",
+   "n. （Wider）（德）维德（人名）"
+  ],
+  "lemma": "wide"
+ },
+ "campaign": {
+  "phone": "kæmˈpeɪn",
+  "senses": [
+   "n. （有计划的）活动，运动；战役，战斗",
+   "v. 领导（参加）运动，从事竞选活动"
+  ],
+  "lemma": ""
+ },
+ "internal": {
+  "phone": "ɪnˈtɜːnl",
+  "senses": [
+   "adj. 内部的，体内的；内政的，国内的",
+   "n. 内部部件，内部特征；内脏"
+  ],
+  "lemma": ""
+ },
+ "security": {
+  "phone": "sɪˈkjʊərəti; sɪˈkjʊərɪti",
+  "senses": [
+   "n. 保护措施，安全工作；保安部门"
+  ],
+  "lemma": ""
+ },
+ "services": {
+  "phone": "ˈsɜːvɪsɪz",
+  "senses": [
+   "n. 服务，服务项目，劳务；维修，保养",
+   "v. 服务；检修，保养（service 的第三人称单数）"
+  ],
+  "lemma": "service"
+ },
+ "attack": {
+  "phone": "əˈtæk",
+  "senses": [
+   "v. 批评，抨击；侵蚀，侵害",
+   "n. （疾病的）突然发作；（情感的）一阵突发"
+  ],
+  "lemma": ""
+ },
+ "august": {
+  "phone": "ɔːˈɡʌst",
+  "senses": [
+   "adj. 威严的，令人敬畏的",
+   "n. 八月（August）"
+  ],
+  "lemma": ""
+ },
+ "produces": {
+  "phone": "",
+  "senses": [
+   "v. （produce 的第三人称单数）引起，造成，导致；（自然地或经生物、化学过程）产生，生成，出产"
+  ],
+  "lemma": "produce"
+ },
+ "military": {
+  "phone": "ˈmɪlətri",
+  "senses": [
+   "adj. 军事的，军队的；陆军的",
+   "n. 军人，军方"
+  ],
+  "lemma": ""
+ },
+ "vehicles": {
+  "phone": "ˈviːək(ə)lz",
+  "senses": [
+   "n. vehicle 的复数：车辆，交通工具；引申指媒介，手段，载体"
+  ],
+  "lemma": "vehicle"
+ },
+ "drones": {
+  "phone": "drəʊnz",
+  "senses": [
+   "n. 无人机，遥控飞机，无人驾驶飞行器（drone 的复数形式）；雄蜂",
+   "v. （drone 的第三人称单数）发出低沉单调的声音（多指机器、引擎、飞机等）"
+  ],
+  "lemma": "drone"
+ },
+ "decided": {
+  "phone": "dɪˈsaɪdɪd; dɪˈsaɪdəd",
+  "senses": [
+   "adj. 明显的，明白无误的；观点鲜明的，坚决的",
+   "v. 决定，选定；影响（或决定）……的结果"
+  ],
+  "lemma": "decide"
+ },
+ "close": {
+  "phone": "kləʊz; kləʊs",
+  "senses": [
+   "v. （使）关闭；合上，合拢",
+   "adj. 接近的；酷似的，几乎相等的"
+  ],
+  "lemma": ""
+ },
+ "five": {
+  "phone": "faɪv",
+  "senses": [
+   "num. 五，五个",
+   "n. 五，五个；（口语）五点钟"
+  ],
+  "lemma": ""
+ },
+ "drop": {
+  "phone": "drɒp",
+  "senses": [
+   "v. 投，丢；躺倒",
+   "n. 滴，少量；下降"
+  ],
+  "lemma": ""
+ },
+ "zone": {
+  "phone": "zəʊn",
+  "senses": [
+   "n. （有某特色或作用的）地区，地带；（允许或禁止某种活动的）范围",
+   "v. 将……划为某种用途的区域；将……分成区（或划成带）"
+  ],
+  "lemma": ""
+ },
+ "does": {
+  "phone": "dʌz",
+  "senses": [
+   "v. 做；工作",
+   "n. （Does）（荷）杜斯（人名）"
+  ],
+  "lemma": "doe"
+ },
+ "rate": {
+  "phone": "reɪt",
+  "senses": [
+   "n. 速度，速率；比率，率",
+   "v. 评价，评定；被认为，被列为"
+  ],
+  "lemma": ""
+ },
+ "needed": {
+  "phone": "ˈniːdɪd",
+  "senses": [
+   "v. 需要；（表示应该或不得不做）有必要（need 的过去式和过去分词）",
+   "adj. 需要的，必需的"
+  ],
+  "lemma": "need"
+ },
+ "given": {
+  "phone": "ˈɡɪv(ə)n",
+  "senses": [
+   "adj. 规定的，指定的；倾向于",
+   "prep. 考虑到；如果，倘若"
+  ],
+  "lemma": "give"
+ },
+ "risks": {
+  "phone": "rɪsks",
+  "senses": [
+   "n. 风险，危险（risk 的复数）",
+   "v. 冒……的危险；冒险做（risk 的第三人称单数）"
+  ],
+  "lemma": "risk"
+ },
+ "energy": {
+  "phone": "ˈenədʒi",
+  "senses": [
+   "n. 能力，力气；精力，活力"
+  ],
+  "lemma": ""
+ },
+ "european": {
+  "phone": "ˌjʊərəˈpiːən",
+  "senses": [
+   "adj. 欧洲的；欧洲人的",
+   "n. 欧洲人"
+  ],
+  "lemma": ""
+ },
+ "central": {
+  "phone": "ˈsentrəl",
+  "senses": [
+   "adj. 中央的，中心的；起支配作用的，有控制力的",
+   "n. <美，非正式>活动中心"
+  ],
+  "lemma": ""
+ },
+ "bank": {
+  "phone": "bæŋk",
+  "senses": [
+   "n. 银行；储蓄罐",
+   "v. 把（钱）存入银行，把……储存入库；与银行有业务往来"
+  ],
+  "lemma": ""
+ },
+ "martin": {
+  "phone": "ˈmɑːtɪn; ˈmɑːtən",
+  "senses": [
+   "n. 紫崖燕；燕科小鸟"
+  ],
+  "lemma": ""
+ },
+ "interest": {
+  "phone": "ˈɪntrəst",
+  "senses": [
+   "n. 兴趣，关注；吸引力，趣味",
+   "v. 使感兴趣，引起……的关注；劝说（某人）做（或参与）"
+  ],
+  "lemma": ""
+ },
+ "rates": {
+  "phone": "reɪts",
+  "senses": [
+   "n. 价格，费用，收费标准；比率，率",
+   "v. rate 的第三人称单数形式：认为，看作；评估"
+  ],
+  "lemma": "rate"
+ },
+ "twice": {
+  "phone": "twaɪs",
+  "senses": [
+   "adv. 两次；两倍，强（或好、难）的多"
+  ],
+  "lemma": ""
+ },
+ "becoming": {
+  "phone": "bɪˈkʌmɪŋ",
+  "senses": [
+   "adj. （衣服、颜色、发型等）好看的，相配的；合适的，得体的",
+   "n. （变化过程的）形成，发生；生成变化（哲学上常与“存在”相对）"
+  ],
+  "lemma": "become"
+ },
+ "further": {
+  "phone": "ˈfɜːðə(r)",
+  "senses": [
+   "adv. 更远地，再往前地；进一步",
+   "adj. 更多的，进一步的；（距离上）更远的，较远的"
+  ],
+  "lemma": "far"
+ },
+ "shows": {
+  "phone": "ʃəʊz",
+  "senses": [
+   "v. 显示，表明；给……看，出示",
+   "n. 演出，歌舞表演；（电视或广播）节目"
+  ],
+  "lemma": "show"
+ },
+ "costs": {
+  "phone": "kɒsts",
+  "senses": [
+   "n. 费用，成本；代价，损失",
+   "v. 花费，价格为；使损失（cost 的第三人称单数）"
+  ],
+  "lemma": "cost"
+ },
+ "effects": {
+  "phone": "ɪˈfekts",
+  "senses": [
+   "n. 影响，效果，结果；<正式>个人财物，随身物品，所有物（effect 的复数）",
+   "v. <正式>引起，使发生，实现（effect 的第三人称单数）"
+  ],
+  "lemma": "effect"
+ },
+ "still": {
+  "phone": "stɪl",
+  "senses": [
+   "adv. 还，依旧；仍然，还是（会或可能）",
+   "adj. 静止的，不动的；宁静的，寂静的"
+  ],
+  "lemma": ""
+ },
+ "chief": {
+  "phone": "tʃiːf",
+  "senses": [
+   "adj. 首要的，主要的；为首的，首席的",
+   "n. 领袖，首领；酋长"
+  ],
+  "lemma": ""
+ },
+ "interview": {
+  "phone": "ˈɪntəvjuː",
+  "senses": [
+   "v. 面试，面谈；采访，访问",
+   "n. 面试，面谈；采访，访谈"
+  ],
+  "lemma": ""
+ }
+}

@@ -444,9 +444,12 @@
           "g": 4
         },
         {
-          "t": "and other public employees ",
-          "r": "m",
-          "g": 4
+          "t": "and ",
+          "r": "cc"
+        },
+        {
+          "t": "other public employees ",
+          "r": "m"
         },
         {
           "t": "in positions of authority ",
@@ -558,9 +561,12 @@
           "g": 5
         },
         {
-          "t": "and Christian crosses — ",
-          "r": "m",
-          "g": 5
+          "t": "and ",
+          "r": "cc"
+        },
+        {
+          "t": "Christian crosses — ",
+          "r": "m"
         },
         {
           "t": "for workers ",

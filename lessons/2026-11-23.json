@@ -118,7 +118,11 @@
           "r": "o"
         },
         {
-          "t": "and there is pressure on policy makers to act.",
+          "t": "and ",
+          "r": "cc"
+        },
+        {
+          "t": "there is pressure on policy makers to act.",
           "r": "x"
         }
       ]

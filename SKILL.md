@@ -100,17 +100,16 @@ python scripts/build_page.py lessons/<日期>.json   # 再 build 一次固化
 
 ### 6. 发布
 
-先同步到固定发布目录（**不能直接发 `<仓库根>/site`**，否则平台会新建应用、换掉链接）：
+先同步到本机固定发布目录（**不能直接发 `<仓库根>/site`**，否则平台会新建应用、换掉链接）：
 
 ```bash
 python scripts/publish_sync.py
 ```
 
-再用 `workbuddy_sites_deploy` 发布 `C:\Users\14024\WorkBuddy\2026-11-22-16-48-47\.workbuddy\english-daily\site`，**参数固定，不得改动**：
+它会打印一行 `发布目录（…）: <路径>`。**只能发布这个路径**，`workbuddy_sites_deploy` 的参数固定，不得改动：
 
 | 参数 | 值 |
 |---|---|
-| `appId` | `wbapp_9BlMpH2mlFbTs8Uwq9QBH0` |
 | `appName` | `每日英文短文` |
 | `domainPrefix` | `daily-english-reader` |
 | `language` | `static` |
@@ -119,7 +118,9 @@ python scripts/publish_sync.py
 | `startCmd` | `python3 -m http.server 3000 --bind 0.0.0.0`（沙箱里 `$PORT` 是空串，写死端口才起得来） |
 | `userAskedToPublish` | `true` |
 
-发布成功返回的分享链接永远复用同一个，不要新建应用（新建会换链接、丢往期）。
+不要传 `appId`（平台按目录认应用，传了也没用）；发布成功返回的 `shareLink` 就是这台机器的固定链接，往后每期覆盖同一个，**绝不新建应用**。目录记录在仓库之外（`~/.workbuddy/english-daily-publish/publish_dir.txt`），所以换 clone 位置、换电脑都不会打乱本机的绑定。
+
+如果返回的 `shareLink` 与预期的链接不一致，说明发布目录被换了：停下，把结果和实际路径报给用户，不要继续发第二次。
 
 ### 7. 推送企业微信（用户要求时做）
 

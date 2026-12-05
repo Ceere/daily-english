@@ -129,7 +129,6 @@ VOICE_UK = "en-GB-SoniaNeural"
 RATE_SENT = "-6%"
 RATE_PHRASE = "-8%"
 AUDIO_DIR = os.path.join(OUT_DIR, "audio")
-KEEP_AUDIO_DAYS = 14
 
 
 def synth_mp3(text, voice, rate, path):
@@ -149,13 +148,17 @@ def synth_mp3(text, voice, rate, path):
 
 
 def prune_audio():
-    """只保留最近 KEEP_AUDIO_DAYS 天的音频目录，避免站点越滚越大"""
+    """删掉已经没有对应课程的音频目录；仍在 lessons/ 里的日子一律保留
+    （往期页面要用旧音频，不能按天数滚掉，否则老页面静音）"""
     try:
-        dirs = sorted([d for d in os.listdir(AUDIO_DIR)
-                       if os.path.isdir(os.path.join(AUDIO_DIR, d))], reverse=True)
+        dirs = [d for d in os.listdir(AUDIO_DIR)
+                if os.path.isdir(os.path.join(AUDIO_DIR, d))]
     except OSError:
         return
-    for d in dirs[KEEP_AUDIO_DAYS:]:
+    les_dir = os.path.join(PROJECT, "lessons")
+    for d in dirs:
+        if os.path.exists(os.path.join(les_dir, d + ".json")):
+            continue
         shutil.rmtree(os.path.join(AUDIO_DIR, d), ignore_errors=True)
 
 
@@ -282,7 +285,8 @@ def main():
     payload = json.dumps(lesson, ensure_ascii=False).replace("</", "<\\/")
     html = html.replace("__LESSON__", payload)
     html = html.replace("__ARCHIVE__", json.dumps(archive, ensure_ascii=False))
-    html = html.replace("__BUILD__", time.strftime("%m-%d %H:%M"))
+    # 版本号取课程日期而不是构建时刻：同样的 lessons/ 在任何机器上都产出同样的页面
+    html = html.replace("__BUILD__", lesson.get("date") or "")
 
     cfg_path = os.path.join(PROJECT, "cloud_config.json")
     if os.path.exists(cfg_path):

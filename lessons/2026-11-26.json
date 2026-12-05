@@ -280,7 +280,11 @@
       "grammar": "<b>主干</b>：they'll（主语，= they will）+ be skipping / serving（并列谓语）+ appetizers / turkey breast（各自的宾语）。<br><b>And with food prices rising</b>：<b>with 复合结构</b>（with + 名词 + 现在分词）作<b>原因状语</b>，「随着食品价格上涨」；rising 是现在分词，与 food prices 是主动关系（价格自己在涨）。<br><b>will be skipping</b>：<b>将来进行时</b>，表示「到时候会这样做」，比 will skip 更有画面感，也暗示这是权宜之计。<br><b>skipping … and serving …</b>：两个动名词短语并列，共用前面的 be；skip 这里是「不上这道菜」，serve 是「端上、供应」。<br><b>instead of a whole bird</b>：介词短语作<b>状语</b>，instead of = 用 B 代替 A；bird 在美式口语里指「整只火鸡」。",
       "parse": [
         {
-          "t": "And with food prices rising, ",
+          "t": "And ",
+          "r": "cc"
+        },
+        {
+          "t": "with food prices rising, ",
           "r": "m"
         },
         {
@@ -296,7 +300,11 @@
           "r": "o"
         },
         {
-          "t": "and serving ",
+          "t": "and ",
+          "r": "cc"
+        },
+        {
+          "t": "serving ",
           "r": "v"
         },
         {

@@ -126,13 +126,13 @@ and / the iconic Macy's parade / postponed.
 
 ## 五、环境与路径
 
-- 工作目录：`C:/Users/14024/WorkBuddy/2026-11-22-16-48-47/.workbuddy/english-daily/`
-- `build_page.py` 构建脚本；`template.html` 页面模板（改样式改这里）
-- `lessons/` 每日课程 JSON；`site/` 发布目录，始终是同一个目录，分享链接才固定
-- `dict_cache.json` 词典缓存，保留可减少重复请求
-- `site/audio/<日期>/` 每日语音 MP3，构建时生成，保留最近 14 天，随 `site/` 一起发布
+- 工作目录：仓库根（`git clone` 下来的那个目录，命令都在这里执行，不要另建项目目录）
+- `build_page.py` 构建脚本；`build_all.py` 全量重建；`template.html` 页面模板（改样式改这里）
+- `lessons/` 每日课程 JSON；`site/` 构建产物，发布前由 `publish_sync.py` 同步到本机固定发布目录
+- `dict_cache.json` 词典缓存，已入库，保证任何机器释义一致
+- `site/audio/<日期>/` 每日语音 MP3，构建时生成，文件名按内容哈希；有课的日子永久保留
 - `history.md` 已发记录；`archive/` 历史留档
-- 应用名：每日英文短文；链接固定，内容每天覆盖
+- 应用名：每日英文短文；每期覆盖同一个链接（发布目录见 `publish_sync.py --show`）
 
 ## 六、云服务
 

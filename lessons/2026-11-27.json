@@ -234,7 +234,7 @@
         },
         {
           "t": "and ",
-          "r": "m",
+          "r": "cc",
           "g": 6
         },
         {
@@ -389,9 +389,12 @@
           "g": 1
         },
         {
-          "t": "and flooding ",
-          "r": "s",
-          "g": 1
+          "t": "and ",
+          "r": "cc"
+        },
+        {
+          "t": "flooding ",
+          "r": "s"
         },
         {
           "t": "are affecting ",

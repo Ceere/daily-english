@@ -4,32 +4,33 @@
 
 **固定链接（每期覆盖更新，链接不变）**：<https://daily-english-reader-43255.app.workbuddy.host/?sharecode=QUPLDDDU35>
 
-这个仓库既是技能、也是项目本身：课程、脚本、历史、云配置全在里面。换台电脑 `git clone` 下来就能接着跑，不需要改任何配置——**生词在云端**（同一本），**往期在 `lessons/`**（同一个列表），**发布目标是同一个应用**（同一个链接）。
+这个仓库既是技能、也是项目本身：课程、脚本、历史、云配置、词典缓存全在里面。换台电脑 `git clone` 下来，`python scripts/build_all.py` 一条命令就能把全部往期页面原样重建——**生词在云端**（同一本），**往期在 `lessons/`**（同一个列表），**页面是 `lessons/` 的确定性产物**（同样的输入，任何机器输出同样的 HTML）。
+
+唯一跟机器绑的是「发布」：平台按本地目录认应用，所以每台机器有且只有一个发布目录（记在 `~/.workbuddy/english-daily-publish/publish_dir.txt`），首次发布时建出这台机器的应用，之后永远复用它。
 
 ---
 
-## 固定发布目标
+## 固定的发布目标
 
-覆盖发布时这几个值必须与下表一致，否则会新建应用、换掉链接、丢掉往期和生词本的连续性。
+覆盖发布时这几个参数必须一致，否则会新建应用、换掉链接、丢掉往期和生词本的连续性。
 
 | 参数 | 值 |
 |---|---|
-| `appId` | `wbapp_9BlMpH2mlFbTs8Uwq9QBH0` |
 | `appName` | `每日英文短文` |
 | `domainPrefix` | `daily-english-reader` |
 | `language` / `entryHtml` | `static` / `index.html` |
-| 发布目录 | `C:\Users\14024\WorkBuddy\2026-11-22-16-48-47\.workbuddy\english-daily\site`（**不是** `<仓库>/site`） |
-| `startCmd` | `python3 -m http.server 3000 --bind 0.0.0.0`（沙箱里 `$PORT` 会是空串，必须写死 3000） |
-| 分享链接 | <https://daily-english-reader-43255.app.workbuddy.host/?sharecode=QUPLDDDU35> |
+| `port` / `startCmd` | `3000` / `python3 -m http.server 3000 --bind 0.0.0.0`（沙箱里 `$PORT` 是空串，必须写死 3000） |
+| 发布目录 | 由 `python scripts/publish_sync.py --show` 打印，不要自己拼路径 |
+| 分享链接 | 以 `workbuddy_sites_deploy` 返回的 `shareLink` 为准 |
 
-**发布目录为什么不在仓库里**：平台按「本地目录」认应用。固定链接属于最早那个应用，它登记的目录是上面那条旧路径；从这个仓库的 `site/` 发布会另外建一个新应用、换掉链接（实测 `daily-english-reader-99122`，已弃用）。所以构建完必须先同步：
+**为什么发布目录不在仓库里**：平台按「本地目录」认应用。同一个目录反复发布 → 链接不变；换目录发布 → 新建应用、换链接（实测多出来的 `daily-english-reader-99122` 就是这么产生的，已下线）。所以每次发之前先同步：
 
 ```bash
-python scripts/build_page.py lessons/<日期>.json
-python scripts/publish_sync.py      # 仓库 site/ → 固定发布目录
+python scripts/build_page.py lessons/<日期>.json   # 当天；全量重建用 build_all.py
+python scripts/publish_sync.py                    # site/ → 本机固定发布目录，并打印路径
 ```
 
-再从固定发布目录发布，参数按上表。
+**只发布 `publish_sync.py` 打印出来的那个目录**，绝不要发 `<仓库>/site`。发布目录记录在仓库之外（`~/.workbuddy/english-daily-publish/publish_dir.txt`），所以删掉仓库重新 clone、或把仓库挪到别的路径，链接都不会变。
 
 ---
 
@@ -41,18 +42,20 @@ daily-english/
 ├── SPEC.md                   选题、摘抄、JSON 字段、成分标注的唯一依据
 ├── scripts/
 │   ├── build_page.py         课程 JSON → site/index.html（含三项自检）
+│   ├── build_all.py          按日期重建全部课程（换电脑复现用）
 │   ├── fix_audio.py          语音失败时多声线重试
-│   ├── publish_sync.py       仓库 site/ → 固定发布目录（链接不变的前提）
+│   ├── publish_sync.py       site/ → 本机固定发布目录（链接不变的前提）
 │   ├── make_msg.py           生成企业微信推送的 markdown
 │   └── export_words.py       云端生词本 → README 生词总表 + 本地快照
 ├── assets/template.html      页面模板（样式、标签、点词、发音都在这）
 ├── lessons/                  每期课程 JSON，全部历史（往期列表从这里生成）
 ├── history.md                已发记录，幂等判断用
 ├── archive/                  历史页面留档（构建产物，不入库）
-├── site/                     发布目录（构建产物，不入库）
+├── site/                     发布源（构建产物，不入库）
 ├── cloud_config.json         云服务配置，已入库
 ├── words_snapshot.json       生词本本地快照，由 export_words.py 生成
-└── dict_cache.json           词典缓存，自动生成
+├── dict_cache.json           词典缓存，已入库（保证任何机器释义一致）
+└── requirements.txt          运行时依赖（只有 edge-tts）
 ```
 
 ---
@@ -70,9 +73,30 @@ python scripts/export_words.py                     # 刷新生词总表与快照
 
 构建的硬性验收：词数 **85–110**、`语法标注 N/N 句` 满额、无 `缺释义`、无 `c 段太长` 与 `连词没单独成块` 警告。
 
-依赖：Python 3.9+、`pip install edge-tts`、可联网（有道词典取释义、Edge TTS 合成语音、云数据库读写生词）。
+依赖：Python 3.9+、`pip install -r requirements.txt`（只有 `edge-tts`）、可联网（Edge TTS 合成语音、云数据库读写生词；释义走本地 `dict_cache.json`，不联网）。
 
-新电脑第一次构建会为全部历史补齐语音（十分钟内），之后每期只合成当期新增的句子，通常一两秒。`site/audio/` 是音频缓存，别手动删。
+新电脑第一次构建会为全部历史补齐语音（十分钟内），之后每期只合成当期新增的句子，通常一两秒。`site/audio/` 是音频缓存，别手动删；只在课程被删掉后才清理对应日期。
+
+---
+
+## 换一台电脑 / 验证能不能复现
+
+```bash
+git clone git@github.com:Ceere/daily-english.git && cd daily-english
+pip install -r requirements.txt
+python scripts/build_all.py
+```
+
+`build_all.py` 会把 `lessons/` 里每一期按日期顺序重建一遍，逐行打印词数、标注数，最后一行给出结论。判定复现成功的标准：
+
+- 每行都是 `OK`，最后是 `共 14 期，通过 14，问题 0`；
+- 页面里的版本号是**课程日期**而不是构建时刻（所以不同时间、不同机器构建的 HTML 完全一致）；
+- 往期列表期数与 `lessons/` 文件数相同；
+- 释义、音标全部命中 `dict_cache.json`，不会因为词典服务改版让同一课长出不同释义。
+
+语音按「文本+音色+语速」哈希命名，缺的 mp3 会自动合成、文件名不变；万一时区/网络问题合成不了，页面会自动退回浏览器自带发音，阅读不受影响，下一次构建补上。
+
+发布这台机器上的应用：`python scripts/publish_sync.py` 打印目录 → 用该目录发布，返回的 `shareLink` 就是这台机器的固定链接，之后每期都往它上面覆盖。
 
 ---
 
@@ -98,7 +122,7 @@ python scripts/export_words.py                     # 刷新生词总表与快照
 - `history.md`：哪天发过什么，同时是幂等判断依据。
 - `archive/<日期>.html`：当期页面快照，仅本地留档。
 
-目前 `lessons/` 里存放全部历史（2026-11-22 起，共 10 期，含尚未推送成功的 2026-12-01）。新增一期就往里加一个文件，往期列表自动变长，不需要额外维护索引。
+目前 `lessons/` 里存放全部历史（2026-11-22 起，共 14 期，最新 2026-12-05）。新增一期就往里加一个文件，往期列表自动变长，不需要额外维护索引。词数低于 85 或高于 110 的旧期（如 2026-11-30）是早期规范没收紧时写的，保持原样。
 
 ---
 
