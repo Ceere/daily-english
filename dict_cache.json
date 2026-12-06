@@ -4133,5 +4133,192 @@
    "n. 面试，面谈；采访，访谈"
   ],
   "lemma": ""
+ },
+ "hundreds": {
+  "phone": "ˈhʌndrədz",
+  "senses": [
+   "n. 数百，成百上千，许多，大量（常与 of 连用）",
+   "pron. 很多人，成百上千的人（或事物）"
+  ],
+  "lemma": "hundred"
+ },
+ "marched": {
+  "phone": "mɑːtʃt",
+  "senses": [
+   "v. march 的过去式和过去分词：行进，行军…；游行，示威游行"
+  ],
+  "lemma": "march"
+ },
+ "through": {
+  "phone": "θruː",
+  "senses": [
+   "prep. 穿过，从一端到另一端；透过（玻璃、窗户等）",
+   "adv. 从一端到另一端；完全地，彻底地，十足地"
+  ],
+  "lemma": ""
+ },
+ "gathered": {
+  "phone": "ˈɡæðəd",
+  "senses": [
+   "v. 聚集（gather 的过去式和过去分词）；收集，集中，积聚",
+   "adj. 聚集的，收集到的；（布料、衣物等）打成细褶的，缩褶的"
+  ],
+  "lemma": "gather"
+ },
+ "march": {
+  "phone": "mɑːtʃ",
+  "senses": [
+   "v. 齐步走，行军；快步走",
+   "n. 三月（March）；示威游行"
+  ],
+  "lemma": ""
+ },
+ "calling": {
+  "phone": "ˈkɔːlɪŋ",
+  "senses": [
+   "n. 强烈愿望，使命感；行业，职业",
+   "v. 打电话；叫作"
+  ],
+  "lemma": "call"
+ },
+ "greater": {
+  "phone": "ˈɡreɪtə(r)",
+  "senses": [
+   "adj. 较大的，更大的（great 的比较级）"
+  ],
+  "lemma": "great"
+ },
+ "regulation": {
+  "phone": "ˌreɡjuˈleɪʃn",
+  "senses": [
+   "n. 规章制度，规则；（运用规则条例的）管理，控制",
+   "adj. （使用或穿戴）符合规定的，正规的；<非正式> 公式化的，用俗套话堆砌而成的"
+  ],
+  "lemma": ""
+ },
+ "expansion": {
+  "phone": "ɪkˈspænʃn; ɪkˈspænʃən",
+  "senses": [
+   "n. 扩大，扩张；扩充，展开"
+  ],
+  "lemma": ""
+ },
+ "met": {
+  "phone": "met",
+  "senses": [
+   "v. 遇见（meet 的过去式和过去分词）",
+   "n. （瑞典）梅特"
+  ],
+  "lemma": "meet"
+ },
+ "broadcasting": {
+  "phone": "ˈbrɔːdkɑːstɪŋ",
+  "senses": [
+   "n. 广播，播放；广播业",
+   "v. 广播，播放；传播（broadcast 的 ing 形式）"
+  ],
+  "lemma": "broadcast"
+ },
+ "house": {
+  "phone": "haʊs; haʊz",
+  "senses": [
+   "n. 房子，住宅；一家人，同住一幢房子的人们",
+   "v. 让……居住，给……提供住房；给……提供场地，收藏存放"
+  ],
+  "lemma": ""
+ },
+ "before": {
+  "phone": "bɪˈfɔː(r)",
+  "senses": [
+   "prep. （时间上）在……之前，早于；在（某个钟点）之前",
+   "conj. 在……以前；到……为止"
+  ],
+  "lemma": ""
+ },
+ "street": {
+  "phone": "striːt",
+  "senses": [
+   "n. 街道，街；马路，车行道"
+  ],
+  "lemma": ""
+ },
+ "reading": {
+  "phone": "ˈriːdɪŋ",
+  "senses": [
+   "n. 阅读，宣读；读物，阅读材料",
+   "v. 阅读，读懂；朗读"
+  ],
+  "lemma": "read"
+ },
+ "stop": {
+  "phone": "stɒp",
+  "senses": [
+   "v. （使）停止，结束；（使）中断",
+   "n. 停止，终止；车站"
+  ],
+  "lemma": ""
+ },
+ "stops": {
+  "phone": "stɒps",
+  "senses": [
+   "v. stop 的第三人称单数现在时：停止，中止，阻止",
+   "n. stop 的复数：停靠站，站点，停留地点；停止，中止，停顿"
+  ],
+  "lemma": "stop"
+ },
+ "off": {
+  "phone": "ɒf",
+  "senses": [
+   "adv. 离开（某处），（在时间或空间上）距，离；从……移开，从……脱离",
+   "prep. 从……离开，向下；靠近，离……不远"
+  ],
+  "lemma": ""
+ },
+ "big": {
+  "phone": "bɪɡ",
+  "senses": [
+   "adj. （尺寸、数量、规模或年龄）大的；重大的，严重的",
+   "adv. 大大，给人印象深地；夸口地"
+  ],
+  "lemma": ""
+ },
+ "being": {
+  "phone": "ˈbiːɪŋ",
+  "senses": [
+   "n. 生物；存在",
+   "v. 因为，由于（用于非限定分句）"
+  ],
+  "lemma": "be"
+ },
+ "outside": {
+  "phone": "ˌaʊtˈsaɪd; ˈaʊtsaɪd",
+  "senses": [
+   "n. 外表，外部（the outside）；（建筑物、车辆等的）周围，外围（the outside）",
+   "prep. 在……的外面，在户外；超出……的范围（或界限）"
+  ],
+  "lemma": ""
+ },
+ "headquarters": {
+  "phone": "ˌhedˈkwɔːtəz; ˈhedˌkwɔːtəz",
+  "senses": [
+   "n. 总部，总公司；司令部，指挥部"
+  ],
+  "lemma": ""
+ },
+ "giant": {
+  "phone": "ˈdʒaɪənt",
+  "senses": [
+   "n. （传说中的）巨人；高大健壮的人",
+   "adj. 巨大的，伟大的"
+  ],
+  "lemma": ""
+ },
+ "heads": {
+  "phone": "hedz",
+  "senses": [
+   "adj. 正面朝上的",
+   "n. （英）黑兹"
+  ],
+  "lemma": "head"
  }
 }

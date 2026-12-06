@@ -1,0 +1,296 @@
+{
+ "title": "数百人走到唐宁街：伦敦反 AI 游行要求给算法立规矩",
+ "date": "2026-12-06",
+ "topic": "科技与社会 Technology & Society",
+ "source": "Evening Standard · 2026-12-05",
+ "keywords": [
+  "protesters",
+  "demonstration",
+  "gathered",
+  "regulation",
+  "expansion",
+  "placards",
+  "commencing",
+  "scale"
+ ],
+ "phrases": [
+  {
+   "t": "as part of",
+   "phone": "",
+   "senses": [
+    "作为……的一部分（as part of sth 表示「属于某个更大活动的一环」，不是「一部分地区」）"
+   ]
+  },
+  {
+   "t": "calling for",
+   "phone": "",
+   "senses": [
+    "呼吁、要求（call for sth 公开要求某事；游行标语里最常用的动词短语）"
+   ]
+  },
+  {
+   "t": "as well as",
+   "phone": "",
+   "senses": [
+    "以及、还有（相当于 and，但重心在前一项；后面接名词）"
+   ]
+  }
+ ],
+ "glosses": {
+  "ai": {
+   "phone": "ˌeɪ ˈaɪ",
+   "senses": [
+    "abbr. 人工智能（artificial intelligence 的缩写）"
+   ],
+   "lemma": ""
+  },
+  "anti-ai": {
+   "phone": "ˌænti ˌeɪ ˈaɪ",
+   "senses": [
+    "adj. 反人工智能的（anti- 前缀「反」+ AI，构词同 anti-war 反战）"
+   ],
+   "lemma": ""
+  },
+  "bbc": {
+   "phone": "ˌbiː biː ˈsiː",
+   "senses": [
+    "abbr. 英国广播公司（British Broadcasting Corporation，总部在伦敦波特兰广场）"
+   ],
+   "lemma": ""
+  },
+  "uk": {
+   "phone": "ˌjuː ˈkeɪ",
+   "senses": [
+    "abbr. 英国（United Kingdom 的缩写；Pull The Plug UK 即该组织在英国的分支）"
+   ],
+   "lemma": ""
+  },
+  "london": {
+   "phone": "ˈlʌndən",
+   "senses": [
+    "n. 伦敦（英国首都）"
+   ],
+   "lemma": ""
+  },
+  "portland": {
+   "phone": "ˈpɔːtlənd",
+   "senses": [
+    "n. 波特兰（Portland Place 是 BBC 广播大厦所在的那条街，在伦敦市中心）"
+   ],
+   "lemma": ""
+  },
+  "downing": {
+   "phone": "ˈdaʊnɪŋ",
+   "senses": [
+    "n. 唐宁（Downing Street 唐宁街，英国首相与财政大臣官邸所在地，常代指英国政府）"
+   ],
+   "lemma": ""
+  },
+  "elon": {
+   "phone": "ˈiːlɒn",
+   "senses": [
+    "n. 埃隆（Elon Musk 的名，特斯拉与 X 的老板）"
+   ],
+   "lemma": ""
+  },
+  "musk": {
+   "phone": "mʌsk",
+   "senses": [
+    "n. 马斯克（Elon Musk 的姓，常被当作 AI 与数据中心扩张的象征人物）"
+   ],
+   "lemma": ""
+  },
+  "mark": {
+   "phone": "mɑːk",
+   "senses": [
+    "n. 马克（Mark Zuckerberg 的名，Meta 创始人）"
+   ],
+   "lemma": ""
+  },
+  "zuckerberg": {
+   "phone": "ˈzʊkəbɜːɡ",
+   "senses": [
+    "n. 扎克伯格（Meta／Facebook 创始人）"
+   ],
+   "lemma": ""
+  },
+  "extinction": {
+   "phone": "ɪkˈstɪŋkʃn",
+   "senses": [
+    "n. 灭绝（Extinction Rebellion 直译「灭绝叛乱」，英国著名的环保抗议组织）"
+   ],
+   "lemma": ""
+  },
+  "rebellion": {
+   "phone": "rɪˈbeljən",
+   "senses": [
+    "n. 叛乱、反抗（Extinction Rebellion 组织名的后半）"
+   ],
+   "lemma": ""
+  },
+  "pull": {
+   "phone": "pʊl",
+   "senses": [
+    "v. 拉、拔（Pull The Plug 直译「拔掉插头」，是这次游行的主办组织）"
+   ],
+   "lemma": ""
+  },
+  "plug": {
+   "phone": "plʌɡ",
+   "senses": [
+    "n. 插头（pull the plug 字面「拔插头」，引申为「叫停、终止」）"
+   ],
+   "lemma": ""
+  },
+  "machines": {
+   "phone": "məˈʃiːnz",
+   "senses": [
+    "n. 机器（the March Against The Machines 游行名，意为「对抗机器大游行」）"
+   ],
+   "lemma": "machine"
+  },
+  "broadcaster's": {
+   "phone": "ˈbrɔːdkɑːstəz",
+   "senses": [
+    "n. 广播公司的（broadcaster 广播机构 + 所有格 -'s，此处指 BBC）"
+   ],
+   "lemma": ""
+  },
+  "bog": {
+   "phone": "bɒɡ",
+   "senses": [
+    "v. 走开（英式俚语 bog off 滚开；此处写在标语上，语气粗直）"
+   ],
+   "lemma": ""
+  },
+  "tech": {
+   "phone": "tek",
+   "senses": [
+    "n. 科技（Big Tech 大型科技公司，指谷歌、Meta 这类巨头）"
+   ],
+   "lemma": ""
+  },
+  "placards": {
+   "phone": "ˈplækɑːdz",
+   "senses": [
+    "n. 标语牌（placard 的复数，游行时手举的硬纸板或木牌）"
+   ],
+   "lemma": "placard"
+  },
+  "midday": {
+   "phone": "ˌmɪdˈdeɪ",
+   "senses": [
+    "n. 正午（at midday 中午十二点；比 noon 更口语）"
+   ],
+   "lemma": ""
+  },
+  "commencing": {
+   "phone": "kəˈmensɪŋ",
+   "senses": [
+    "v. 开始（commence 的现在分词，比 start 正式；before commencing 开始之前）"
+   ],
+   "lemma": "commence"
+  },
+  "scale": {
+   "phone": "skeɪl",
+   "senses": [
+    "n. 缩减（a scale back of sth 把某事缩减；动词 scale back 削减规模）"
+   ],
+   "lemma": ""
+  },
+  "centre": {
+   "phone": "ˈsentə",
+   "senses": [
+    "n. 中心（data centre 数据中心；英式拼写，美式写作 center）"
+   ],
+   "lemma": ""
+  },
+  "demonstration": {
+   "phone": "ˌdemənˈstreɪʃn",
+   "senses": [
+    "n. 示威游行（注意不是「演示」；hold a demonstration 举行示威）"
+   ],
+   "lemma": ""
+  },
+  "protesters": {
+   "phone": "prəˈtestəz",
+   "senses": [
+    "n. 抗议者、示威者（protester 的复数；注意重音在第二音节，作名词时 test 不重读）"
+   ],
+   "lemma": "protester"
+  }
+ },
+ "sentences": [
+  {
+   "en": "Hundreds of protesters have marched through London as part of an anti-AI demonstration on Saturday.",
+   "zh": "周六，数百名抗议者走上伦敦街头，参加一场反人工智能的示威游行。",
+   "grammar": "<b>主干</b>：Hundreds of protesters（主语）+ have marched（谓语）+ through London（状语）。<br><b>hundreds of</b>：表示「数以百计的」，是模糊的约数说法，说明规模而不给精确人数；主语中心词是 protesters，所以谓语用复数 have。<br><b>have marched</b>：<b>现在完成时</b>，新闻里常用来报「刚刚发生、结果还在眼前」的事，配合 on Saturday 表示这个周六已经完成、现场还在。<br><b>as part of</b>：介词短语作状语，交代这场游行不是一个孤立事件，而是更大一轮抗议的一环。<br><b>on Saturday</b>：时间状语放在句末，是英语新闻顺手的写法；注意英语用 on 接具体某一天。",
+   "parse": [
+    {"t": "Hundreds of protesters ", "r": "s", "g": 0},
+    {"t": "have marched ", "r": "v", "g": 1},
+    {"t": "through London ", "r": "m", "g": 2},
+    {"t": "as part of ", "r": "m", "g": 3},
+    {"t": "an anti-AI demonstration ", "r": "m", "g": 3},
+    {"t": "on Saturday.", "r": "m", "g": 4}
+   ]
+  },
+  {
+   "en": "Campaign groups including Extinction Rebellion and Pull The Plug UK gathered for the “March Against The Machines”, calling for greater AI regulation and a scale back of data centre expansion.",
+   "zh": "包括「灭绝叛乱」和「拔掉插头 UK」在内的多个运动团体，为这场名为「对抗机器大游行」的活动聚到一起，要求对 AI 加强监管、缩减数据中心的扩张。",
+   "grammar": "<b>主干</b>：Campaign groups（主语）+ gathered（谓语）+ for the “March Against The Machines”（状语，说明为什么聚集）。<br><b>including…</b>：<b>现在分词短语作后置定语</b>，等于 which include…，举例说明是哪些团体；Extinction Rebellion 与 Pull The Plug UK 是并列宾语，连词 and 单独成块。<br><b>calling for…</b>：<b>现在分词短语作伴随状语</b>，逻辑主语就是前面的 groups，一边聚集一边喊口号；call for sth 是「公开要求」。<br><b>greater AI regulation and a scale back of…</b>：两个并列宾语，中间用 and 连接（and 单独成块）；a scale back of 是「把……缩减」，scale 在这里是名词。<br><b>gathered</b>：用<b>一般过去时</b>，把已经发生的动作当作完整事件来叙述，这是新闻报道叙述主体的常用时态。",
+   "parse": [
+    {"t": "Campaign groups ", "r": "s", "g": 0},
+    {"t": "including ", "r": "m", "g": 1},
+    {"t": "Extinction Rebellion ", "r": "m", "g": 1},
+    {"t": "and ", "r": "cc", "g": 1},
+    {"t": "Pull The Plug UK ", "r": "m", "g": 1},
+    {"t": "gathered ", "r": "v", "g": 2},
+    {"t": "for ", "r": "m", "g": 3},
+    {"t": "the “March Against The Machines”, ", "r": "m", "g": 3},
+    {"t": "calling for ", "r": "m", "g": 4},
+    {"t": "greater AI regulation ", "r": "m", "g": 4},
+    {"t": "and ", "r": "cc", "g": 4},
+    {"t": "a scale back ", "r": "m", "g": 5},
+    {"t": "of data centre expansion.", "r": "m", "g": 5}
+   ]
+  },
+  {
+   "en": "The protesters met at BBC Broadcasting House in Portland Place at midday, before commencing a march to Downing Street.",
+   "zh": "抗议者中午在波特兰广场的 BBC 广播大厦集合，随后开始向唐宁街行进。",
+   "grammar": "<b>主干</b>：The protesters（主语）+ met（谓语）+ at BBC Broadcasting House（状语）。<br><b>三个介词短语层层收窄</b>：at BBC Broadcasting House 说地点，in Portland Place 说这条街，at midday 说时间；英语习惯由大到小、由地点到时间依次排开。<br><b>before commencing…</b>：before 接<b>动名词</b>，表示「在……之前」；因为主句主语就是动作的执行者，所以用 v-ing 而不是从句（before they commenced）。<br><b>a march to Downing Street</b>：a march 是 commencing 的宾语，to Downing Street 说明游行终点——唐宁街是首相官邸所在，选这个终点本身就是一种施压。<br><b>met</b>：一般过去时，与 gathered 一样按事件叙述。",
+   "parse": [
+    {"t": "The protesters ", "r": "s", "g": 0},
+    {"t": "met ", "r": "v", "g": 1},
+    {"t": "at ", "r": "m", "g": 2},
+    {"t": "BBC Broadcasting House ", "r": "m", "g": 2},
+    {"t": "in Portland Place ", "r": "m", "g": 3},
+    {"t": "at midday, ", "r": "m", "g": 4},
+    {"t": "before ", "r": "m", "g": 5},
+    {"t": "commencing ", "r": "m", "g": 5},
+    {"t": "a march ", "r": "m", "g": 6},
+    {"t": "to Downing Street.", "r": "m", "g": 6}
+   ]
+  },
+  {
+   "en": "Placards reading “Stop AI before it stops us” and “Bog off Big Tech” were seen being held outside the broadcaster’s headquarters, as well as giant heads of Elon Musk and Mark Zuckerberg.",
+   "zh": "有人看到，抗议者在这家广播公司总部外举着两块标语牌，一块写「在 AI 叫停我们之前，先叫停 AI」，一块写「大科技滚开」；此外还有马斯克与扎克伯格的巨型头像。",
+   "grammar": "<b>主干</b>：Placards（主语）+ were seen（谓语，被动）+ being held（主语补足语）。<br><b>were seen being held</b>：<b>被动语态套被动</b>——see sb doing sth 变成被动后成了 sb is seen doing sth，这里 doing 又被改成被动的 being held，因为牌子是「被举着」的；翻译时不必逐字对应，说「有人看到……举着」即可。<br><b>reading…</b>：<b>现在分词作后置定语</b>，修饰 Placards，等于 which read…，牌子上的「写着」英语用 read。<br><b>两个引号标语并列</b>：and 单独成块；Stop AI before it stops us 里 before 引导<b>时间状语从句</b>，it stops us 用<b>一般现在时</b>表将来。<br><b>as well as</b>：相当于 and，但重心在前面的标语牌，后面 giant heads of… 是补充信息。<br><b>giant heads of Elon Musk and Mark Zuckerberg</b>：两个并列的所有者，and 单独成块；游行队伍举巨头人偶，是这场抗议最有画面感的一幕。",
+   "parse": [
+    {"t": "Placards ", "r": "s", "g": 0},
+    {"t": "reading ", "r": "m", "g": 1},
+    {"t": "“Stop AI before it stops us” ", "r": "m", "g": 1},
+    {"t": "and ", "r": "cc", "g": 2},
+    {"t": "“Bog off Big Tech” ", "r": "m", "g": 2},
+    {"t": "were seen ", "r": "v", "g": 3},
+    {"t": "being held ", "r": "v", "g": 3},
+    {"t": "outside ", "r": "m", "g": 4},
+    {"t": "the broadcaster’s headquarters, ", "r": "m", "g": 4},
+    {"t": "as well as ", "r": "m", "g": 5},
+    {"t": "giant heads ", "r": "m", "g": 5},
+    {"t": "of Elon Musk ", "r": "m", "g": 6},
+    {"t": "and ", "r": "cc", "g": 6},
+    {"t": "Mark Zuckerberg.", "r": "m", "g": 6}
+   ]
+  }
+ ]
+}
