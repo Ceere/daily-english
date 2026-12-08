@@ -1,5 +1,60 @@
 [
   {
+    "word": "headquarters",
+    "phone": "ˌhedˈkwɔːtəz; ˈhedˌkwɔːtəz",
+    "senses": [
+      "n. 总部，总公司；司令部，指挥部"
+    ],
+    "lesson_date": "2026-12-06",
+    "created_at": "2026-12-06T21:52:11.914312+08:00"
+  },
+  {
+    "word": "placards",
+    "phone": "ˈplækɑːdz",
+    "senses": [
+      "n. 标语牌（placard 的复数，游行时手举的硬纸板或木牌）"
+    ],
+    "lesson_date": "2026-12-06",
+    "created_at": "2026-12-06T21:51:40.948514+08:00"
+  },
+  {
+    "word": "regulation",
+    "phone": "ˌreɡjuˈleɪʃn",
+    "senses": [
+      "n. 规章制度，规则；（运用规则条例的）管理，控制",
+      "adj. （使用或穿戴）符合规定的，正规的；<非正式> 公式化的，用俗套话堆砌而成的"
+    ],
+    "lesson_date": "2026-12-06",
+    "created_at": "2026-12-06T21:36:35.51757+08:00"
+  },
+  {
+    "word": "rebellion",
+    "phone": "rɪˈbeljən",
+    "senses": [
+      "n. 叛乱、反抗（Extinction Rebellion 组织名的后半）"
+    ],
+    "lesson_date": "2026-12-06",
+    "created_at": "2026-12-06T21:32:45.428565+08:00"
+  },
+  {
+    "word": "demonstration",
+    "phone": "ˌdemənˈstreɪʃn",
+    "senses": [
+      "n. 示威游行（注意不是「演示」；hold a demonstration 举行示威）"
+    ],
+    "lesson_date": "2026-12-06",
+    "created_at": "2026-12-06T21:32:11.826858+08:00"
+  },
+  {
+    "word": "protesters",
+    "phone": "prəˈtestəz",
+    "senses": [
+      "n. 抗议者、示威者（protester 的复数；注意重音在第二音节，作名词时 test 不重读）"
+    ],
+    "lesson_date": "2026-12-06",
+    "created_at": "2026-12-06T21:31:59.033456+08:00"
+  },
+  {
     "word": "drones",
     "phone": "drəʊnz",
     "senses": [

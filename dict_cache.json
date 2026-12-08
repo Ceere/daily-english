@@ -4320,5 +4320,263 @@
    "n. （英）黑兹"
   ],
   "lemma": "head"
+ },
+ "many": {
+  "phone": "ˈmeni",
+  "senses": [
+   "det. 许多；（与单数名词及动词连用）许多，大量",
+   "pron. 许多；许多人"
+  ],
+  "lemma": ""
+ },
+ "schools": {
+  "phone": "skuːlz",
+  "senses": [
+   "n. （中、小）学校；学派，流派",
+   "v. 送……上学，使受教育；训练，使学会"
+  ],
+  "lemma": ""
+ },
+ "university": {
+  "phone": "ˌjuːnɪˈvɜːsəti",
+  "senses": [
+   "n. 大学，综合性大学；大学校舍"
+  ],
+  "lemma": ""
+ },
+ "canceled": {
+  "phone": "ˈkænsld",
+  "senses": [
+   "v. 取消；宣布作废",
+   "adj. 已取消的，已撤销的，已注销的"
+  ],
+  "lemma": "cancel"
+ },
+ "classes": {
+  "phone": "ˈklɑːsɪz",
+  "senses": [
+   "n. 课程；班，班级",
+   "vt. 将……分类，把……归类（class 的第三人称单数）"
+  ],
+  "lemma": "classis"
+ },
+ "icy": {
+  "phone": "ˈaɪsi",
+  "senses": [
+   "adj. 冰冷的；结冰的"
+  ],
+  "lemma": ""
+ },
+ "weekend": {
+  "phone": "ˌwiːkˈend",
+  "senses": [
+   "n. 周末；周末旅行，周末度假",
+   "adj. 周末的"
+  ],
+  "lemma": ""
+ },
+ "caused": {
+  "phone": "kɔːzd",
+  "senses": [
+   "v. 引起；导致",
+   "adj. 由……引起的；由……造成的（常与 by 连用）"
+  ],
+  "lemma": "cause"
+ },
+ "traffic": {
+  "phone": "ˈtræfɪk",
+  "senses": [
+   "n. 路上行驶的车辆，交通；（沿固定路线的）航行，行驶，飞行",
+   "v. （非法）进行……交易，做……买卖；在……通行"
+  ],
+  "lemma": ""
+ },
+ "accidents": {
+  "phone": "ˈæksɪdənts",
+  "senses": [
+   "n. [安全]事故（accident 的复数）；[安全]意外事故"
+  ],
+  "lemma": "accident"
+ },
+ "filled": {
+  "phone": "fɪld",
+  "senses": [
+   "adj. 充满的",
+   "v. （使）充满；堵塞，填补（洞、孔）"
+  ],
+  "lemma": "fill"
+ },
+ "rooms": {
+  "phone": "rʊmz; ruːmz",
+  "senses": [
+   "n. 房间（room 的复数）；客房，出租的住房",
+   "v. （room 的第三人称单数）合住，同住"
+  ],
+  "lemma": "room"
+ },
+ "country": {
+  "phone": "ˈkʌntri",
+  "senses": [
+   "n. 国，国家；全国人民，全体国民（the country）",
+   "adj. 乡下的，农村的；乡村音乐的"
+  ],
+  "lemma": ""
+ },
+ "cold": {
+  "phone": "kəʊld",
+  "senses": [
+   "adj. 冷的，凉的；冷淡的，冷漠的",
+   "n. 感冒，伤风；寒冷，低温"
+  ],
+  "lemma": ""
+ },
+ "froze": {
+  "phone": "frəʊz",
+  "senses": [
+   "v. freeze 的过去式：结冰，冻结，凝固，冻住；冻僵，感到极冷"
+  ],
+  "lemma": "freeze"
+ },
+ "lake": {
+  "phone": "leɪk",
+  "senses": [
+   "n. 湖，湖泊；大量的液体",
+   "v. （使）血球溶解"
+  ],
+  "lemma": ""
+ },
+ "brought": {
+  "phone": "brɔːt",
+  "senses": [
+   "v. 带来（bring 的过去分词）"
+  ],
+  "lemma": "bring"
+ },
+ "hills": {
+  "phone": "hɪlz",
+  "senses": [
+   "n. [地理]丘陵（hill 的复数形式）"
+  ],
+  "lemma": "hill"
+ },
+ "around": {
+  "phone": "əˈraʊnd",
+  "senses": [
+   "adv. 围绕，环绕；大约",
+   "prep. 围绕，环绕；到处，向各处"
+  ],
+  "lemma": ""
+ },
+ "mount": {
+  "phone": "maʊnt",
+  "senses": [
+   "v. 组织，开展；爬上，登上",
+   "n. 山，山峰；坐骑，马"
+  ],
+  "lemma": ""
+ },
+ "foothills": {
+  "phone": "ˈfʊtˌhɪlz",
+  "senses": [
+   "n. 山麓丘陵（常用复数，指山脉山脚一带的低矮丘陵）"
+  ],
+  "lemma": "foothill"
+ },
+ "drivers": {
+  "phone": "ˈdraɪvəz",
+  "senses": [
+   "n. 司机，驾驶员；驱动程序（driver 的复数）"
+  ],
+  "lemma": "driver"
+ },
+ "connecting": {
+  "phone": "kəˈnektɪŋ",
+  "senses": [
+   "adj. 连接的，起连接作用的",
+   "v. （使）连接；（使）相通"
+  ],
+  "lemma": "connect"
+ },
+ "several": {
+  "phone": "ˈsevrəl",
+  "senses": [
+   "adj. 不同的，各自的；<法律>单独，各个",
+   "pron. 几个，数个"
+  ],
+  "lemma": ""
+ },
+ "areas": {
+  "phone": "ˈeəriəz",
+  "senses": [
+   "n. 区域，领域；面积（area 的复数）"
+  ],
+  "lemma": "area"
+ },
+ "north": {
+  "phone": "nɔːθ",
+  "senses": [
+   "n. 北，北方；北部（地区）",
+   "adj. 北方的，朝北的；（风）北方吹来的"
+  ],
+  "lemma": ""
+ },
+ "croatia's": {
+  "phone": "",
+  "senses": [
+   "n. 克罗地亚人（Croatian 的复数）"
+  ],
+  "lemma": ""
+ },
+ "authorities": {
+  "phone": "ɔːˈθɒrətiz",
+  "senses": [
+   "n. 当局，官方；官方机构，主管部门"
+  ],
+  "lemma": "authority"
+ },
+ "poured": {
+  "phone": "",
+  "senses": [
+   "v. pour 的过去式和过去分词。倾倒，倒出，斟（饮料）：将液体或松散物质从容器中倒出"
+  ],
+  "lemma": "pour"
+ },
+ "tons": {
+  "phone": "tʌnz",
+  "senses": [
+   "n. 吨（ton 的复数形式）；<非正式> 大量，许多",
+   "adv. <非正式>（用于比较级前加强语气）非常，……得多"
+  ],
+  "lemma": "ton"
+ },
+ "salt": {
+  "phone": "sɔːlt; sɒlt",
+  "senses": [
+   "n. 盐，食盐（=common salt）；（化学）盐",
+   "v. 给（食物）加盐调味；用盐腌制（食物）（=salt down）"
+  ],
+  "lemma": ""
+ },
+ "sand": {
+  "phone": "sænd",
+  "senses": [
+   "n. 沙，沙子；沙堆，沙地",
+   "v. （用砂纸或打磨机）磨光；撒沙于，铺沙于"
+  ],
+  "lemma": ""
+ },
+ "streets": {
+  "phone": "striːts",
+  "senses": [
+   "n. 街道（street 的复数）"
+  ],
+  "lemma": "street"
+ },
+ "prevent": {
+  "phone": "prɪˈvent",
+  "senses": [
+   "v. 阻止，阻碍；防止，预防"
+  ],
+  "lemma": ""
  }
 }

@@ -132,8 +132,19 @@ python scripts/build_all.py
 
 <!-- WORDS:BEGIN -->
 
-共 **76** 个词，按课程日期倒序。这一节由 `scripts/export_words.py` 自动生成，不需要手动维护。
+共 **82** 个词，按课程日期倒序。这一节由 `scripts/export_words.py` 自动生成，不需要手动维护。
 
+
+**2026-12-06**（6 词）
+
+| 词 | 音标 | 释义 |
+|---|---|---|
+| headquarters | /ˌhedˈkwɔːtəz; ˈhedˌkwɔːtəz/ | 总部，总公司 |
+| placards | /ˈplækɑːdz/ | 标语牌（placard 的复数，游行时手举的硬纸板或木牌） |
+| regulation | /ˌreɡjuˈleɪʃn/ | 规章制度，规则 |
+| rebellion | /rɪˈbeljən/ | 叛乱、反抗（Extinction Rebellion 组织名的后半） |
+| demonstration | /ˌdemənˈstreɪʃn/ | 示威游行 |
+| protesters | /prəˈtestəz/ | 抗议者、示威者 |
 
 **2026-12-02**（7 词）
 
