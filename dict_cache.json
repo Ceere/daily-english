@@ -4578,5 +4578,257 @@
    "v. 阻止，阻碍；防止，预防"
   ],
   "lemma": ""
+ },
+ "government": {
+  "phone": "ˈɡʌvənmənt",
+  "senses": [
+   "n. 政府，内阁；政体，国家体制"
+  ],
+  "lemma": ""
+ },
+ "power": {
+  "phone": "ˈpaʊə(r)",
+  "senses": [
+   "n. 控制力，操控力；政权，统治",
+   "v. 驱动，推动（机器或车辆）；（使）迅猛移动，快速前进"
+  ],
+  "lemma": ""
+ },
+ "german": {
+  "phone": "ˈdʒɜːmən",
+  "senses": [
+   "adj. 德国的；德语的，德国人的",
+   "n. 德语；德国人"
+  ],
+  "lemma": ""
+ },
+ "era": {
+  "phone": "ˈɪərə",
+  "senses": [
+   "n. 时代，年代，纪元",
+   "【名】 （Era）（意、芬、印）埃拉（人名）"
+  ],
+  "lemma": ""
+ },
+ "sending": {
+  "phone": "ˈsendɪŋ",
+  "senses": [
+   "v. （send 的现在分词）发送，邮寄，传达；派遣，打发，安排……去",
+   "n. 发送，寄送；神降，天罚"
+  ],
+  "lemma": "send"
+ },
+ "country's": {
+  "phone": "",
+  "senses": [
+   "n. 国别的"
+  ],
+  "lemma": ""
+ },
+ "immigrant": {
+  "phone": "ˈɪmɪɡrənt; ˈɪməɡrənt",
+  "senses": [
+   "n. （外来）移民，侨民",
+   "adj. 移民的，迁入的"
+  ],
+  "lemma": ""
+ },
+ "communities": {
+  "phone": "kəˈmjuːnətiz",
+  "senses": [
+   "n. 社区；团体，群体"
+  ],
+  "lemma": "community"
+ },
+ "showing": {
+  "phone": "ˈʃəʊɪŋ",
+  "senses": [
+   "n. 放映，放映场次；表演",
+   "v. 展示，显示（show 的现在分词和动名词形式）"
+  ],
+  "lemma": "show"
+ },
+ "cracks": {
+  "phone": "kræks",
+  "senses": [
+   "n. 裂缝，裂纹；龟裂（crack 的复数形式）",
+   "v. 使破裂；裂开"
+  ],
+  "lemma": "crack"
+ },
+ "political": {
+  "phone": "pəˈlɪtɪkl",
+  "senses": [
+   "adj. 政治（上）的，政府的；政党的，党派的"
+  ],
+  "lemma": ""
+ },
+ "kept": {
+  "phone": "kept",
+  "senses": [
+   "v. （使）保持，处于；继续，重复（做某事）"
+  ],
+  "lemma": "keep"
+ },
+ "such": {
+  "phone": "sʌtʃ",
+  "senses": [
+   "det. 如此的，这等的；如此（……以致）",
+   "pron. 这种人（或事物），这类的；（上文提到的）那样的情况，那件事"
+  ],
+  "lemma": ""
+ },
+ "parties": {
+  "phone": "ˈpɑːtiz",
+  "senses": [
+   "n. 聚会，派对；党派，政党",
+   "v. 参加聚会玩乐，尽情欢乐（party 的第三人称单数）"
+  ],
+  "lemma": "party"
+ },
+ "than": {
+  "phone": "ðæn; ðən",
+  "senses": [
+   "conj. （用以引出比较的第二部分）比；（比较数量、距离等）多于",
+   "prep. （用以引出比较的第二部分）比；（比较数量、距离等）多于"
+  ],
+  "lemma": ""
+ },
+ "ulrich": {
+  "phone": "",
+  "senses": [
+   "n. 乌利希期刊指南"
+  ],
+  "lemma": ""
+ },
+ "who": {
+  "phone": "huː",
+  "senses": [
+   "pron. 谁，什么人（用于疑问句）；……的人（引导定语从句）"
+  ],
+  "lemma": ""
+ },
+ "ran": {
+  "phone": "ræn",
+  "senses": [
+   "v. 跑（run 的过去式）",
+   "n. 兰（柬埔寨）"
+  ],
+  "lemma": "run"
+ },
+ "representing": {
+  "phone": "ˌreprɪˈzentɪŋ",
+  "senses": [
+   "v. 代表；为……代言（辩护）"
+  ],
+  "lemma": "represent"
+ },
+ "alternative": {
+  "phone": "ɔːlˈtɜːnətɪv",
+  "senses": [
+   "n. 可供选择的事物，替代物",
+   "adj. 可替代的，备选的；非传统的，另类的"
+  ],
+  "lemma": ""
+ },
+ "germany": {
+  "phone": "ˈdʒɜːməni",
+  "senses": [
+   "n. 德国"
+  ],
+  "lemma": ""
+ },
+ "party": {
+  "phone": "ˈpɑːti",
+  "senses": [
+   "n. 聚会，派对；政党，党派",
+   "v. <非正式> 尽情欢乐，欢宴"
+  ],
+  "lemma": ""
+ },
+ "win": {
+  "phone": "wɪn",
+  "senses": [
+   "v. （在战斗、比赛、游戏等中）赢，获胜；赢得（奖品等）",
+   "n. （在比赛、竞赛等中的）胜利"
+  ],
+  "lemma": ""
+ },
+ "round": {
+  "phone": "raʊnd",
+  "senses": [
+   "adj. 圆形的，球形的；弧形的",
+   "adv. 旋转，环绕；周长"
+  ],
+  "lemma": ""
+ },
+ "voting": {
+  "phone": "ˈvəʊtɪŋ",
+  "senses": [
+   "n. 投票，选举，表决",
+   "v. 投票，选举，表决（vote 的现在分词/动名词）"
+  ],
+  "lemma": "vote"
+ },
+ "victory": {
+  "phone": "ˈvɪktəri",
+  "senses": [
+   "n. 胜利，成功，获胜",
+   "【名】 （Victory）（西）维多利，（英）维克托里（人名）"
+  ],
+  "lemma": ""
+ },
+ "came": {
+  "phone": "keɪm",
+  "senses": [
+   "v. come 的过去式",
+   "n. （连接彩色玻璃窗或铅条玻璃窗玻璃片的）有槽铅条"
+  ],
+  "lemma": "come"
+ },
+ "least": {
+  "phone": "liːst",
+  "senses": [
+   "adj. 一点儿；最少的（little 的最高级）",
+   "adv. 最低程度地；最少，至少"
+  ],
+  "lemma": "little"
+ },
+ "members": {
+  "phone": "ˈmembəz",
+  "senses": [
+   "n. （社团、政党等组织的）成员，会员；（某群体或类别中的）一分子（可指人、动物、植物或事物）"
+  ],
+  "lemma": "member"
+ },
+ "aren't": {
+  "phone": "ɑːnt",
+  "senses": [
+   "abbr. are not 的缩略形式，表示“不是”"
+  ],
+  "lemma": ""
+ },
+ "backed": {
+  "phone": "bækt",
+  "senses": [
+   "adj. 有背的，有靠背的；（常构成复合词）具有某种背部或背面的",
+   "v. 支持，资助（back 的过去式和过去分词）；证实（back up 的过去式和过去分词）"
+  ],
+  "lemma": "back"
+ },
+ "him": {
+  "phone": "hɪm; ɪm",
+  "senses": [
+   "pron. 他（宾格）；它（指雄性动物）"
+  ],
+  "lemma": ""
+ },
+ "secret": {
+  "phone": "ˈsiːkrət",
+  "senses": [
+   "adj. 秘密的，保密的；（感情、担心、行动）不公开的，暗自的",
+   "n. 秘密，内情；神秘，奥秘"
+  ],
+  "lemma": ""
  }
 }

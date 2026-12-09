@@ -1,0 +1,405 @@
+{
+ "title": "八十年的防线破了：德国极右翼 AfD 首次在州一级掌权",
+ "date": "2026-12-09",
+ "topic": "政治与政策 Politics & Policy",
+ "source": "AP · 2026-12-08",
+ "keywords": [
+  "far-right",
+  "tremors",
+  "fringes",
+  "establishment",
+  "legislature",
+  "eked",
+  "ballot"
+ ],
+ "phrases": [
+  {
+   "t": "took power",
+   "phone": "",
+   "senses": [
+    "上台执政、掌权（power 在这里是「政权」，不是「力量」）"
+   ],
+   "audio": {
+    "us": "audio/2026-12-09/298c3b385f54.mp3",
+    "uk": "audio/2026-12-09/c3185a00fe98.mp3"
+   }
+  },
+  {
+   "t": "for the first time",
+   "phone": "",
+   "senses": [
+    "首次、第一次（常与 since 连用：for the first time since… 自……以来第一次）"
+   ],
+   "audio": {
+    "us": "audio/2026-12-09/1242d887cfab.mp3",
+    "uk": "audio/2026-12-09/400aca24bd75.mp3"
+   }
+  },
+  {
+   "t": "eked out",
+   "phone": "",
+   "senses": [
+    "勉强取得、险胜（eke out a win 指票数只多一点点地赢下来）"
+   ],
+   "audio": {
+    "us": "audio/2026-12-09/6fa028f2e4b8.mp3",
+    "uk": "audio/2026-12-09/3d228b91a757.mp3"
+   }
+  },
+  {
+   "t": "in a secret ballot",
+   "phone": "",
+   "senses": [
+    "在无记名投票中（ballot 指投票，secret ballot 即不公开投票人身份的投票）"
+   ],
+   "audio": {
+    "us": "audio/2026-12-09/2f3e8ae53db9.mp3",
+    "uk": "audio/2026-12-09/ad6d22f02076.mp3"
+   }
+  },
+  {
+   "t": "on the fringes",
+   "phone": "",
+   "senses": [
+    "处于边缘（fringe 本义是流苏、边饰，引申为「主流之外」）"
+   ],
+   "audio": {
+    "us": "audio/2026-12-09/43831a41e61e.mp3",
+    "uk": "audio/2026-12-09/425c63c5e092.mp3"
+   }
+  }
+ ],
+ "glosses": {
+  "far-right": {
+   "phone": "ˌfɑː ˈraɪt",
+   "senses": [
+    "adj. 极右翼的（政治上主张排外、民族主义的一翼，far 表程度「极」）"
+   ],
+   "lemma": ""
+  },
+  "afd": {
+   "phone": "ˌeɪ ef ˈdiː",
+   "senses": [
+    "n. 德国选择党（Alternative for Germany 的缩写，德国主要极右翼政党）"
+   ],
+   "lemma": ""
+  },
+  "siegmund": {
+   "phone": "ˈziːkmʊnt",
+   "senses": [
+    "n. 西格蒙德（Ulrich Siegmund，AfD 政治人物，2026 年当选萨克森-安哈尔特州州长）"
+   ],
+   "lemma": ""
+  },
+  "saxony-anhalt": {
+   "phone": "ˌsæksəni ˈanhalt",
+   "senses": [
+    "n. 萨克森-安哈尔特（德国东部的州，首府马格德堡，人口约 210 万）"
+   ],
+   "lemma": ""
+  },
+  "nazi": {
+   "phone": "ˈnɑːtsi",
+   "senses": [
+    "adj. 纳粹的（Nazi era 纳粹时代，指 1933–1945 年希特勒统治时期）"
+   ],
+   "lemma": ""
+  },
+  "tremors": {
+   "phone": "ˈtreməz",
+   "senses": [
+    "n. 震动、震荡（原指地震的余震，这里比喻政治冲击波）"
+   ],
+   "lemma": "tremor"
+  },
+  "fringes": {
+   "phone": "ˈfrɪndʒɪz",
+   "senses": [
+    "n. 边缘（on the fringes 处于边缘地带，即进不了主流政治）"
+   ],
+   "lemma": "fringe"
+  },
+  "establishment": {
+   "phone": "ɪˈstæblɪʃmənt",
+   "senses": [
+    "n. 建制派、当权集团（指长期掌握权力的政党与精英圈子）"
+   ],
+   "lemma": ""
+  },
+  "legislature": {
+   "phone": "ˈledʒɪslətʃə",
+   "senses": [
+    "n. 立法机构、州议会（state legislature 即州一级的议会）"
+   ],
+   "lemma": ""
+  },
+  "eked": {
+   "phone": "iːkt",
+   "senses": [
+    "v. 勉强弄到（eke out 的过去式；eke out a win 险胜）"
+   ],
+   "lemma": "eke"
+  },
+  "ballot": {
+   "phone": "ˈbælət",
+   "senses": [
+    "n. 投票、选票（secret ballot 无记名投票）"
+   ],
+   "lemma": ""
+  },
+  "governor": {
+   "phone": "ˈɡʌvənə",
+   "senses": [
+    "n. 州长（德国州一级政府首脑，正式头衔是 Minister-President）"
+   ],
+   "lemma": ""
+  }
+ },
+ "sentences": [
+  {
+   "en": "A far-right government took power in a German state Tuesday for the first time since the Nazi era, sending tremors through the country's immigrant communities and showing cracks in a political establishment that had kept such parties on the fringes for more than 80 years.",
+   "zh": "周二，一个极右翼政府在德国的一个州上台，这是纳粹时代以来的第一次——它在移民群体中引发震动，也暴露出一个把这类政党挡在边缘长达八十多年的政治建制出现了裂缝。",
+   "grammar": "<b>主干</b>：A far-right government（主语）+ took（谓语）+ power（宾语）。<br><b>took power</b>：固定搭配「上台执政」，power 在这里是「政权」而不是「力量」；<b>一般过去时</b>，把刚发生的事当作完整事件报道，是新闻主体句的常用时态。<br><b>in a German state</b>：地点状语，注意是「一个州」而不是联邦层面——这正是这条新闻的分量所在。<br><b>Tuesday / for the first time since the Nazi era</b>：三个状语依次交代时间、次数与历史坐标。since 引导的时间短语与 for the first time 搭配，等于「自纳粹时代以来第一次」。<br><b>sending… and showing…</b>：两个<b>现在分词短语作伴随状语</b>，说明「上台」同时带来的两个后果：一是震动移民群体，二是暴露建制裂缝。分词后面带着自己的宾语（tremors / cracks），所以分词与宾语分开成块；<b>and 是并列连词，单独成块标 cc</b>。<br><b>that had kept such parties on the fringes</b>：that 引导<b>定语从句</b>修饰 establishment，引导词单独成块，从句内部拆成「从谓 had kept + 从宾 such parties + 状 on the fringes」。<br><b>had kept</b>：<b>过去完成时</b>，因为「把这类政党挡在边缘」发生在「掌权」之前，是更早的持续状态；for more than 80 years 说明这个状态持续了多久。",
+   "parse": [
+    {
+     "t": "A far-right government ",
+     "r": "s",
+     "g": 0
+    },
+    {
+     "t": "took ",
+     "r": "v",
+     "g": 1
+    },
+    {
+     "t": "power ",
+     "r": "o",
+     "g": 2
+    },
+    {
+     "t": "in a German state ",
+     "r": "m",
+     "g": 3
+    },
+    {
+     "t": "Tuesday ",
+     "r": "m",
+     "g": 4
+    },
+    {
+     "t": "for the first time ",
+     "r": "m",
+     "g": 5
+    },
+    {
+     "t": "since the Nazi era, ",
+     "r": "m",
+     "g": 6
+    },
+    {
+     "t": "sending ",
+     "r": "m",
+     "g": 7
+    },
+    {
+     "t": "tremors ",
+     "r": "m",
+     "g": 7
+    },
+    {
+     "t": "through the country's immigrant communities ",
+     "r": "m",
+     "g": 8
+    },
+    {
+     "t": "and ",
+     "r": "cc",
+     "g": 9
+    },
+    {
+     "t": "showing ",
+     "r": "m",
+     "g": 9
+    },
+    {
+     "t": "cracks ",
+     "r": "m",
+     "g": 9
+    },
+    {
+     "t": "in a political establishment ",
+     "r": "m",
+     "g": 10
+    },
+    {
+     "t": "that ",
+     "r": "c",
+     "g": 11
+    },
+    {
+     "t": "had kept ",
+     "r": "cv",
+     "g": 12
+    },
+    {
+     "t": "such parties ",
+     "r": "co",
+     "g": 13
+    },
+    {
+     "t": "on the fringes ",
+     "r": "m",
+     "g": 14
+    },
+    {
+     "t": "for more than 80 years.",
+     "r": "m",
+     "g": 15
+    }
+   ],
+   "audio": {
+    "us": "audio/2026-12-09/aaa1a8772ab0.mp3"
+   }
+  },
+  {
+   "en": "Ulrich Siegmund, who ran for governor of Saxony-Anhalt representing the Alternative for Germany party, or AfD, eked out a win in the second round of voting.",
+   "zh": "乌尔里希·西格蒙德代表德国选择党（AfD）竞选萨克森-安哈尔特州州长，在第二轮投票中勉强胜出。",
+   "grammar": "<b>主干</b>：Ulrich Siegmund（主语）+ eked out（谓语）+ a win（宾语）。主语与谓语之间插了一长串补充说明，读的时候要先找到主干，再回头看插入部分。<br><b>who ran for governor…</b>：who 引导<b>非限制性定语从句</b>，补充交代这个人是谁、干了什么；引导词单独成块。<b>run for</b> 是「竞选（某个职位）」，过去式 ran。<br><b>representing the Alternative for Germany party</b>：<b>现在分词短语作方式状语</b>，说明他是代表哪个党参选的；分词与它的宾语分开成块。<br><b>or AfD</b>：同位语，给出党的简称。这里的 <b>or 是并列连词（意为「或者说」），单独成块标 cc</b>。<br><b>eked out</b>：短语动词「勉强取得」，暗示票数只多一点点；宾语 a win 放在后面，也可以说 eked a win out。<br><b>in the second round of voting</b>：状语，交代赢在第几轮——第一轮他没赢，第二轮才过，这个细节后面一句会展开。<br><b>语态与时态</b>：全句用<b>主动语态 + 一般过去时</b>，因为这是已经完成的选举事实。",
+   "parse": [
+    {
+     "t": "Ulrich Siegmund, ",
+     "r": "s",
+     "g": 0
+    },
+    {
+     "t": "who ",
+     "r": "c",
+     "g": 1
+    },
+    {
+     "t": "ran ",
+     "r": "cv",
+     "g": 2
+    },
+    {
+     "t": "for governor ",
+     "r": "m",
+     "g": 3
+    },
+    {
+     "t": "of Saxony-Anhalt ",
+     "r": "m",
+     "g": 3
+    },
+    {
+     "t": "representing ",
+     "r": "m",
+     "g": 4
+    },
+    {
+     "t": "the Alternative for Germany party, ",
+     "r": "m",
+     "g": 4
+    },
+    {
+     "t": "or ",
+     "r": "cc",
+     "g": 5
+    },
+    {
+     "t": "AfD, ",
+     "r": "m",
+     "g": 5
+    },
+    {
+     "t": "eked out ",
+     "r": "v",
+     "g": 6
+    },
+    {
+     "t": "a win ",
+     "r": "o",
+     "g": 7
+    },
+    {
+     "t": "in the second round ",
+     "r": "m",
+     "g": 8
+    },
+    {
+     "t": "of voting.",
+     "r": "m",
+     "g": 8
+    }
+   ],
+   "audio": {
+    "us": "audio/2026-12-09/211773470dcb.mp3"
+   }
+  },
+  {
+   "en": "His victory came after at least five members of the state's legislature who aren't AfD members backed him in a secret ballot.",
+   "zh": "他之所以能赢，是因为州议会里至少有五名并非 AfD 成员的议员在无记名投票中把票投给了他。",
+   "grammar": "<b>主干</b>：His victory（主语）+ came（谓语）。came 是不及物动词，后面不直接带宾语，句意靠 after 从句补足。<br><b>after…</b>：after 引导<b>时间状语从句</b>，但这里逻辑上更像「原因」——先有人倒戈，才有这场胜利，翻译时译成「之所以……是因为」更顺。<br><b>从句主干</b>：at least five members of the state's legislature（从主）+ backed（从谓）+ him（从宾）+ in a secret ballot（状）。<b>back 作动词是「支持」</b>，不是「背部」。<br><b>who aren't AfD members</b>：定语从句修饰 members，是从句里再嵌一层。它本身是<b>主系表结构</b>：who（从主）+ aren't（从谓）+ AfD members（从表，标 cp），所以这里既出现了 cv 也出现了 cp。<br><b>at least</b>：限定词短语「至少」，说明五票是下限——实际倒戈的可能更多，这一点让执政联盟更难堪。<br><b>in a secret ballot</b>：方式状语，无记名投票意味着谁也查不出是谁投的，这正是「防火墙」被悄悄突破的原因。",
+   "parse": [
+    {
+     "t": "His victory ",
+     "r": "s",
+     "g": 0
+    },
+    {
+     "t": "came ",
+     "r": "v",
+     "g": 1
+    },
+    {
+     "t": "after ",
+     "r": "c",
+     "g": 2
+    },
+    {
+     "t": "at least five members ",
+     "r": "cs",
+     "g": 3
+    },
+    {
+     "t": "of the state's legislature ",
+     "r": "cs",
+     "g": 3
+    },
+    {
+     "t": "who ",
+     "r": "c",
+     "g": 4
+    },
+    {
+     "t": "aren't ",
+     "r": "cv",
+     "g": 5
+    },
+    {
+     "t": "AfD members ",
+     "r": "cp",
+     "g": 6
+    },
+    {
+     "t": "backed ",
+     "r": "cv",
+     "g": 7
+    },
+    {
+     "t": "him ",
+     "r": "co",
+     "g": 8
+    },
+    {
+     "t": "in a secret ballot.",
+     "r": "m",
+     "g": 9
+    }
+   ],
+   "audio": {
+    "us": "audio/2026-12-09/a8e6577511a2.mp3"
+   }
+  }
+ ]
+}
