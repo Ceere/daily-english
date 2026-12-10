@@ -1,0 +1,367 @@
+{
+ "title": "全球债务堆到 372 万亿美元：政府与 AI 公司抢资本，借钱越来越贵",
+ "date": "2026-12-10",
+ "topic": "经济 Economy",
+ "source": "Reuters · 2026-12-08",
+ "keywords": [
+  "debt",
+  "trillion",
+  "record",
+  "capital",
+  "compete",
+  "borrowing",
+  "structurally",
+  "intensifying"
+ ],
+ "phrases": [
+  {
+   "t": "year to date",
+   "phone": "",
+   "senses": [
+    "年初至今（缩写 YTD；财经里表示从本年 1 月 1 日到统计时点的累计数）"
+   ]
+  },
+  {
+   "t": "led by",
+   "phone": "",
+   "senses": [
+    "由……主导、以……为主（lead 的过去分词，被动含义：增长主要是这些地方带起来的）"
+   ]
+  },
+  {
+   "t": "according to",
+   "phone": "",
+   "senses": [
+    "根据、依照（引出消息或数据来源，比 by 更常用在新闻里）"
+   ]
+  },
+  {
+   "t": "just as",
+   "phone": "",
+   "senses": [
+    "正当……之时、恰恰在……的同时（强调两件事同时发生，带「撞在一起」的意味）"
+   ]
+  }
+ ],
+ "glosses": {
+  "trillion": {
+   "phone": "ˈtrɪljən",
+   "senses": [
+    "num. 万亿（1 trillion = 1,000 billion；$372 trillion 即 372 万亿美元）"
+   ],
+   "lemma": ""
+  },
+  "iif": {
+   "phone": "ˌaɪ aɪ ˈef",
+   "senses": [
+    "n. 国际金融协会（Institute of International Finance，全球性银行与金融机构的行业组织，定期发布全球债务监测报告）"
+   ],
+   "lemma": ""
+  },
+  "ai-related": {
+   "phone": "ˌeɪ ˈaɪ rɪˈleɪtɪd",
+   "senses": [
+    "adj. 与人工智能相关的（AI 是 artificial intelligence 的缩写；这里指 AI 公司为建数据中心等而大举融资）"
+   ],
+   "lemma": ""
+  },
+  "structurally": {
+   "phone": "ˈstrʌktʃərəli",
+   "senses": [
+    "adv. 结构性地（指不是一时波动，而是经济结构层面长期存在的状态）"
+   ],
+   "lemma": ""
+  },
+  "intensifying": {
+   "phone": "ɪnˈtensɪfaɪɪŋ",
+   "senses": [
+    "v. 加剧、变得更强（intensify 的现在分词；竞争加剧 = competition is intensifying）"
+   ],
+   "lemma": "intensify"
+  },
+  "borrowing": {
+   "phone": "ˈbɒrəʊɪŋ",
+   "senses": [
+    "n. 借贷、借款（borrow 的动名词；borrowing in China 即中国的借款）"
+   ],
+   "lemma": "borrow"
+  },
+  "capital": {
+   "phone": "ˈkæpɪtl",
+   "senses": [
+    "n. 资本、资金（compete for capital 争夺资金；注意不是「首都」）"
+   ],
+   "lemma": ""
+  },
+  "defense": {
+   "phone": "dɪˈfens",
+   "senses": [
+    "n. 国防、军费（美式拼写，英式为 defence；spending on defense 国防开支）"
+   ],
+   "lemma": ""
+  }
+ },
+ "sentences": [
+  {
+   "en": "Global debt rose by more than $6 trillion in the third quarter to a record $372 trillion, data from a banking trade group showed on Tuesday, as governments and AI-related companies compete for capital while interest rates remain structurally higher.",
+   "zh": "第三季度全球债务增加逾 6 万亿美元，达到创纪录的 372 万亿美元——这一数据由一家银行业行业组织在周二公布；与此同时，各国政府与人工智能相关企业正在争夺资本，而利率仍处在结构性高位。",
+   "grammar": "<b>主干</b>：Global debt（主语）+ rose（谓语）。rise 是<b>不及物动词</b>，所以 by more than $6 trillion 不是宾语，而是表示「涨幅」的<b>程度状语</b>——这是本句最容易读错的地方。<br><b>in the third quarter / to a record $372 trillion</b>：两个状语。前者交代时间（第三季度）；后者用介词 to 表示「上升到」某个水平，record 作定语意为「创纪录的」。<br><b>data from a banking trade group showed on Tuesday</b>：这是一个<b>插入的独立分句</b>（插入语），自己的主谓是 data…showed。新闻写作常用「先抛结论、再补出处」的倒装顺序，读的时候可以先跳过它，但要记住它交代了消息来源。<br><b>as governments and AI-related companies compete for capital</b>：as 引导<b>时间/伴随状语从句</b>，意为「正当……之时」。从句内部拆成「从主 governments + 从谓 compete + 状 for capital」；从句主语是并列的两个名词，<b>and 必须单独成块标 cc</b>。<br><b>while interest rates remain structurally higher</b>：while 引导<b>对比状语从句</b>（「而……」），与前面的 as 从句并置，形成「一边抢钱、一边钱贵」的对照。从句是<b>主系表</b>结构：interest rates + remain + structurally higher（表语）。<br><b>时态</b>：主句用<b>一般过去时</b>（三季度已经发生的一次上涨）；两个从句用<b>一般现在时</b>，因为「争夺资本」「利率高企」是当前持续的状态——一次已完成的动作，套在持续的背景里，这是财经报道最常见的时态搭配。",
+   "parse": [
+    {
+     "t": "Global debt ",
+     "r": "s",
+     "g": 0
+    },
+    {
+     "t": "rose ",
+     "r": "v",
+     "g": 1
+    },
+    {
+     "t": "by more than $6 trillion ",
+     "r": "m",
+     "g": 2
+    },
+    {
+     "t": "in the third quarter ",
+     "r": "m",
+     "g": 3
+    },
+    {
+     "t": "to a record $372 trillion, ",
+     "r": "m",
+     "g": 4
+    },
+    {
+     "t": "data ",
+     "r": "s",
+     "g": 5
+    },
+    {
+     "t": "from a banking trade group ",
+     "r": "s",
+     "g": 5
+    },
+    {
+     "t": "showed ",
+     "r": "v",
+     "g": 6
+    },
+    {
+     "t": "on Tuesday, ",
+     "r": "m",
+     "g": 7
+    },
+    {
+     "t": "as ",
+     "r": "c",
+     "g": 8
+    },
+    {
+     "t": "governments ",
+     "r": "cs",
+     "g": 9
+    },
+    {
+     "t": "and ",
+     "r": "cc",
+     "g": 10
+    },
+    {
+     "t": "AI-related companies ",
+     "r": "cs",
+     "g": 10
+    },
+    {
+     "t": "compete ",
+     "r": "cv",
+     "g": 11
+    },
+    {
+     "t": "for capital ",
+     "r": "m",
+     "g": 12
+    },
+    {
+     "t": "while ",
+     "r": "c",
+     "g": 13
+    },
+    {
+     "t": "interest rates ",
+     "r": "cs",
+     "g": 14
+    },
+    {
+     "t": "remain ",
+     "r": "cv",
+     "g": 15
+    },
+    {
+     "t": "structurally higher.",
+     "r": "cp",
+     "g": 16
+    }
+   ]
+  },
+  {
+   "en": "Debt rose more than $16 trillion year to date through September, led by borrowing in China and the United States, according to the Institute of International Finance.",
+   "zh": "根据国际金融协会的数据，截至 9 月，今年以来全球债务已增加逾 16 万亿美元，其中以中国和美国的借款为主。",
+   "grammar": "<b>主干</b>：Debt（主语）+ rose（谓语）。这里 Debt 前面省了 Global，直接承接上一句——新闻里常见的省略式衔接，读者默认还是「全球债务」。<br><b>more than $16 trillion</b>：同样是<b>程度状语</b>而非宾语；rose 不及物，后面接的是「涨了多少」。<br><b>year to date through September</b>：<b>时间状语</b>，year to date 意为「年初至今」，through September 把截止点收到 9 月底。两个短语是一个整体，所以归在同一组。<br><b>led by borrowing in China and the United States</b>：<b>过去分词短语作状语</b>，逻辑主语是 Debt，与 lead 之间是<b>被动关系</b>（债务的增长被中美两地的借贷「带动」）。分词 led 与它后面的宾语分开成块；宾语里 in China 与 the United States 并列，<b>and 单独成块标 cc</b>。<br><b>according to the Institute of International Finance</b>：介词短语作状语，交代数据出处。上一句只含糊地说「一家银行业行业组织」（a banking trade group），到这一句才给出全名——这是新闻里「先指代、后点名」的常规写法。<br><b>Institute of International Finance</b>：专有名词，首字母大写，简称 IIF，下一句就直接用缩写。",
+   "parse": [
+    {
+     "t": "Debt ",
+     "r": "s",
+     "g": 0
+    },
+    {
+     "t": "rose ",
+     "r": "v",
+     "g": 1
+    },
+    {
+     "t": "more than $16 trillion ",
+     "r": "m",
+     "g": 2
+    },
+    {
+     "t": "year to date ",
+     "r": "m",
+     "g": 3
+    },
+    {
+     "t": "through September, ",
+     "r": "m",
+     "g": 3
+    },
+    {
+     "t": "led ",
+     "r": "m",
+     "g": 4
+    },
+    {
+     "t": "by borrowing ",
+     "r": "m",
+     "g": 4
+    },
+    {
+     "t": "in China ",
+     "r": "m",
+     "g": 5
+    },
+    {
+     "t": "and ",
+     "r": "cc",
+     "g": 6
+    },
+    {
+     "t": "the United States, ",
+     "r": "m",
+     "g": 6
+    },
+    {
+     "t": "according to ",
+     "r": "m",
+     "g": 7
+    },
+    {
+     "t": "the Institute of International Finance.",
+     "r": "m",
+     "g": 7
+    }
+   ]
+  },
+  {
+   "en": "\"Competition for capital is intensifying just as funding becomes more expensive,\" the IIF said, citing spending on defense, healthcare, energy security and AI.",
+   "zh": "国际金融协会说：「争夺资本的竞争正在加剧，而融资恰恰变得更贵了。」该协会列举的依据是国防、医疗、能源安全与人工智能方面的支出。",
+   "grammar": "<b>引语内部主干</b>：Competition（主语）+ is intensifying（谓语，<b>现在进行时</b>，表示正在加剧）。competition 是不及物动词 compete 的名词形式，for capital 是它的<b>后置定语</b>——「对资本的争夺」。<br><b>just as funding becomes more expensive</b>：just as 引导<b>时间状语从句</b>，意为「正当……的时候」，副词 just 加强「恰好同时」的语气：抢钱的人在变多，钱本身也在变贵，两件事撞在一起。从句是<b>主系表</b>结构：funding + becomes + more expensive（表语，比较级）。<br><b>the IIF said</b>：直接引语的「<b>第二套主谓</b>」，单独标主语和谓语。新闻引语不放在句首而插在句中/句尾，是为了让读者先看到最有信息量的那句话。<br><b>citing spending on defense, healthcare, energy security and AI</b>：<b>现在分词短语作状语</b>，说明 IIF 得出这个判断的根据（citing = 举出……为例）。分词 citing 与它的宾语 spending 分开成块；宾语后面用 on 引出四个并列项，逐项成块，<b>and 单独成块标 cc</b>。<br><b>注意</b>：AI 是 artificial intelligence 的缩写，和 defense（国防）、healthcare（医疗）、energy security（能源安全）并列，指的是各国与企业在这些方向上花的大钱——这正是「抢资本」的来源。",
+   "parse": [
+    {
+     "t": "\"Competition ",
+     "r": "s",
+     "g": 0
+    },
+    {
+     "t": "for capital ",
+     "r": "s",
+     "g": 0
+    },
+    {
+     "t": "is intensifying ",
+     "r": "v",
+     "g": 1
+    },
+    {
+     "t": "just ",
+     "r": "m",
+     "g": 2
+    },
+    {
+     "t": "as ",
+     "r": "c",
+     "g": 3
+    },
+    {
+     "t": "funding ",
+     "r": "cs",
+     "g": 4
+    },
+    {
+     "t": "becomes ",
+     "r": "cv",
+     "g": 5
+    },
+    {
+     "t": "more expensive,\" ",
+     "r": "cp",
+     "g": 6
+    },
+    {
+     "t": "the IIF ",
+     "r": "s",
+     "g": 7
+    },
+    {
+     "t": "said, ",
+     "r": "v",
+     "g": 8
+    },
+    {
+     "t": "citing ",
+     "r": "m",
+     "g": 9
+    },
+    {
+     "t": "spending ",
+     "r": "m",
+     "g": 9
+    },
+    {
+     "t": "on defense, ",
+     "r": "m",
+     "g": 10
+    },
+    {
+     "t": "healthcare, ",
+     "r": "m",
+     "g": 10
+    },
+    {
+     "t": "energy security ",
+     "r": "m",
+     "g": 10
+    },
+    {
+     "t": "and ",
+     "r": "cc",
+     "g": 11
+    },
+    {
+     "t": "AI.",
+     "r": "m",
+     "g": 11
+    }
+   ]
+  }
+ ]
+}

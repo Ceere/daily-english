@@ -4830,5 +4830,181 @@
    "n. 秘密，内情；神秘，奥秘"
   ],
   "lemma": ""
+ },
+ "global": {
+  "phone": "ˈɡləʊbl",
+  "senses": [
+   "adj. 全球的，全世界的；全面的，整体的"
+  ],
+  "lemma": ""
+ },
+ "debt": {
+  "phone": "det",
+  "senses": [
+   "n. 欠款，债务；负债情况"
+  ],
+  "lemma": ""
+ },
+ "rose": {
+  "phone": "rəʊz",
+  "senses": [
+   "n. 玫瑰，蔷薇；玫瑰形物，玫瑰花饰，玫瑰花形纹章（尤指英国国徽）",
+   "v. <文>使成玫瑰色，使变红"
+  ],
+  "lemma": "rise"
+ },
+ "third": {
+  "phone": "θɜːd",
+  "senses": [
+   "num. 第三",
+   "n. 三分之一；（机动车变速器的）第三档"
+  ],
+  "lemma": ""
+ },
+ "quarter": {
+  "phone": "ˈkwɔːtə(r)",
+  "senses": [
+   "n. 四分之一；一刻钟，十五分钟",
+   "v. 将……四等分；把……降至原先的四分之一"
+  ],
+  "lemma": ""
+ },
+ "record": {
+  "phone": "ˈrekɔːd; rɪˈkɔːd",
+  "senses": [
+   "n. 记录，记载；（某人或某物过去的）记录，经历",
+   "v. 记录，记载；录制"
+  ],
+  "lemma": ""
+ },
+ "banking": {
+  "phone": "ˈbæŋkɪŋ",
+  "senses": [
+   "n. 银行业；银行业务",
+   "v. bank 的现在分词：把钱存入银行；做银行家"
+  ],
+  "lemma": "bank"
+ },
+ "governments": {
+  "phone": "ˈɡʌvənmənts",
+  "senses": [
+   "n. 政府（government 的复数）；政权"
+  ],
+  "lemma": "government"
+ },
+ "companies": {
+  "phone": "ˈkʌmpəniz",
+  "senses": [
+   "n. 公司，企业；演出团，歌舞团",
+   "v. 陪伴，伴随（company 的第三人称单数）"
+  ],
+  "lemma": "company"
+ },
+ "compete": {
+  "phone": "kəmˈpiːt",
+  "senses": [
+   "v. 竞争，对抗；争夺"
+  ],
+  "lemma": ""
+ },
+ "remain": {
+  "phone": "rɪˈmeɪn",
+  "senses": [
+   "v. 逗留，留下；剩余，遗留",
+   "n. 剩余（物），遗迹；遗体，残骸"
+  ],
+  "lemma": ""
+ },
+ "date": {
+  "phone": "deɪt",
+  "senses": [
+   "n. 日期，日子；约会，幽会",
+   "v. 注明日期；确定年代"
+  ],
+  "lemma": ""
+ },
+ "china": {
+  "phone": "ˈtʃaɪnə",
+  "senses": [
+   "n. 瓷，瓷料；瓷器，瓷制品",
+   "adj. 瓷制的"
+  ],
+  "lemma": ""
+ },
+ "institute": {
+  "phone": "ˈɪnstɪtjuːt; ˈɪnstətjuːt",
+  "senses": [
+   "n. 研究所，学院，协会；（尤指与法律相关的）注释，论述",
+   "v. 制定（制度、规则等）；提出（诉讼）"
+  ],
+  "lemma": ""
+ },
+ "international": {
+  "phone": "ˌɪntəˈnæʃnəl; ˌɪntəˈnæʃənəl",
+  "senses": [
+   "adj. 国际的，国际上的",
+   "n. <英>国际比赛；<英>国际比赛选手"
+  ],
+  "lemma": ""
+ },
+ "finance": {
+  "phone": "ˈfaɪnæns; faɪˈnæns; fəˈnæns",
+  "senses": [
+   "n. 财政，金融；资金，财源",
+   "v. 提供资金；贷款购买，赊购"
+  ],
+  "lemma": ""
+ },
+ "competition": {
+  "phone": "ˌkɒmpəˈtɪʃ(ə)n",
+  "senses": [
+   "n. 竞争；比赛，竞赛"
+  ],
+  "lemma": ""
+ },
+ "funding": {
+  "phone": "ˈfʌndɪŋ",
+  "senses": [
+   "n. 专款，拨款",
+   "v. 资助，为……提供资金（fund 的现在分词形式）"
+  ],
+  "lemma": "fund"
+ },
+ "becomes": {
+  "phone": "bɪˈkʌmz",
+  "senses": [
+   "v. 变得，变成，成为（become 的第三人称单数现在时）"
+  ],
+  "lemma": "become"
+ },
+ "citing": {
+  "phone": "ˈsaɪtɪŋ",
+  "senses": [
+   "v. 引用，引证（cite 的现在分词）；援引（理由、原因），以……为由"
+  ],
+  "lemma": "cite"
+ },
+ "spending": {
+  "phone": "ˈspendɪŋ",
+  "senses": [
+   "n. （尤指政府或组织的）支出，开销，花费",
+   "v. 用，花（钱）；花（时间），度过"
+  ],
+  "lemma": "spend"
+ },
+ "healthcare": {
+  "phone": "ˈhelθkeə(r)",
+  "senses": [
+   "n. 医疗保健服务"
+  ],
+  "lemma": ""
+ },
+ "ai": {
+  "phone": "ˌeɪ ˈaɪ",
+  "senses": [
+   "n. 三趾树懒；安圭拉岛",
+   "abbr. （AI）人工智能（Artificial Intelligence）"
+  ],
+  "lemma": ""
  }
 }
