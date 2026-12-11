@@ -5006,5 +5006,172 @@
    "abbr. （AI）人工智能（Artificial Intelligence）"
   ],
   "lemma": ""
+ },
+ "cases": {
+  "phone": "ˈkeɪsɪz",
+  "senses": [
+   "n. case 的复数：情况，情形；实例，案例",
+   "v. case 的第三人称单数：围绕，包盖；把…装入箱、盒或保护性容器内"
+  ],
+  "lemma": "case"
+ },
+ "american": {
+  "phone": "əˈmerɪkən",
+  "senses": [
+   "n. （American）美国人；美国英语",
+   "adj. （American）美国的；美国人的"
+  ],
+  "lemma": ""
+ },
+ "academy": {
+  "phone": "əˈkædəmi",
+  "senses": [
+   "n. 专科院校；研究院，学会"
+  ],
+  "lemma": ""
+ },
+ "recommending": {
+  "phone": "ˌrekəˈmendɪŋ",
+  "senses": [
+   "v. 建议，劝告；推荐，介绍（recommend 的现在分词）"
+  ],
+  "lemma": "recommend"
+ },
+ "infants": {
+  "phone": "ˈɪnfənts",
+  "senses": [
+   "n. 婴儿，婴幼儿（infant 的复数）"
+  ],
+  "lemma": "infant"
+ },
+ "young": {
+  "phone": "jʌŋ",
+  "senses": [
+   "adj. 幼小的，年轻的；存在不久的，新成立的",
+   "n. 年轻人（the young）；幼崽，雏鸟"
+  ],
+  "lemma": ""
+ },
+ "months": {
+  "phone": "mʌnθs",
+  "senses": [
+   "n. 月份（month 的复数）；约四周的多个时间段（month 的复数，常与数词连用表示时长）"
+  ],
+  "lemma": "month"
+ },
+ "age": {
+  "phone": "eɪdʒ",
+  "senses": [
+   "n. 年龄，年纪；寿命，（物的）年代",
+   "v. 变老，老化；（使）显老，（使）苍老"
+  ],
+  "lemma": ""
+ },
+ "vaccine": {
+  "phone": "ˈvæksiːn",
+  "senses": [
+   "n. 疫苗；（计算机）杀毒软件",
+   "adj. 疫苗的，菌苗的"
+  ],
+  "lemma": ""
+ },
+ "recommended": {
+  "phone": "ˌrekəˈmendɪd",
+  "senses": [
+   "adj. 被推荐的",
+   "v. 推荐，介绍；建议（recommend 的过去式和过去分词）"
+  ],
+  "lemma": "recommend"
+ },
+ "children": {
+  "phone": "ˈtʃɪldrən",
+  "senses": [
+   "n. child 的复数形式；孩子们，儿童"
+  ],
+  "lemma": "child"
+ },
+ "starting": {
+  "phone": "ˈstɑrtɪŋ",
+  "senses": [
+   "v. 开始（start 的现在分词）",
+   "n. 开始，起始；出发"
+  ],
+  "lemma": "start"
+ },
+ "ages": {
+  "phone": "ˈeɪdʒɪz",
+  "senses": [
+   "n. 年龄，年龄段，年龄范围（age 的复数形式）",
+   "vi. 变老，衰老；年龄增长"
+  ],
+  "lemma": "age"
+ },
+ "early": {
+  "phone": "ˈɜːli",
+  "senses": [
+   "adj. 早期的，初期的；提早的，提前的",
+   "adv. 在早期，在初期；提早，提前"
+  ],
+  "lemma": ""
+ },
+ "zero": {
+  "phone": "ˈzɪərəʊ",
+  "senses": [
+   "num. 零",
+   "n. 零点，零度"
+  ],
+  "lemma": ""
+ },
+ "available": {
+  "phone": "əˈveɪləbl",
+  "senses": [
+   "adj. 可用的，可获得的；有空的，有闲暇的"
+  ],
+  "lemma": ""
+ },
+ "typically": {
+  "phone": "ˈtɪpɪkli",
+  "senses": [
+   "adv. 典型地，有代表性地；一般，通常"
+  ],
+  "lemma": ""
+ },
+ "recommendations": {
+  "phone": "ˌrekəmenˈdeʃən",
+  "senses": [
+   "n. 建议，劝告；推荐"
+  ],
+  "lemma": "recommendation"
+ },
+ "capture": {
+  "phone": "ˈkæptʃə(r)",
+  "senses": [
+   "v. 俘获，捕获；夺取，占领",
+   "n. 捕获，被捕获；被捕获的人（或物）"
+  ],
+  "lemma": ""
+ },
+ "within": {
+  "phone": "wɪˈðɪn",
+  "senses": [
+   "prep. 在（某段时间）之内；在……限度内",
+   "adv. 在里面，在内部；在内心深处，在思想上"
+  ],
+  "lemma": ""
+ },
+ "counts": {
+  "phone": "kaʊnts",
+  "senses": [
+   "n. count 的复数形式：计数；点出的数目",
+   "v. count 的第三人称单数：数数；计算"
+  ],
+  "lemma": "count"
+ },
+ "decades": {
+  "phone": "ˈdekeɪdz",
+  "senses": [
+   "n. 数十年（decade 的复数）"
+  ],
+  "lemma": "decade"
  }
 }

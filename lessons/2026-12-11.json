@@ -1,0 +1,215 @@
+{
+ "title": "麻疹病例创三十多年新高：儿科学会建议 6 个月大的婴儿也提前接种",
+ "date": "2026-12-11",
+ "topic": "日常新闻 Daily News",
+ "source": "CNN · 2026-12-09",
+ "keywords": [
+  "measles",
+  "cases",
+  "vaccinated",
+  "recommended",
+  "infants",
+  "dose",
+  "heightened",
+  "exposure"
+ ],
+ "phrases": [
+  {
+   "t": "as young as",
+   "phone": "",
+   "senses": [
+    "小到……（岁）就、年仅……（as young as 6 months = 只有 6 个月大；用来强调「比通常更早」）"
+   ]
+  },
+  {
+   "t": "risk of exposure",
+   "phone": "",
+   "senses": [
+    "暴露风险、接触风险（exposure 指接触到病毒、危险物等；at heightened risk of exposure to measles = 接触麻疹的风险较高）"
+   ]
+  },
+  {
+   "t": "due to",
+   "phone": "",
+   "senses": [
+    "由于、因为（介词短语，后面接名词；typically due to international travel = 通常是因为要出国旅行）"
+   ]
+  },
+  {
+   "t": "within the United States",
+   "phone": "",
+   "senses": [
+    "在美国境内（within 强调「范围之内」，与 outside the US 相对）"
+   ]
+  }
+ ],
+ "glosses": {
+  "measles": {
+   "phone": "ˈmiːzlz",
+   "senses": [
+    "n. 麻疹（一种传染性极强的儿童病毒性疾病，可致命；measles case 麻疹病例）"
+   ],
+   "lemma": ""
+  },
+  "mmr": {
+   "phone": "ˌem em ˈɑːr",
+   "senses": [
+    "n. 麻疹—腮腺炎—风疹三联疫苗（measles-mumps-rubella vaccine 的缩写，一针防三种病）"
+   ],
+   "lemma": ""
+  },
+  "measles-mumps-rubella": {
+   "phone": "",
+   "senses": [
+    "n. 麻疹、腮腺炎、风疹（三种儿童传染病；连在一起就是这三种病的三联疫苗）"
+   ],
+   "lemma": ""
+  },
+  "us": {
+   "phone": "ˌjuː ˈes",
+   "senses": [
+    "n. 美国（United States 的缩写，文中全部大写；注意与代词 us「我们」区分）"
+   ],
+   "lemma": ""
+  },
+  "pediatrics": {
+   "phone": "ˌpiːdiˈætrɪks",
+   "senses": [
+    "n. 儿科学（American Academy of Pediatrics 美国儿科学会，简称 AAP，是美国儿科医生的行业组织）"
+   ],
+   "lemma": ""
+  },
+  "vaccinated": {
+   "phone": "ˈvæksɪneɪtɪd",
+   "senses": [
+    "v. 接种疫苗（vaccinate 的过去分词；should be vaccinated = 应当接种）"
+   ],
+   "lemma": "vaccinate"
+  },
+  "routinely": {
+   "phone": "ruːˈtiːnli",
+   "senses": [
+    "adv. 常规地、例行地（指按标准流程普遍这么做，不是特例）"
+   ],
+   "lemma": ""
+  },
+  "dose": {
+   "phone": "dəʊs",
+   "senses": [
+    "n. 一剂（药）、一次服用量（dose zero「第零剂」指常规程序之外提前打的那一针）"
+   ],
+   "lemma": ""
+  },
+  "heightened": {
+   "phone": "ˈhaɪtnd",
+   "senses": [
+    "adj. 更高的、加强的（heighten「提高、加剧」的过去分词作定语；heightened risk 更高的风险）"
+   ],
+   "lemma": "heighten"
+  },
+  "exposure": {
+   "phone": "ɪkˈspəʊʒə",
+   "senses": [
+    "n. 暴露、接触（医学语境指接触到病毒等致病因素；exposure to measles 接触麻疹）"
+   ],
+   "lemma": ""
+  },
+  "they've": {
+   "phone": "ðeɪv",
+   "senses": [
+    "缩略形式 = they have（they've been = 它们一直是……，比现在完成时更口语）"
+   ],
+   "lemma": ""
+  }
+ },
+ "sentences": [
+  {
+   "en": "With measles cases rising across the US, the American Academy of Pediatrics is now recommending that more infants should be vaccinated as young as 6 months of age.",
+   "zh": "随着美国各地麻疹病例不断增加，美国儿科学会现在建议，更多婴儿应当尽早接种疫苗——最早可在 6 个月大时就接种。",
+   "grammar": "<b>主干</b>：the American Academy of Pediatrics（主语）+ is now recommending（谓语，<b>现在进行时</b>）。用进行时而不用一般现在时，是新闻里的常见选择：说明「这项建议正在被提出」，有当下正在发生的感觉。<br><b>With measles cases rising across the US</b>：<b>with 复合结构</b>（独立主格）作状语，交代背景原因，相当于「因为麻疹病例在上升」。结构是「with + 名词 + 现在分词」：measles cases 是 rising 的逻辑主语，两者是<b>主动关系</b>，所以用 -ing；如果是被动关系就用过去分词（with the door locked）。这种结构在新闻里极常见，用来把「原因」压进一个短语，避免写成 because 从句。<br><b>that more infants should be vaccinated</b>：that 引导<b>宾语从句</b>，作 recommending 的宾语（recommend that sb. should do sth. 是固定句型，should 常可省略）。从句内部是<b>被动语态</b>：infants 是动作的承受者，真正打针的人是医生，不重要所以不出现。<br><b>as young as 6 months of age</b>：<b>程度状语</b>，as … as 表示「小到只有……」。这是本句的信息重心——常规是 1 岁，现在提前到 6 个月，「小」本身就是新闻点。<br><b>时态搭配</b>：主句进行时（正在建议）+ 从句 should 表「应当」，都不指向某个具体过去时间，因为这是一条<b>长期有效的医学建议</b>，不是一次完成的动作。",
+   "parse": [
+    {"t": "With ", "r": "m", "g": 0},
+    {"t": "measles cases ", "r": "m", "g": 0},
+    {"t": "rising ", "r": "m", "g": 0},
+    {"t": "across the US, ", "r": "m", "g": 1},
+    {"t": "the American Academy ", "r": "s", "g": 2},
+    {"t": "of Pediatrics ", "r": "s", "g": 2},
+    {"t": "is now recommending ", "r": "v", "g": 3},
+    {"t": "that ", "r": "c", "g": 4},
+    {"t": "more infants ", "r": "cs", "g": 5},
+    {"t": "should be vaccinated ", "r": "cv", "g": 6},
+    {"t": "as young as ", "r": "m", "g": 7},
+    {"t": "6 months of age.", "r": "m", "g": 7}
+   ]
+  },
+  {
+   "en": "The measles-mumps-rubella (MMR) vaccine is routinely recommended for children starting at age 1, with the first dose given between 12 months and 15 months and the second between ages 4 and 6.",
+   "zh": "麻疹—腮腺炎—风疹（MMR）疫苗的常规建议是从 1 岁开始接种：第一剂在 12 至 15 个月之间打，第二剂在 4 至 6 岁之间打。",
+   "grammar": "<b>主干</b>：The measles-mumps-rubella (MMR) vaccine（主语）+ is routinely recommended（谓语，<b>被动语态</b>）。为什么用被动？因为这句话讲的是「接种程序」本身，谁建议、谁打针都不重要，重点是疫苗被按什么时间表推荐。routinely 是方式状语，意为「按常规、例行地」，它把「这是标准做法」这层意思压进了一个副词。<br><b>for children</b>：介词短语作状语，说明这套程序适用于谁。<br><b>starting at age 1</b>：<b>现在分词短语</b>作 children 的后置定语，等于 children who start at age 1。分词与它后面的介词短语分开成块，读的时候先念 starting，再念 at age 1。<br><b>with the first dose given between 12 months and 15 months</b>：又一个 <b>with 复合结构</b>，补充说明具体怎么打。the first dose 与 given 是<b>被动关系</b>（药剂被注射），所以用过去分词。<br><b>and the second between ages 4 and 6</b>：and 连接两个并列的 with 结构，第二个 with 被省略了，只剩 the second（= the second dose）+ between …。这种省略让句子更紧凑，但读者要自己补回 with 和 dose。<br><b>between … and …</b>：固定搭配「在……和……之间」，这里的 and 是介词框架的一部分，不是连接两个并列成分，所以不单独成块。",
+   "parse": [
+    {"t": "The ", "r": "s", "g": 0},
+    {"t": "measles-mumps-rubella ", "r": "s", "g": 0},
+    {"t": "(MMR) vaccine ", "r": "s", "g": 0},
+    {"t": "is routinely recommended ", "r": "v", "g": 1},
+    {"t": "for children ", "r": "m", "g": 2},
+    {"t": "starting at age 1, ", "r": "m", "g": 3},
+    {"t": "with ", "r": "m", "g": 4},
+    {"t": "the first dose ", "r": "m", "g": 4},
+    {"t": "given ", "r": "m", "g": 4},
+    {"t": "between 12 months and 15 months ", "r": "m", "g": 5},
+    {"t": "and ", "r": "cc", "g": 6},
+    {"t": "the second ", "r": "m", "g": 6},
+    {"t": "between ages 4 and 6.", "r": "m", "g": 6}
+   ]
+  },
+  {
+   "en": "An early “dose zero” has been available for children starting at 6 months if they were at heightened risk of exposure to measles, typically due to international travel.",
+   "zh": "提前打的所谓「第零剂」此前就已可供 6 个月大的儿童使用——前提是他们的感染风险较高，通常是因为要出国旅行。",
+   "grammar": "<b>主干</b>：An early “dose zero”（主语）+ has been available（谓语，<b>现在完成时</b>，主系表结构里的「系+表」）。用现在完成时，是把这项安排当作「过去到现在一直存在的状态」来讲，为下一句的转折做铺垫：以前有、但范围有限。<br><b>for children</b>：状语，说明给谁用。<br><b>starting at 6 months</b>：现在分词短语作 children 的后置定语，注意这里的 6 months 是「从 6 个月起」，与上一句的 age 1 形成对照——这就是「提前」。<br><b>if they were at heightened risk of exposure to measles</b>：if 引导<b>条件状语从句</b>，从句是<b>主系表</b>：they + were + at heightened risk（表语）。表语后面用 of exposure、to measles 一层层往下限定「什么风险、对什么的风险」。<br><b>typically due to international travel</b>：过去分词短语（due to 是「由于」的固定说法）作<b>原因状语</b>，修饰整个条件——过去之所以只给「高风险」儿童，是因为风险基本来自出国。<br><b>时态细节</b>：从句用 were 而不用 are，因为作者在讲「新建议出台之前的规定」，视角落在过去；主句用现在完成时，正好说出「一直持续到现在的旧安排」。",
+   "parse": [
+    {"t": "An early ", "r": "s", "g": 0},
+    {"t": "“dose zero” ", "r": "s", "g": 0},
+    {"t": "has been available ", "r": "v", "g": 1},
+    {"t": "for children ", "r": "m", "g": 2},
+    {"t": "starting at 6 months ", "r": "m", "g": 3},
+    {"t": "if ", "r": "c", "g": 4},
+    {"t": "they ", "r": "cs", "g": 5},
+    {"t": "were ", "r": "cv", "g": 6},
+    {"t": "at heightened risk ", "r": "cp", "g": 7},
+    {"t": "of exposure ", "r": "cp", "g": 7},
+    {"t": "to measles, ", "r": "cp", "g": 7},
+    {"t": "typically ", "r": "m", "g": 8},
+    {"t": "due to ", "r": "m", "g": 8},
+    {"t": "international travel.", "r": "m", "g": 8}
+   ]
+  },
+  {
+   "en": "But the new recommendations also capture the heightened risk within the United States.",
+   "zh": "但新建议也把美国境内的这种较高风险收了进来。",
+   "grammar": "<b>But</b>：<b>转折连词</b>，必须单独成块，标 cc。它是全段的转折点——前三句讲「以前的规矩」，这一句开始讲「现在变了」。<br><b>主干</b>：the new recommendations（主语）+ capture（谓语）+ the heightened risk（宾语）。主语是复数，所以谓语用原形 capture。<br><b>also</b>：副词作状语，位置在主语和谓语之间，意为「也、还」——新建议除了保留原来的用途，还把境内风险也管上了。<br><b>the heightened risk within the United States</b>：宾语后面用 within the United States 限定范围，作<b>后置定语</b>（不用 which is，直接介词短语紧跟）。这一小块是本句真正的信息：过去「高风险」几乎等于「要出国」，现在美国境内也算高风险了。<br><b>为什么用一般现在时</b>：这是对新建议内容的<b>客观陈述</b>，不分过去未来，一直成立。",
+   "parse": [
+    {"t": "But ", "r": "cc", "g": 0},
+    {"t": "the new recommendations ", "r": "s", "g": 1},
+    {"t": "also ", "r": "m", "g": 2},
+    {"t": "capture ", "r": "v", "g": 3},
+    {"t": "the heightened risk ", "r": "o", "g": 4},
+    {"t": "within the United States.", "r": "o", "g": 4}
+   ]
+  },
+  {
+   "en": "Measles case counts in the US are higher than they’ve been in more than three decades.",
+   "zh": "美国的麻疹病例数为三十多年来最高。",
+   "grammar": "<b>主干</b>：Measles case counts（主语）+ are（谓语）+ higher（表语）——<b>主系表</b>结构。higher 是比较级，光看前半句会缺一半，必须有后面 than 引出的比较对象才算完整。<br><b>in the US</b>：介词短语作后置定语，限定是「美国的」病例数；与主语同属一个成分组，页面里画一条虚线。<br><b>than they’ve been in more than three decades</b>：than 引导<b>比较状语从句</b>，从句里 they 指代前面的 case counts，'ve been = have been，后面的 in more than three decades 是时间状语，意为「三十多年以来」。整句等于：今年的病例数，比过去三十多年里任何一年都高。<br><b>为什么用现在完成时</b>：have been 表示「从三十多年前一直到现在的状态」，比较的是「一段区间」而不是某一个点。这是英语比较句里很常见的时态：主句现在时，从句现在完成时。<br><b>读法提示</b>：数字不是词，more than three decades 才是要抓住的信息——它说明这不是小波动，而是三十多年未见的规模，也就解释了上一句为什么要把境内风险算进来。",
+   "parse": [
+    {"t": "Measles case counts ", "r": "s", "g": 0},
+    {"t": "in the US ", "r": "s", "g": 0},
+    {"t": "are ", "r": "v", "g": 1},
+    {"t": "higher ", "r": "p", "g": 2},
+    {"t": "than ", "r": "c", "g": 3},
+    {"t": "they’ve ", "r": "cs", "g": 4},
+    {"t": "been ", "r": "cv", "g": 5},
+    {"t": "in more than three decades.", "r": "m", "g": 6}
+   ]
+  }
+ ]
+}
