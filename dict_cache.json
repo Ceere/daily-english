@@ -5173,5 +5173,250 @@
    "n. 数十年（decade 的复数）"
   ],
   "lemma": "decade"
+ },
+ "prime": {
+  "phone": "praɪm",
+  "senses": [
+   "adj. 主要的，首要的；优质的，第一流的",
+   "v. 事先指点，使（某人）做好准备；把（某事物）准备好，使备用"
+  ],
+  "lemma": ""
+ },
+ "minister": {
+  "phone": "ˈmɪnɪstə(r); ˈmɪnəstə",
+  "senses": [
+   "n. （英国及其他许多国家的）部长，大臣；牧师",
+   "v. 满足（……的需要），帮助；当牧师"
+  ],
+  "lemma": ""
+ },
+ "ministers": {
+  "phone": "ˈmɪnɪstər",
+  "senses": [
+   "n. 部长，阁僚；（基督教，尤指新教）牧师",
+   "v. 伺候，照顾（minister 的第三人称单数形式）"
+  ],
+  "lemma": ""
+ },
+ "won": {
+  "phone": "wʌn; wɒn",
+  "senses": [
+   "n. 韩圆（韩国货币单位，一圆合一百钱）；朝鲜圆（朝鲜货币单位，一圆合一百钱）",
+   "v. （win 的过去式和过去分词）（在战斗、比赛、游戏等中）赢，获胜；赢得（奖品等）"
+  ],
+  "lemma": "win"
+ },
+ "vote": {
+  "phone": "vəʊt",
+  "senses": [
+   "v. 投票选举，投票表决；投票评选",
+   "n. 选票，票；投票，表决"
+  ],
+  "lemma": ""
+ },
+ "parliament": {
+  "phone": "ˈpɑːləmənt",
+  "senses": [
+   "n. 议会，国会；英国议会（包括下议院和上议院）（Parliament）"
+  ],
+  "lemma": ""
+ },
+ "brushing": {
+  "phone": "ˈbrʌʃɪŋ",
+  "senses": [
+   "n. 刷牙；梳头",
+   "v. 梳理；用……涂刷"
+  ],
+  "lemma": "brush"
+ },
+ "aside": {
+  "phone": "əˈsaɪd",
+  "senses": [
+   "adv. 在旁边，到（或向）一边；积攒，留出",
+   "n. （戏剧或电影中的）旁白；低语，悄悄话"
+  ],
+  "lemma": ""
+ },
+ "decisive": {
+  "phone": "dɪˈsaɪsɪv",
+  "senses": [
+   "adj. 果断的，决断的；决定性的，关键的"
+  ],
+  "lemma": ""
+ },
+ "election": {
+  "phone": "ɪˈlekʃn; ɪˈlekʃən",
+  "senses": [
+   "n. 选举；当选"
+  ],
+  "lemma": ""
+ },
+ "february": {
+  "phone": "ˈfebruəri",
+  "senses": [
+   "n. 二月"
+  ],
+  "lemma": ""
+ },
+ "secured": {
+  "phone": "sɪˈkjʊəd",
+  "senses": [
+   "v. 固定，系牢；锁好，关严",
+   "adj. 固定牢靠的；锁好的"
+  ],
+  "lemma": "secure"
+ },
+ "votes": {
+  "phone": "vəʊts",
+  "senses": [
+   "v. 投票；提倡（vote 的第三人称单数形式）",
+   "n. 选票；选举"
+  ],
+  "lemma": "vote"
+ },
+ "lower": {
+  "phone": "ˈləʊə(r)",
+  "senses": [
+   "adj. （尤指在同类中处于）较下的，下方的；在底部的，近底部的",
+   "v. 减少，降低；把……放低，使……降下"
+  ],
+  "lemma": "low"
+ },
+ "ruling": {
+  "phone": "ˈruːlɪŋ",
+  "senses": [
+   "n. （尤指法庭的）裁决，裁定；统治，支配",
+   "adj. 统治的，支配的；（热情或感情）占支配地位的，最强烈的"
+  ],
+  "lemma": "rule"
+ },
+ "majority": {
+  "phone": "məˈdʒɒrəti; məˈdʒɒrɪti",
+  "senses": [
+   "n. 大多数；<英>多数票",
+   "adj. 多数人的"
+  ],
+  "lemma": ""
+ },
+ "opposition": {
+  "phone": "ˌɒpəˈzɪʃ(ə)n",
+  "senses": [
+   "n. （强烈的） 反对，反抗；对手，竞争者（the opposition）"
+  ],
+  "lemma": ""
+ },
+ "sought": {
+  "phone": "sɔːt",
+  "senses": [
+   "v. 寻找；寻求",
+   "adj. 被寻找的；广受欢迎的（常与 after 连用，即 sought-after）"
+  ],
+  "lemma": "seek"
+ },
+ "debate": {
+  "phone": "dɪˈbeɪt",
+  "senses": [
+   "n. 讨论，辩论",
+   "v. 反复思考，斟酌；讨论，辩论"
+  ],
+  "lemma": ""
+ },
+ "filed": {
+  "phone": "faɪld",
+  "senses": [
+   "v. 申请；正式提交，提起（诉讼、指控等）"
+  ],
+  "lemma": "file"
+ },
+ "once": {
+  "phone": "wʌns",
+  "senses": [
+   "adv. 一次， 一回；曾经，一度",
+   "conj. 一.....就， 一旦"
+  ],
+  "lemma": ""
+ },
+ "per": {
+  "phone": "pə(r)",
+  "senses": [
+   "prep. 每，每一；按照，根据",
+   "adv. 每，每个"
+  ],
+  "lemma": ""
+ },
+ "regulations": {
+  "phone": "ˌreɡjuˈleɪʃ(ə)nz",
+  "senses": [
+   "n. 规则，规章，条例，法规（regulation 的复数）"
+  ],
+  "lemma": "regulation"
+ },
+ "government's": {
+  "phone": "",
+  "senses": [
+   "adj．政府批准的：得到政府认可或许可的。"
+  ],
+  "lemma": ""
+ },
+ "conduct": {
+  "phone": "kənˈdʌkt; ˈkɒndʌkt",
+  "senses": [
+   "v. 实施，进行；指挥",
+   "n. 行为，举止；经营方式，管理方法"
+  ],
+  "lemma": ""
+ },
+ "accusations": {
+  "phone": "",
+  "senses": [
+   "n. （accusation 的复数）指控，控告；指责，谴责"
+  ],
+  "lemma": "accusation"
+ },
+ "corruption": {
+  "phone": "kəˈrʌpʃn",
+  "senses": [
+   "n. 贪污，腐败；堕落，腐蚀"
+  ],
+  "lemma": ""
+ },
+ "abuse": {
+  "phone": "əˈbjuːs; əˈbjuːz",
+  "senses": [
+   "v. 虐待；滥用，辜负",
+   "n. 虐待，凌辱；滥用，妄用"
+  ],
+  "lemma": ""
+ },
+ "rejected": {
+  "phone": "rɪˈdʒektɪd",
+  "senses": [
+   "v. 拒绝，不同意，驳回；摈弃（信仰、制度等）",
+   "adj. 被拒绝的，未获接受的；不合格的，被退回的"
+  ],
+  "lemma": "reject"
+ },
+ "defended": {
+  "phone": "dɪˈfendɪd",
+  "senses": [
+   "v. defend 的过去式和过去分词；保护，保卫，抵御"
+  ],
+  "lemma": "defend"
+ },
+ "track": {
+  "phone": "træk",
+  "senses": [
+   "n. 小道，小径；踪迹，足迹，车辙",
+   "v. 追查，追踪；（尤指用特殊电子设备）跟踪"
+  ],
+  "lemma": ""
+ },
+ "began": {
+  "phone": "bɪˈɡæn",
+  "senses": [
+   "v. 开始，着手，创建（begin 的过去式）",
+   "n. <塞>贝甘"
+  ],
+  "lemma": "begin"
  }
 }

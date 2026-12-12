@@ -1,0 +1,199 @@
+{
+ "title": "泰国总理挺过不信任案：499 席里拿下 346 票，执政联盟稳住",
+ "date": "2026-12-12",
+ "topic": "政治与政策 Politics & Policy",
+ "source": "Reuters · 2026-12-11",
+ "keywords": [
+  "resoundingly",
+  "secured",
+  "parliament",
+  "majority",
+  "scrutinise",
+  "allegations",
+  "patronage",
+  "conduct"
+ ],
+ "phrases": [
+  {
+   "t": "brushing aside",
+   "phone": "",
+   "senses": [
+    "把……挡开、对……不予理会（原义是「把东西刷到一边」，引申为轻松化解质疑、挑战：brushing aside the challenge = 把挑战挡了回去）"
+   ]
+  },
+  {
+   "t": "on the back of",
+   "phone": "",
+   "senses": [
+    "凭借、靠着（英国英语常用，等于 thanks to / because of；on the back of its strong majority = 靠它的稳固多数）"
+   ]
+  },
+  {
+   "t": "as per",
+   "phone": "",
+   "senses": [
+    "按照、根据（公文和新闻里的固定说法，等于 according to；as per Thai regulations = 按泰国规定）"
+   ]
+  },
+  {
+   "t": "once a year",
+   "phone": "",
+   "senses": [
+    "一年一次（once 在这里是「一次」的频度副词，不是「一旦」的连词）"
+   ]
+  }
+ ],
+ "glosses": {
+  "anutin": {
+   "phone": "ɑːˈnuːtɪn",
+   "senses": [
+    "n. 阿努廷（Anutin Charnvirakul，泰国总理，自豪泰党党魁；2025 年 9 月首次出任总理）"
+   ],
+   "lemma": ""
+  },
+  "charnvirakul": {
+   "phone": "ˌtʃɑːnvɪrəˈkuːl",
+   "senses": [
+    "n. 查恩维拉库尔（泰国姓氏，总理阿努廷的全名后半段）"
+   ],
+   "lemma": ""
+  },
+  "no-confidence": {
+   "phone": "ˌnəʊ ˈkɒnfɪdəns",
+   "senses": [
+    "adj. 不信任（的）（no-confidence vote 不信任投票：议会表决是否还信任政府；no-confidence debate 为提出该表决而进行的辩论）"
+   ],
+   "lemma": ""
+  },
+  "resoundingly": {
+   "phone": "rɪˈzaʊndɪŋli",
+   "senses": [
+    "adv. 压倒性地、大获全胜地（形容胜利差距悬殊、毫无悬念；resoundingly won = 大胜）"
+   ],
+   "lemma": ""
+  },
+  "coalition's": {
+   "phone": "ˌkəʊəˈlɪʃnz",
+   "senses": [
+    "n. 联盟的（coalition 联合政府、执政联盟；coalition's strong majority = 执政联盟的稳固多数）"
+   ],
+   "lemma": "coalition"
+  },
+  "scrutinise": {
+   "phone": "ˈskruːtənaɪz",
+   "senses": [
+    "v. 仔细审查、严密监督（英式拼写，美式作 scrutinize；to scrutinise the government's conduct = 审查政府的行为）"
+   ],
+   "lemma": ""
+  },
+  "patronage": {
+   "phone": "ˈpætrənɪdʒ",
+   "senses": [
+    "n. 政治分肥、任人唯亲（政治语境里指把官职、合同当人情分配给自己人，是常见的腐败指控）"
+   ],
+   "lemma": ""
+  },
+  "allegations": {
+   "phone": "ˌæləˈɡeɪʃnz",
+   "senses": [
+    "n. 指控、说法（allegation 指「未经证实的指控」；rejected all the allegations = 否认全部指控）"
+   ],
+   "lemma": "allegation"
+  },
+  "anutin's": {
+   "phone": "ɑːˈnuːtɪnz",
+   "senses": [
+    "n. 阿努廷的（人名所有格，指「阿努廷领导的」政府）"
+   ],
+   "lemma": ""
+  },
+  "thai": {
+   "phone": "taɪ",
+   "senses": [
+    "adj. 泰国的、泰人的（Thai Prime Minister 泰国总理；Thai regulations 泰国规定）"
+   ],
+   "lemma": ""
+  }
+ },
+ "sentences": [
+  {
+   "en": "Thai Prime Minister Anutin Charnvirakul and 17 of his ministers resoundingly won a no-confidence vote in parliament on Friday, brushing aside the first such challenge against a government that took power after a decisive election victory in February.",
+   "zh": "泰国总理阿努廷·查恩维拉库尔与 17 位部长在周五的议会不信任投票中大获全胜，挡下了这届政府的首场此类挑战——该政府在 2 月一场决定性的大选胜利后上台。",
+   "grammar": "<b>主干</b>：Thai Prime Minister Anutin Charnvirakul and 17 of his ministers（并列主语）+ won（谓语）+ a no-confidence vote（宾语）。两个主语用 <b>and</b> 并列：一个是总理本人，一个是「他的 17 位部长」——这次表决一次把总理和内阁成员都捆在里面，所以主语必须是复数。<br><b>and 单独成块</b>：并列连词一律自占一块标 cc，主语从连词后面的名词开始，页面读作「主Thai Prime Minister / 主Anutin Charnvirakul 连and 主17 of his ministers」。<br><b>resoundingly</b>：副词作<b>方式状语</b>，插在主语和谓语之间，意思是「以压倒性的差距」。它一个词就替代了「票数差得很远」这层信息，是新闻标题式的密度写法。<br><b>in parliament on Friday</b>：两个<b>地点状语 + 时间状语</b>，按英语习惯「先地点后时间」排列，各成一块。<br><b>brushing aside the first such challenge</b>：<b>现在分词短语</b>作<b>伴随状语</b>，与主句主语是主动关系（政府把挑战挡开），所以用 -ing。它补充说明「赢」这件事的实际含义：这是这届政府上台以来第一次被挑战，而且被轻松挡了回去。<br><b>against a government that took power …</b>：介词短语作 challenge 的<b>后置定语</b>；里面套了一个 <b>that 定语从句</b>，修饰 government。从句拆成「从that / 从谓took / 从宾power」，从句里 power 是宾语（take power 掌权）。<br><b>after a decisive election victory in February</b>：从句内部的时间状语，交代「哪来的底气」：2 月大选赢得干脆，席位多，所以不信任案根本动摇不了它。<br><b>时态</b>：全句一般过去时，因为投票是周五已经发生的一次性事件。",
+   "parse": [
+    {"t": "Thai Prime Minister ", "r": "s", "g": 0},
+    {"t": "Anutin Charnvirakul ", "r": "s", "g": 0},
+    {"t": "and ", "r": "cc", "g": 1},
+    {"t": "17 of his ministers ", "r": "s", "g": 2},
+    {"t": "resoundingly ", "r": "m", "g": 3},
+    {"t": "won ", "r": "v", "g": 4},
+    {"t": "a no-confidence vote ", "r": "o", "g": 5},
+    {"t": "in parliament ", "r": "m", "g": 6},
+    {"t": "on Friday, ", "r": "m", "g": 7},
+    {"t": "brushing aside ", "r": "m", "g": 8},
+    {"t": "the first such challenge ", "r": "m", "g": 8},
+    {"t": "against ", "r": "m", "g": 9},
+    {"t": "a government ", "r": "m", "g": 9},
+    {"t": "that ", "r": "c", "g": 10},
+    {"t": "took ", "r": "cv", "g": 11},
+    {"t": "power ", "r": "co", "g": 12},
+    {"t": "after ", "r": "m", "g": 13},
+    {"t": "a decisive election victory ", "r": "m", "g": 13},
+    {"t": "in February.", "r": "m", "g": 13}
+   ]
+  },
+  {
+   "en": "Anutin secured 346 votes in the 499-member lower house on the back of his ruling coalition's strong majority.",
+   "zh": "在下议院 499 个席位中，阿努廷拿下 346 票，靠的是执政联盟的稳固多数。",
+   "grammar": "<b>主干</b>：Anutin（主语）+ secured（谓语）+ 346 votes（宾语）——<b>主谓宾</b>。secure 在这里不是「安全的」，而是「（经过努力）拿到、确保得到」，是政治报道的高频动词：secure votes / secure a majority。<br><b>in the 499-member lower house</b>：介词短语作<b>地点状语</b>，同时把「分母」交代清楚：下议院一共 499 席，所以 346 票是稳过半数。<b>499-member</b> 是「数词 + 名词 + -ed」构成的<b>复合形容词</b>，放在名词前作定语，名词必须用单数。<br><b>on the back of his ruling coalition's strong majority</b>：<b>原因状语</b>，on the back of 意为「凭借、靠着」。它点出胜因：不是个人魅力，而是执政联盟席位多。his ruling coalition's 是<b>名词所有格</b>作定语，修饰 majority。<br><b>为什么用一般过去时</b>：与上一句同一时间坐标，讲周五已经完成的计票结果。<br><b>读法提示</b>：数字在英文新闻里是最硬的证据。346 对 499，一半是 250，多出近一百票——这就是「resoundingly」的量。",
+   "parse": [
+    {"t": "Anutin ", "r": "s", "g": 0},
+    {"t": "secured ", "r": "v", "g": 1},
+    {"t": "346 votes ", "r": "o", "g": 2},
+    {"t": "in the 499-member lower house ", "r": "m", "g": 3},
+    {"t": "on the back of ", "r": "m", "g": 4},
+    {"t": "his ruling coalition's ", "r": "m", "g": 4},
+    {"t": "strong majority.", "r": "m", "g": 4}
+   ]
+  },
+  {
+   "en": "The opposition sought the no-confidence debate, which can be filed once a year as per Thai regulations, to scrutinise the government's conduct, including accusations of corruption, political patronage and abuse of power.",
+   "zh": "反对派发起这场不信任辩论（按泰国规定，一年只能提一次），要求审查政府的行为，包括有关腐败、政治分肥和滥用权力的指控。",
+   "grammar": "<b>主干</b>：The opposition（主语）+ sought（谓语）+ the no-confidence debate（宾语）。seek 在这里是「寻求、提出（动议）」，sought 是它的过去式（不规则变化）。<br><b>which can be filed once a year as per Thai regulations</b>：<b>非限制性定语从句</b>，用逗号隔开，补充说明这个辩论的规则限制。从句是<b>被动语态</b>：辩论是被「提出」的对象，提出的人是反对派（已在前文出现，不必重复）。从句内部：从which / can be filed（从谓）/ once a year（频率状语）/ as per Thai regulations（依据状语）。<br><b>to scrutinise the government's conduct</b>：<b>不定式短语作目的状语</b>，说明「发起辩论是为了什么」。不定式带宾语时与宾语分块（to scrutinise / the government's conduct）。<br><b>including accusations of …</b>：介词短语作<b>补充说明</b>，把 conduct 具体化：审查的不是抽象的「行为」，而是四种具体指控。and 连接最后两项，单独成块标 cc；并列名词逐项成块（accusations of corruption / political patronage / and abuse of power）。<br><b>词义分层</b>：corruption 是「腐败」（收钱），political patronage 是「政治分肥」（把官职当人情分配），abuse of power 是「滥用权力」——英语新闻常把这几个词并列，因为它们各自指向不同的违规类型。<br><b>时态</b>：主句过去时（辩论已经提出），从句用 can 表「按规定本来就可以」，是规则性描述，不受时态限制。",
+   "parse": [
+    {"t": "The opposition ", "r": "s", "g": 0},
+    {"t": "sought ", "r": "v", "g": 1},
+    {"t": "the no-confidence debate, ", "r": "o", "g": 2},
+    {"t": "which ", "r": "c", "g": 3},
+    {"t": "can be filed ", "r": "cv", "g": 4},
+    {"t": "once a year ", "r": "m", "g": 5},
+    {"t": "as per Thai regulations, ", "r": "m", "g": 6},
+    {"t": "to scrutinise ", "r": "m", "g": 7},
+    {"t": "the government's conduct, ", "r": "m", "g": 7},
+    {"t": "including ", "r": "m", "g": 8},
+    {"t": "accusations ", "r": "m", "g": 8},
+    {"t": "of corruption, ", "r": "m", "g": 8},
+    {"t": "political patronage ", "r": "m", "g": 8},
+    {"t": "and ", "r": "cc", "g": 9},
+    {"t": "abuse of power.", "r": "m", "g": 9}
+   ]
+  },
+  {
+   "en": "Anutin's government rejected all the allegations and defended its track record throughout the debate, which began on Monday.",
+   "zh": "阿努廷政府否认了全部指控，并在周一开始的整场辩论中为自己的施政记录辩护。",
+   "grammar": "<b>主干</b>：Anutin's government（主语）+ rejected（谓语）+ all the allegations（宾语）——后面接 <b>and</b> 引出的第二个谓语 defended + its track record，两个谓语共用一个主语，这叫<b>并列谓语</b>。and 单独成块标 cc，页面读作「谓rejected … 连and 谓defended」<br><b>Anutin's government</b>：名词所有格作定语，等于「阿努廷领导的政府」。用所有格而不是 of 结构，是因为新闻要短。<br><b>its track record</b>：宾语，its 回指 government。track record 是固定搭配，指「过去的成绩记录、一贯表现」——政客被质疑时最常拿它当挡箭牌。<br><b>throughout the debate</b>：<b>时间状语</b>，throughout 表示「自始至终」，比 during 更强调全程、不间断。<br><b>which began on Monday</b>：<b>非限制性定语从句</b>，补充辩论持续了多久（周一开始，周五才投票）。从句谓语 began 是不及物动词，后面 on Monday 是时间状语，没有宾语。<br><b>时态</b>：两个谓语都用一般过去时，动作都已结束；从句也用过去时，因为「开始」是过去的时间点。<br><b>收尾作用</b>：这一句把故事合上——指控被否认，政府靠票数过关，但辩论本身说明质疑还在。",
+   "parse": [
+    {"t": "Anutin's government ", "r": "s", "g": 0},
+    {"t": "rejected ", "r": "v", "g": 1},
+    {"t": "all the allegations ", "r": "o", "g": 2},
+    {"t": "and ", "r": "cc", "g": 3},
+    {"t": "defended ", "r": "v", "g": 4},
+    {"t": "its track record ", "r": "o", "g": 5},
+    {"t": "throughout the debate, ", "r": "m", "g": 6},
+    {"t": "which ", "r": "c", "g": 7},
+    {"t": "began ", "r": "cv", "g": 8},
+    {"t": "on Monday.", "r": "m", "g": 9}
+   ]
+  }
+ ]
+}
