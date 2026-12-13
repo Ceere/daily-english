@@ -5418,5 +5418,246 @@
    "n. <塞>贝甘"
   ],
   "lemma": "begin"
+ },
+ "plan": {
+  "phone": "plæn",
+  "senses": [
+   "n. （详细）规划；（养老金、储蓄、保险）方案",
+   "v. 计划，筹划；打算"
+  ],
+  "lemma": ""
+ },
+ "rent": {
+  "phone": "rent",
+  "senses": [
+   "n. 租金，租用费；（布等上面的）破洞，裂口",
+   "vt. 租用，租借；出租，将……租给"
+  ],
+  "lemma": "rend"
+ },
+ "rather": {
+  "phone": "ˈrɑːðə(r)",
+  "senses": [
+   "adv. 颇，相当；宁愿，最好（would rather）",
+   "int. <英，旧>当然，的确（表同意）"
+  ],
+  "lemma": ""
+ },
+ "sell": {
+  "phone": "sel",
+  "senses": [
+   "v. 出让，转让；出售，售卖",
+   "n. <非正式> 销售，出售；推销品，销售品"
+  ],
+  "lemma": ""
+ },
+ "chips": {
+  "phone": "tʃɪps",
+  "senses": [
+   "n. [食品]炸土豆条；小木片"
+  ],
+  "lemma": "chip"
+ },
+ "overseas": {
+  "phone": "ˌəʊvəˈsiːz; ˈəʊvəsiːz",
+  "senses": [
+   "adj. 外国的，海外的",
+   "adv. 在国外，在海外"
+  ],
+  "lemma": ""
+ },
+ "cloud": {
+  "phone": "klaʊd",
+  "senses": [
+   "n. 云，云朵；云状物，一团",
+   "v. 把……搞糊涂，使难以理解；破坏，给……蒙上阴影"
+  ],
+  "lemma": ""
+ },
+ "providers": {
+  "phone": "prəˈvaɪdər",
+  "senses": [
+   "n. 供应商，提供者（provider 的复数形式）"
+  ],
+  "lemma": "provider"
+ },
+ "fundamentally": {
+  "phone": "ˌfʌndəˈmentəli",
+  "senses": [
+   "adv. 根本地，基础地；（用来加强语气）从根本上说"
+  ],
+  "lemma": ""
+ },
+ "earns": {
+  "phone": "",
+  "senses": [
+   "v. （earn 的第三人称单数形式）赚得，挣得：通过工作或提供服务获得金钱或报酬"
+  ],
+  "lemma": "earn"
+ },
+ "money": {
+  "phone": "ˈmʌni",
+  "senses": [
+   "n. 钱，钞票，货币；财产，财富",
+   "【名】 （Money）（英）莫尼，（西、法）莫内（人名）"
+  ],
+  "lemma": ""
+ },
+ "trading": {
+  "phone": "ˈtreɪdɪŋ",
+  "senses": [
+   "n. 交易，贸易，买卖；金融市场交易",
+   "adj. 交易的，贸易的"
+  ],
+  "lemma": "trade"
+ },
+ "revenue": {
+  "phone": "ˈrevənjuː",
+  "senses": [
+   "n. （企业、组织的）收入，收益；（政府的）税收"
+  ],
+  "lemma": ""
+ },
+ "hardware": {
+  "phone": "ˈhɑːdweə(r)",
+  "senses": [
+   "n. （计算机）硬件；五金制品"
+  ],
+  "lemma": ""
+ },
+ "ceo": {
+  "phone": "ˌsiː iː ˈəʊ",
+  "senses": [
+   "abbr. 首席执行官；执行总裁（chief executive officer）"
+  ],
+  "lemma": ""
+ },
+ "ownership": {
+  "phone": "ˈəʊnəʃɪp",
+  "senses": [
+   "n. 所有权，物主身份"
+  ],
+  "lemma": ""
+ },
+ "computer": {
+  "phone": "kəmˈpjuːtə(r)",
+  "senses": [
+   "n. 计算机，电脑，电子计算机"
+  ],
+  "lemma": ""
+ },
+ "systems": {
+  "phone": "ˈsɪstəmz",
+  "senses": [
+   "n. 系统；体制，体系，制度"
+  ],
+  "lemma": "system"
+ },
+ "supplies": {
+  "phone": "səˈplaɪz",
+  "senses": [
+   "n. 物资，供应品，补给品；贮备量（supply 的复数）",
+   "v. 提供，供应（supply 的第三人称单数）"
+  ],
+  "lemma": "supply"
+ },
+ "regional": {
+  "phone": "ˈriːdʒənl",
+  "senses": [
+   "adj. 地区的，区域的；（与）首都以外各地（有关）的",
+   "n. （邮票、报纸等）地方版；<美>地区性体育竞赛"
+  ],
+  "lemma": ""
+ },
+ "aimed": {
+  "phone": "eɪmd",
+  "senses": [
+   "v. 瞄准，对准；旨在，致力于"
+  ],
+  "lemma": ""
+ },
+ "chip": {
+  "phone": "tʃɪp",
+  "senses": [
+   "n. 炸薯条，炸薯片；芯片",
+   "v. 打破，弄缺；（尤指用工具）削下，凿下"
+  ],
+  "lemma": ""
+ },
+ "amid": {
+  "phone": "əˈmɪd",
+  "senses": [
+   "prep. 在……过程中，在……中；四周是，被……所环绕",
+   "【名】 （Amid）（美）阿米德（人名）"
+  ],
+  "lemma": ""
+ },
+ "mounting": {
+  "phone": "ˈmaʊntɪŋ",
+  "senses": [
+   "adj. 上升的，增长的",
+   "n. 底座，座架；架设，安装"
+  ],
+  "lemma": "mount"
+ },
+ "company's": {
+  "phone": "",
+  "senses": [
+   "n. 公司的"
+  ],
+  "lemma": ""
+ },
+ "provider": {
+  "phone": "prəˈvaɪdə(r)",
+  "senses": [
+   "n. 供应者，提供者，供应商；养家者"
+  ],
+  "lemma": ""
+ },
+ "cannot": {
+  "phone": "ˈkænɒt",
+  "senses": [
+   "v. 情态动词 can 的否定式：不能，无法，不可能；不可以，不允许"
+  ],
+  "lemma": ""
+ },
+ "own": {
+  "phone": "əʊn",
+  "senses": [
+   "v. 有，拥有；<旧> 承认",
+   "adj. 自己的，属于自己的；自己做的，为自己的"
+  ],
+  "lemma": ""
+ },
+ "prepared": {
+  "phone": "prɪˈpeəd",
+  "senses": [
+   "adj. 有准备的，准备好的；打算做，乐意做",
+   "v. 准备，预备；策划，筹备"
+  ],
+  "lemma": "prepare"
+ },
+ "remarks": {
+  "phone": "rɪˈmɑːks",
+  "senses": [
+   "n. 评论，言论，话语；备注，附注（remark 的复数）",
+   "v. 说，评论，谈到（remark 的第三人称单数形式）"
+  ],
+  "lemma": "remark"
+ },
+ "hearing": {
+  "phone": "ˈhɪərɪŋ",
+  "senses": [
+   "n. 听力，听觉；审讯，听证会",
+   "v. 听到，听见；聆听，倾听"
+  ],
+  "lemma": "hear"
+ },
+ "lawmakers": {
+  "phone": "",
+  "senses": [
+   "n. 立法者，议员（lawmaker 的复数）"
+  ],
+  "lemma": "lawmaker"
  }
 }

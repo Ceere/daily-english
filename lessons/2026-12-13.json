@@ -1,0 +1,231 @@
+{
+  "title": "英伟达改卖为租：芯片留在自己名下，只为盯住每一块去了哪",
+  "date": "2026-12-13",
+  "topic": "科技与社会 Tech & Society",
+  "source": "Reuters · 2026-12-11",
+  "keywords": [
+    "fundamentally",
+    "upfront",
+    "recurring",
+    "depreciating",
+    "retain",
+    "smuggling",
+    "scrutiny",
+    "resell"
+  ],
+  "phrases": [
+    {
+      "t": "rather than",
+      "phone": "",
+      "senses": [
+        "而不是、而非（表取舍的固定说法，后面接与前项平行的成分：rent rather than sell = 出租而不是出售；它强调「选了前者、放弃后者」）"
+      ]
+    },
+    {
+      "t": "aimed at",
+      "phone": "",
+      "senses": [
+        "旨在、目的是（be aimed at doing sth 的固定搭配，at 后面用动名词：a move aimed at tackling smuggling = 一项旨在打击走私的举措）"
+      ]
+    },
+    {
+      "t": "ahead of",
+      "phone": "",
+      "senses": [
+        "在……之前（时间上早于某事，新闻里常指「某场会议、听证会之前」：ahead of a hearing = 在听证会之前）"
+      ]
+    }
+  ],
+  "glosses": {
+    "nvidia": {
+      "phone": "enˈvɪdiə",
+      "senses": [
+        "n. 英伟达（美国芯片公司，AI 训练芯片的主要供应商；本句里 Nvidia's plan 指「英伟达的计划」）"
+      ],
+      "lemma": ""
+    },
+    "nvidia's": {
+      "phone": "enˈvɪdiəz",
+      "senses": [
+        "n. 英伟达的（公司名所有格，修饰后面的 plan）"
+      ],
+      "lemma": "nvidia"
+    },
+    "jensen": {
+      "phone": "ˈdʒensən",
+      "senses": [
+        "n. 詹森（人名，英伟达创始人兼 CEO 黄仁勋的英文名 Jensen Huang）"
+      ],
+      "lemma": ""
+    },
+    "huang": {
+      "phone": "hwɑːŋ",
+      "senses": [
+        "n. 黄（姓氏，指英伟达 CEO 黄仁勋）"
+      ],
+      "lemma": ""
+    },
+    "chipmaker": {
+      "phone": "ˈtʃɪpmeɪkə",
+      "senses": [
+        "n. 芯片制造商（chip 芯片 + maker 制造者，新闻里常用来代指某家芯片公司，避免重复公司名）"
+      ],
+      "lemma": ""
+    },
+    "upfront": {
+      "phone": "ˌʌpˈfrʌnt",
+      "senses": [
+        "adj. 预先的、一次付清的（upfront sales 指客户一次性买断的交货方式，与后文按年、按月收钱的 recurring revenue 相对）"
+      ],
+      "lemma": ""
+    },
+    "recurring": {
+      "phone": "rɪˈkɜːrɪŋ",
+      "senses": [
+        "adj. 反复发生的、经常性的（recurring revenue 经常性收入：像租金、订阅费那样按期反复进账的钱）"
+      ],
+      "lemma": ""
+    },
+    "depreciating": {
+      "phone": "dɪˈpriːʃieɪtɪŋ",
+      "senses": [
+        "adj. 正在贬值的（depreciate 指设备、货币随时间使用而掉价；depreciating hardware 指越用越不值钱的硬件）"
+      ],
+      "lemma": "depreciate"
+    },
+    "saddling": {
+      "phone": "ˈsædlɪŋ",
+      "senses": [
+        "v. 使承担、把……压给（saddle sb with sth 让某人背上负担，原义是「给马装鞍」；saddling it with depreciating hardware = 让公司背上硬件贬值的包袱）"
+      ],
+      "lemma": "saddle"
+    },
+    "smuggling": {
+      "phone": "ˈsmʌɡlɪŋ",
+      "senses": [
+        "n. 走私（偷偷把货物运进或运出国境；chip smuggling 指把受限芯片偷偷转运到别国）"
+      ],
+      "lemma": "smuggle"
+    },
+    "scrutiny": {
+      "phone": "ˈskruːtəni",
+      "senses": [
+        "n. 审查、严密注视（比 check 更强调外界持续的、挑剔的审视；under scrutiny 处于被审查状态）"
+      ],
+      "lemma": ""
+    },
+    "compliance": {
+      "phone": "kəmˈplaɪəns",
+      "senses": [
+        "n. 合规、遵守（compliance with rules 遵守规定；export-control compliance 指遵守出口管制法规）"
+      ],
+      "lemma": ""
+    },
+    "export-control": {
+      "phone": "ˈekspɔːt kənˈtrəʊl",
+      "senses": [
+        "n. 出口管制（政府对某些技术、产品能不能卖到国外、卖给谁设的限制；作定语时用连字符）"
+      ],
+      "lemma": ""
+    },
+    "retain": {
+      "phone": "rɪˈteɪn",
+      "senses": [
+        "v. 保留、继续持有（比 keep 正式；retain ownership 保留所有权——东西租出去了，但产权还在自己手上）"
+      ],
+      "lemma": ""
+    },
+    "resell": {
+      "phone": "ˌriːˈsel",
+      "senses": [
+        "v. 转售、再卖（把买来的东西再卖给别人；re- 表示「再一次」）"
+      ],
+      "lemma": ""
+    },
+    "closed-door": {
+      "phone": "ˌkləʊzd ˈdɔː",
+      "senses": [
+        "adj. 闭门的、不对外的（closed-door meeting / hearing 指不许旁听和报道的内部会议）"
+      ],
+      "lemma": ""
+    },
+    "tackling": {
+      "phone": "ˈtæklɪŋ",
+      "senses": [
+        "v. 应对、处理（tackle a problem 着手解决难题，比 deal with 更有「正面去攻」的意味）"
+      ],
+      "lemma": "tackle"
+    }
+  },
+  "sentences": [
+    {
+      "en": "Nvidia's plan to rent rather than sell AI chips to overseas cloud providers could fundamentally change how the chipmaker earns money, trading upfront sales for recurring revenue, while saddling it with depreciating hardware, analysts said.",
+      "zh": "分析师说，英伟达打算把 AI 芯片「出租」而不是「卖给」海外云服务商，这可能从根本上改变这家芯片公司的赚钱方式——用一次性的卖货收入换来按期进账的租金，同时也让自己背上硬件贬值的包袱。",
+      "grammar": "<b>主干</b>：Nvidia's plan（主语）+ could fundamentally change（谓语）+ how the chipmaker earns money（宾语从句）——<b>主谓宾</b>，只不过宾语是一整个从句。<br><b>plan to rent rather than sell</b>：不定式短语作 plan 的<b>后置定语</b>，说明「什么计划」。<b>rather than</b> 是取舍结构，连接两个平行的动词原形 rent 和 sell：选了「租」，放弃「卖」。这个小小的取舍词就是整条新闻的核心。<br><b>could</b>：情态动词，表「有可能」，语气比 will 软——分析师在预测，不是在宣布。<br><b>how the chipmaker earns money</b>：<b>宾语从句</b>，作 change 的宾语，拆成「从how / 从主the chipmaker / 从谓earns / 从宾money」。用 chipmaker（芯片制造商）代指英伟达，是新闻避免重复公司名的常用手法。<br><b>trading upfront sales for recurring revenue</b>：<b>现在分词短语作结果状语</b>，trade A for B = 用 A 换 B。upfront sales 是「一手交钱一手交货」的一次性收入，recurring revenue 是按月按年反复进账的租金，两个词一对一错地摆在一起，就把商业模式的转变说清了。<br><b>while saddling it with depreciating hardware</b>：while 引出<b>对比状语</b>，saddle sb with sth = 让某人背上包袱。it 回指 Nvidia。这句是全文的「代价」：租金细水长流，但设备在自己账上，每年掉价。<br><b>analysts said</b>：句尾插入的<b>报道分句</b>，标明这是分析人士的判断而非公司公告，所以要单独再标一套主谓。<br><b>时态</b>：全句用现在时的情态结构加一般现在时（earns），因为讲的是即将发生、且会长期成立的事。",
+      "parse": [
+        {"t": "Nvidia's plan ", "r": "s", "g": 0},
+        {"t": "to rent ", "r": "s", "g": 0},
+        {"t": "rather than ", "r": "s", "g": 0},
+        {"t": "sell ", "r": "s", "g": 0},
+        {"t": "AI chips ", "r": "s", "g": 0},
+        {"t": "to overseas cloud providers ", "r": "s", "g": 0},
+        {"t": "could fundamentally change ", "r": "v", "g": 1},
+        {"t": "how ", "r": "c", "g": 2},
+        {"t": "the chipmaker ", "r": "cs", "g": 3},
+        {"t": "earns ", "r": "cv", "g": 4},
+        {"t": "money, ", "r": "co", "g": 5},
+        {"t": "trading ", "r": "m", "g": 6},
+        {"t": "upfront sales ", "r": "m", "g": 6},
+        {"t": "for recurring revenue, ", "r": "m", "g": 6},
+        {"t": "while ", "r": "m", "g": 7},
+        {"t": "saddling it ", "r": "m", "g": 7},
+        {"t": "with depreciating hardware, ", "r": "m", "g": 8},
+        {"t": "analysts ", "r": "s", "g": 9},
+        {"t": "said.", "r": "v", "g": 10}
+      ]
+    },
+    {
+      "en": "CEO Jensen Huang said on Thursday that Nvidia would retain ownership of the computer systems it supplies to regional cloud providers, a move aimed at tackling chip smuggling to China amid mounting scrutiny of the company's export-control compliance.",
+      "zh": "CEO 黄仁勋周四表示，英伟达将保留提供给区域云服务商的那批计算机系统的所有权；此举意在打击流向中国的芯片走私，此时外界对该公司是否遵守出口管制的审视正日益加重。",
+      "grammar": "<b>主干</b>：CEO Jensen Huang（主语）+ said（谓语）+ that 引导的宾语从句。said 后面那一大串都是「说了什么」。<br><b>that 宾语从句</b>：从that / Nvidia（从主）/ would retain（从谓）/ ownership（从宾）。用 <b>would</b> 而不用 will，是因为主句是过去时 said，从句要「时态后移」——这是宾语从句的呼应规则。<br><b>of the computer systems it supplies to regional cloud providers</b>：介词短语作 ownership 的<b>后置定语</b>，说明「保留的是哪些东西的所有权」。里面套了一个<b>省略关系代词的定语从句</b>：本来应是 the systems (that) it supplies…，关系代词作宾语被省略，所以直接从从主 it 开始。从主 it 回指 Nvidia，从谓 supplies，后面 to regional cloud providers 是从句内部的地点状语。<br><b>a move aimed at tackling …</b>：名词短语作<b>同位语</b>，指代前面整件事（保留所有权这个做法）。aimed at 是过去分词短语作后置定语，at 后接动名词 tackling。<br><b>chip smuggling to China</b>：动名词带自己的宾语和方向状语，说明打击的对象。<br><b>amid mounting scrutiny of …</b>：amid = 在……之中，引出<b>背景状语</b>。mounting 是「不断加重的」，这个词把时间感带进来了：不是一次检查，而是越来越紧的追问。of 后面点明审视的具体内容——出口管制合规。<br><b>为什么用过去时</b>：周四已经讲完的一场听证前表态。",
+      "parse": [
+        {"t": "CEO Jensen Huang ", "r": "s", "g": 0},
+        {"t": "said ", "r": "v", "g": 1},
+        {"t": "on Thursday ", "r": "m", "g": 2},
+        {"t": "that ", "r": "c", "g": 3},
+        {"t": "Nvidia ", "r": "cs", "g": 4},
+        {"t": "would retain ", "r": "cv", "g": 5},
+        {"t": "ownership ", "r": "co", "g": 6},
+        {"t": "of the computer systems ", "r": "co", "g": 6},
+        {"t": "it ", "r": "cs", "g": 7},
+        {"t": "supplies ", "r": "cv", "g": 8},
+        {"t": "to regional cloud providers, ", "r": "m", "g": 9},
+        {"t": "a move ", "r": "m", "g": 10},
+        {"t": "aimed ", "r": "m", "g": 10},
+        {"t": "at tackling ", "r": "m", "g": 10},
+        {"t": "chip smuggling ", "r": "m", "g": 11},
+        {"t": "to China ", "r": "m", "g": 11},
+        {"t": "amid mounting scrutiny ", "r": "m", "g": 12},
+        {"t": "of the company's export-control compliance.", "r": "m", "g": 12}
+      ]
+    },
+    {
+      "en": "\"A cloud provider cannot resell systems it does not own,\" Huang said in prepared remarks ahead of a closed-door hearing with lawmakers.",
+      "zh": "「云服务商没法转卖不属于自己的系统，」黄仁勋在出席一场闭门听证会前的书面发言里说。",
+      "grammar": "<b>句子结构</b>：直接引语在前，引述分句在后——这是英语新闻最常用的「引语 + 谁说的」顺序，读者先看到最有力的一句，再补出处。<br><b>引语内部</b>：A cloud provider（主）+ cannot resell（谓）+ systems（宾）——<b>主谓宾</b>。cannot 是一个词，表示「做不到、没能力」，比 must not（不许）更硬：不是规定禁止，而是逻辑上办不到。<br><b>systems it does not own</b>：<b>省略关系代词的定语从句</b>，修饰 systems。从句是否定式，提前把「不归自己所有的东西」框出来，正是保留所有权的用意。<br><b>Huang said</b>：第二套主谓，主语在谓语前，属正常语序；中文习惯说「黄仁勋说」，英文把引语抬到前面更醒目。<br><b>in prepared remarks</b>：<b>方式状语</b>，说明这些话不是即兴回答，而是事先写好的发言稿——新闻用这个词暗示措辞经过斟酌。<br><b>ahead of a closed-door hearing with lawmakers</b>：<b>时间状语</b>，ahead of = 在……之前。closed-door 说明听证不对外，with lawmakers 说明对手是国会议员。<br><b>时态</b>：said 一般过去时，配合引语里的一般现在时（cannot / does not own）——引语讲的是普遍道理，所以不受主句时态牵制。",
+      "parse": [
+        {"t": "\"A cloud provider ", "r": "s", "g": 0},
+        {"t": "cannot resell ", "r": "v", "g": 1},
+        {"t": "systems ", "r": "o", "g": 2},
+        {"t": "it ", "r": "cs", "g": 3},
+        {"t": "does not own,\" ", "r": "cv", "g": 4},
+        {"t": "Huang ", "r": "s", "g": 5},
+        {"t": "said ", "r": "v", "g": 6},
+        {"t": "in prepared remarks ", "r": "m", "g": 7},
+        {"t": "ahead of ", "r": "m", "g": 8},
+        {"t": "a closed-door hearing ", "r": "m", "g": 8},
+        {"t": "with lawmakers.", "r": "m", "g": 8}
+      ]
+    }
+  ]
+}
