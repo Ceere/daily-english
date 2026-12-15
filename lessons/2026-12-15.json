@@ -1,0 +1,361 @@
+{
+ "title": "汽油价格创疫情以来最大跌幅，把加拿大通胀拉回 2.4%",
+ "date": "2026-12-15",
+ "topic": "经济 Economy",
+ "source": "CBC · 2026-12-14",
+ "keywords": [
+  "sharpest",
+  "inflation",
+  "pandemic",
+  "purchased",
+  "decelerated",
+  "refineries",
+  "households",
+  "output"
+ ],
+ "phrases": [
+  {
+   "t": "year over year",
+   "phone": "",
+   "senses": [
+    "与去年同期相比、同比（统计里的同比口径；year-on-year 同义）"
+   ]
+  },
+  {
+   "t": "according to",
+   "phone": "",
+   "senses": [
+    "根据、依照（引出消息或数据的来源）"
+   ]
+  },
+  {
+   "t": "per cent",
+   "phone": "",
+   "senses": [
+    "百分之……（英式拼写，美式作 percent；2.4 per cent 即 2.4%）"
+   ]
+  },
+  {
+   "t": "the start of",
+   "phone": "",
+   "senses": [
+    "……的开始、……的开端（since the start of the pandemic 自疫情暴发以来）"
+   ]
+  }
+ ],
+ "glosses": {
+  "gas": {
+   "phone": "ɡæs",
+   "senses": [
+    "n. 汽油（美式口语，相当于 gasoline；gas prices 汽油价格，gas pumps 加油泵）"
+   ],
+   "lemma": ""
+  },
+  "cent": {
+   "phone": "sent",
+   "senses": [
+    "n. 百分之……（per cent 即「百分之」，2.4 per cent = 2.4%；注意这里不是「美分」）"
+   ],
+   "lemma": ""
+  },
+  "fell": {
+   "phone": "fel",
+   "senses": [
+    "v. 下降、跌落（fall 的过去式；这里的 fell 是动词，不是名词「山冈」）"
+   ],
+   "lemma": "fall"
+  },
+  "statistics": {
+   "phone": "stəˈtɪstɪks",
+   "senses": [
+    "n. 加拿大统计局（Statistics Canada 是加拿大联邦统计机构，负责发布 CPI 等官方数据；单独 statistics 意为「统计数据、统计学」）"
+   ],
+   "lemma": ""
+  },
+  "canada": {
+   "phone": "ˈkænədə",
+   "senses": [
+    "n. 加拿大（Statistics Canada 即加拿大统计局）"
+   ],
+   "lemma": ""
+  },
+  "index": {
+   "phone": "ˈɪndeks",
+   "senses": [
+    "n. 指数（consumer price index 消费者价格指数，简称 CPI，用来衡量物价水平的变化）"
+   ],
+   "lemma": ""
+  },
+  "cpi": {
+   "phone": "ˌsiː piː ˈaɪ",
+   "senses": [
+    "n. 消费者价格指数（consumer price index 的缩写，衡量居民通常购买的商品和服务价格怎么变，是观察通胀的主指标）"
+   ],
+   "lemma": ""
+  },
+  "released": {
+   "phone": "rɪˈliːst",
+   "senses": [
+    "v. 发布、公布（release 的过去分词；data released by... 即「由……发布的数据」）"
+   ],
+   "lemma": "release"
+  },
+  "following": {
+   "phone": "ˈfɒləʊɪŋ",
+   "senses": [
+    "prep. 在……之后（这里不是形容词「接下来的」，而是说明 11 月的数据紧接在 10 月的涨幅之后）"
+   ],
+   "lemma": ""
+  }
+ },
+ "sentences": [
+  {
+   "en": "Gas prices in November fell at the sharpest pace since the start of the COVID-19 pandemic, pushing the national inflation rate down to 2.4 per cent year over year, according to data released by Statistics Canada on Monday.",
+   "zh": "加拿大统计局周一发布的数据显示，11 月汽油价格创下新冠疫情暴发以来最大跌幅，把全国通胀率同比拉低到 2.4%。",
+   "grammar": "<b>主干</b>：Gas prices（主语）+ fell（谓语）。fall 是<b>不及物动词</b>，所以不能说「跌了某个东西」；后面的 at the sharpest pace 是表示方式的<b>状语</b>（以最猛的速度下跌），since the start of the COVID-19 pandemic 是表示<b>时间起点</b>的状语（自新冠疫情暴发以来）。<br><b>in November</b>：时间状语，夹在主语和谓语之间，新闻里常用短短一个介词短语交代时间。<br><b>at the sharpest pace</b>：sharp 的最高级 sharpest 修饰 pace，「以最急剧的速度」。<br><b>pushing the national inflation rate down to 2.4 per cent year over year</b>：<b>现在分词短语作结果状语</b>，逻辑主语还是 Gas prices——油价下跌这件事「顺带把」全国通胀率推低了。分词 pushing 与它的宾语 the national inflation rate 分开成块；down to 表示「一路降到」；year over year 是固定说法「与去年同期相比、同比」；2.4 per cent 即 2.4%。<br><b>according to data released by Statistics Canada on Monday</b>：介词短语作状语，交代消息来源。其中 released by Statistics Canada 是<b>过去分词短语作后置定语</b>，修饰 data——数据是「被加拿大统计局发布的」。新闻里「先给结论、末尾补出处」是标准写法，according to 就是那个出处信号词。<br><b>时态</b>：全句用<b>一般过去时</b>（fell），因为 11 月的物价数据已经统计完毕，是一次完成的变动。",
+   "parse": [
+    {
+     "t": "Gas prices ",
+     "r": "s",
+     "g": 0
+    },
+    {
+     "t": "in November ",
+     "r": "m",
+     "g": 1
+    },
+    {
+     "t": "fell ",
+     "r": "v",
+     "g": 2
+    },
+    {
+     "t": "at the sharpest pace ",
+     "r": "m",
+     "g": 3
+    },
+    {
+     "t": "since the start ",
+     "r": "m",
+     "g": 4
+    },
+    {
+     "t": "of the COVID-19 pandemic, ",
+     "r": "m",
+     "g": 4
+    },
+    {
+     "t": "pushing ",
+     "r": "m",
+     "g": 5
+    },
+    {
+     "t": "the national inflation rate ",
+     "r": "m",
+     "g": 5
+    },
+    {
+     "t": "down to 2.4 per cent ",
+     "r": "m",
+     "g": 6
+    },
+    {
+     "t": "year over year, ",
+     "r": "m",
+     "g": 7
+    },
+    {
+     "t": "according to ",
+     "r": "m",
+     "g": 8
+    },
+    {
+     "t": "data ",
+     "r": "m",
+     "g": 8
+    },
+    {
+     "t": "released ",
+     "r": "m",
+     "g": 8
+    },
+    {
+     "t": "by Statistics Canada ",
+     "r": "m",
+     "g": 8
+    },
+    {
+     "t": "on Monday.",
+     "r": "m",
+     "g": 8
+    }
+   ]
+  },
+  {
+   "en": "The consumer price index (CPI) measures changes in the prices of goods and services typically purchased by Canadian households.",
+   "zh": "消费者价格指数（CPI）衡量的是加拿大家庭通常会购买的商品和服务价格的变动。",
+   "grammar": "<b>主干</b>：The consumer price index（主语）+ measures（谓语）+ changes（宾语）。measure 在这里是及物动词「衡量、度量」，主语是物，所以用<b>第三人称单数</b> measures。<br><b>(CPI)</b>：<b>同位语</b>，紧跟在全称后面给出缩写，所以和主语算同一组。以后文中出现 CPI，读者就知道指的是 this index。<br><b>in the prices of goods and services</b>：介词短语作后置定语，修饰 changes——「商品和服务价格方面的变动」。goods 和 services 是两个并列名词，<b>and 必须单独成块标 cc</b>，各自成块。<br><b>typically purchased by Canadian households</b>：<b>过去分词短语作后置定语</b>，修饰 goods and services，相当于定语从句 that are typically purchased by Canadian households。purchased 与前面的名词是被动关系（商品是「被购买的」），by 引出动作的执行者；typically 是副词「通常」，说明这是普通家庭的日常消费。<br><b>时态</b>：<b>一般现在时</b>，因为这一句是在下定义、讲 CPI 这个指标的固定含义，不是某一次发生的事。",
+   "parse": [
+    {
+     "t": "The consumer price index ",
+     "r": "s",
+     "g": 0
+    },
+    {
+     "t": "(CPI) ",
+     "r": "s",
+     "g": 0
+    },
+    {
+     "t": "measures ",
+     "r": "v",
+     "g": 1
+    },
+    {
+     "t": "changes ",
+     "r": "o",
+     "g": 2
+    },
+    {
+     "t": "in the prices ",
+     "r": "o",
+     "g": 2
+    },
+    {
+     "t": "of goods ",
+     "r": "o",
+     "g": 2
+    },
+    {
+     "t": "and ",
+     "r": "cc",
+     "g": 3
+    },
+    {
+     "t": "services ",
+     "r": "o",
+     "g": 3
+    },
+    {
+     "t": "typically purchased ",
+     "r": "m",
+     "g": 4
+    },
+    {
+     "t": "by Canadian households.",
+     "r": "m",
+     "g": 4
+    }
+   ]
+  },
+  {
+   "en": "The pace of price increases at the gas pumps decelerated sharply in November to 11.1 per cent, following a 30.9 per cent gain in October.",
+   "zh": "11 月加油站的价格涨幅大幅放缓至 11.1%，而 10 月的涨幅还是 30.9%。",
+   "grammar": "<b>主干</b>：The pace（主语）+ decelerated（谓语）。decelerate 是「减速、放缓」，与 accelerate（加速）相对；它是不及物动词，表示速度本身变慢。<br><b>of price increases at the gas pumps</b>：两个后置定语修饰 The pace——先把范围缩小到「价格上涨」，再限定地点「在加油站」。the gas pumps 指加油泵，口语里常代指加油站；注意 pumps 用复数，指一个个油泵。<br><b>sharply</b>：副词作状语，修饰 decelerated，表示「大幅地、急剧地」。<br><b>in November / to 11.1 per cent</b>：in November 是时间状语；to 11.1 per cent 表示「降到」这个水平，介词 to 常跟表示变化的动词连用，说明变化的终点。<br><b>following a 30.9 per cent gain in October</b>：following 在这里是<b>介词</b>「在……之后」，引出用来对比的基数：10 月还是涨 30.9%，11 月只剩 11.1%，一前一后对照出「放缓」。gain 指涨幅、增长。<br><b>时态</b>：<b>一般过去时</b>，叙述 11 月已经公布的变化；following 后的 in October 交代前一个时间点。",
+   "parse": [
+    {
+     "t": "The pace ",
+     "r": "s",
+     "g": 0
+    },
+    {
+     "t": "of price increases ",
+     "r": "s",
+     "g": 0
+    },
+    {
+     "t": "at the gas pumps ",
+     "r": "s",
+     "g": 0
+    },
+    {
+     "t": "decelerated ",
+     "r": "v",
+     "g": 1
+    },
+    {
+     "t": "sharply ",
+     "r": "m",
+     "g": 2
+    },
+    {
+     "t": "in November ",
+     "r": "m",
+     "g": 3
+    },
+    {
+     "t": "to 11.1 per cent, ",
+     "r": "m",
+     "g": 4
+    },
+    {
+     "t": "following ",
+     "r": "m",
+     "g": 5
+    },
+    {
+     "t": "a 30.9 per cent gain ",
+     "r": "m",
+     "g": 5
+    },
+    {
+     "t": "in October.",
+     "r": "m",
+     "g": 5
+    }
+   ]
+  },
+  {
+   "en": "Statistics Canada says higher output at North American refineries caused prices to fall 13.6 per cent last month.",
+   "zh": "加拿大统计局表示，北美炼油厂产量提高，导致上月汽油价格下跌了 13.6%。",
+   "grammar": "<b>主干</b>：Statistics Canada（主语）+ says（谓语）+ 后面整个宾语从句（省略了引导词 that）。say 作「报道、表示」讲时常用一般现在时 says，新闻里表示「该机构现在这样说」，不强调说话动作发生在过去。<br><b>higher output at North American refineries</b>：宾语从句的主语。output 是不可数名词「产量」，higher 是比较级作定语；at North American refineries 是后置定语，说明是在「北美的炼油厂」。<br><b>caused prices to fall 13.6 per cent last month</b>：从句的谓语是 caused，宾语是 prices，to fall 是<b>不定式作宾语补足语</b>——cause sth. to do sth.「导致某物做某事」。fall 是不及物动词，13.6 per cent 表示跌幅（下跌了 13.6%），last month 是时间状语。<br><b>为什么用这两天的时间词</b>：last month 指的是 stats 发布时的「上个月」，也就是 11 月；前一句的 11.1 per cent 是<b>同比</b>涨幅（比去年 11 月），这里的 13.6 per cent 是<b>环比</b>跌幅（比 10 月），两个数字口径不同，别混在一起。<br><b>因果链</b>：炼油厂产量提高 → 汽油价格下跌 → 拉低整体通胀，这就是上一句「汽油创最大跌幅」的原因。",
+   "parse": [
+    {
+     "t": "Statistics Canada ",
+     "r": "s",
+     "g": 0
+    },
+    {
+     "t": "says ",
+     "r": "v",
+     "g": 1
+    },
+    {
+     "t": "higher output ",
+     "r": "cs",
+     "g": 2
+    },
+    {
+     "t": "at North American refineries ",
+     "r": "cs",
+     "g": 2
+    },
+    {
+     "t": "caused ",
+     "r": "cv",
+     "g": 3
+    },
+    {
+     "t": "prices ",
+     "r": "co",
+     "g": 4
+    },
+    {
+     "t": "to fall ",
+     "r": "m",
+     "g": 5
+    },
+    {
+     "t": "13.6 per cent ",
+     "r": "m",
+     "g": 5
+    },
+    {
+     "t": "last month.",
+     "r": "m",
+     "g": 6
+    }
+   ]
+  }
+ ]
+}

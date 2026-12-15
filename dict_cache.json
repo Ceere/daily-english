@@ -5659,5 +5659,153 @@
    "n. 立法者，议员（lawmaker 的复数）"
   ],
   "lemma": "lawmaker"
+ },
+ "sharpest": {
+  "phone": "ˈʃɑːrpəst",
+  "senses": [
+   "adj. 最锋利的，最尖锐的（sharp 的最高级）；最敏锐的，最灵敏的，最机敏的"
+  ],
+  "lemma": "sharp"
+ },
+ "pace": {
+  "phone": "peɪs; ˈpɑːkeɪ; ˈpɑːtʃeɪ",
+  "senses": [
+   "n. 步速，（移动的）速度；（发生、进展、发展的）速度，节奏",
+   "v. （因担忧、紧张或不耐烦而）踱步，踱步于；（在赛跑中）为……定速度"
+  ],
+  "lemma": ""
+ },
+ "pandemic": {
+  "phone": "pænˈdemɪk",
+  "senses": [
+   "adj. （疾病）大规模流行的",
+   "n. <正式>大流行病"
+  ],
+  "lemma": ""
+ },
+ "pushing": {
+  "phone": "ˈpʊʃɪŋ",
+  "senses": [
+   "prep. 接近（某个年龄）",
+   "adj. 奋斗的，富有进取心的；莽撞的"
+  ],
+  "lemma": "push"
+ },
+ "down": {
+  "phone": "daʊn",
+  "senses": [
+   "adv. 朝下，向下；（坐）下，（躺）下",
+   "adj. 在低处的，在下方的；向下的"
+  ],
+  "lemma": ""
+ },
+ "price": {
+  "phone": "praɪs",
+  "senses": [
+   "n. 价格；代价",
+   "v. 为……定价；给（商店中的产品）标价"
+  ],
+  "lemma": ""
+ },
+ "measures": {
+  "phone": "ˈmeʒəz",
+  "senses": [
+   "n. 措施；层组（measure 的复数）",
+   "v. 测量（measure 的第三人称单数）"
+  ],
+  "lemma": "measure"
+ },
+ "changes": {
+  "phone": "ˈtʃeɪndʒɪz",
+  "senses": [
+   "v. 改变，变化；更换，替换",
+   "n. 变化，变革（change 的复数）"
+  ],
+  "lemma": "change"
+ },
+ "purchased": {
+  "phone": "ˈpɜːrtʃəst",
+  "senses": [
+   "adj. 已经购买的",
+   "v. 购买（purchase 的过去式和过去分词）"
+  ],
+  "lemma": "purchase"
+ },
+ "canadian": {
+  "phone": "kəˈneɪdiən",
+  "senses": [
+   "adj. 加拿大（人）的",
+   "n. 加拿大人"
+  ],
+  "lemma": ""
+ },
+ "households": {
+  "phone": "ˈhaʊshəʊldz",
+  "senses": [
+   "n. 家庭，住户，家户（household 的复数）"
+  ],
+  "lemma": "household"
+ },
+ "increases": {
+  "phone": "ɪnˈkriːsɪz",
+  "senses": [
+   "v. 增长，增强，增大（increase 的第三人称单数）",
+   "n. 增长；增长量（increase 的复数）"
+  ],
+  "lemma": "increase"
+ },
+ "pumps": {
+  "phone": "pʌmps",
+  "senses": [
+   "n. （机）泵，抽运器；无带轻便舞鞋，浅口无带皮鞋（pump 的复数）",
+   "v. 用泵送；抽动"
+  ],
+  "lemma": "pump"
+ },
+ "decelerated": {
+  "phone": "",
+  "senses": [
+   "vt. 使减速，使变慢（decelerate 的过去式和过去分词）",
+   "vi. 减速，变慢（decelerate 的过去式和过去分词）"
+  ],
+  "lemma": "decelerate"
+ },
+ "sharply": {
+  "phone": "ˈʃɑːpli",
+  "senses": [
+   "adv. 严厉地，尖锐地；急剧地，突然大幅度地"
+  ],
+  "lemma": ""
+ },
+ "gain": {
+  "phone": "ɡeɪn",
+  "senses": [
+   "v. 获得，赢得；受益",
+   "n. 增加；好处，改进"
+  ],
+  "lemma": ""
+ },
+ "output": {
+  "phone": "ˈaʊtpʊt",
+  "senses": [
+   "n. 产量，作品；产生，生产过程",
+   "v. 输出"
+  ],
+  "lemma": ""
+ },
+ "refineries": {
+  "phone": "rɪˈfaɪnəriz",
+  "senses": [
+   "n. 精炼厂（refinery 的复数形式）"
+  ],
+  "lemma": "refinery"
+ },
+ "fall": {
+  "phone": "fɔːl",
+  "senses": [
+   "v. 降落，落下；跌倒，倒塌",
+   "n. 落下，跌倒；（数量、水平、价格等的）下降，降低"
+  ],
+  "lemma": ""
  }
 }

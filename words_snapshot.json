@@ -1,5 +1,144 @@
 [
   {
+    "word": "remarks",
+    "phone": "rɪˈmɑːks",
+    "senses": [
+      "n. 评论，言论，话语；备注，附注（remark 的复数）",
+      "v. 说，评论，谈到（remark 的第三人称单数形式）"
+    ],
+    "lesson_date": "2026-12-13",
+    "created_at": "2026-12-14T20:31:16.79974+08:00"
+  },
+  {
+    "word": "tackling",
+    "phone": "ˈtæklɪŋ",
+    "senses": [
+      "v. 应对、处理（tackle a problem 着手解决难题，比 deal with 更有「正面去攻」的意味）"
+    ],
+    "lesson_date": "2026-12-13",
+    "created_at": "2026-12-14T20:16:59.656508+08:00"
+  },
+  {
+    "word": "lawmakers",
+    "phone": "",
+    "senses": [
+      "n. 立法者，议员（lawmaker 的复数）"
+    ],
+    "lesson_date": "2026-12-13",
+    "created_at": "2026-12-14T19:46:43.308781+08:00"
+  },
+  {
+    "word": "compliance",
+    "phone": "kəmˈplaɪəns",
+    "senses": [
+      "n. 合规、遵守（compliance with rules 遵守规定；export-control compliance 指遵守出口管制法规）"
+    ],
+    "lesson_date": "2026-12-13",
+    "created_at": "2026-12-14T19:46:21.94592+08:00"
+  },
+  {
+    "word": "scrutiny",
+    "phone": "ˈskruːtəni",
+    "senses": [
+      "n. 审查、严密注视（比 check 更强调外界持续的、挑剔的审视；under scrutiny 处于被审查状态）"
+    ],
+    "lesson_date": "2026-12-13",
+    "created_at": "2026-12-14T19:45:47.028714+08:00"
+  },
+  {
+    "word": "amid",
+    "phone": "əˈmɪd",
+    "senses": [
+      "prep. 在……过程中，在……中；四周是，被……所环绕",
+      "【名】 （Amid）（美）阿米德（人名）"
+    ],
+    "lesson_date": "2026-12-13",
+    "created_at": "2026-12-14T19:45:43.304192+08:00"
+  },
+  {
+    "word": "smuggling",
+    "phone": "ˈsmʌɡlɪŋ",
+    "senses": [
+      "n. 走私（偷偷把货物运进或运出国境；chip smuggling 指把受限芯片偷偷转运到别国）"
+    ],
+    "lesson_date": "2026-12-13",
+    "created_at": "2026-12-14T19:45:35.025513+08:00"
+  },
+  {
+    "word": "rent",
+    "phone": "rent",
+    "senses": [
+      "n. 租金，租用费；（布等上面的）破洞，裂口",
+      "vt. 租用，租借；出租，将……租给"
+    ],
+    "lesson_date": "2026-12-13",
+    "created_at": "2026-12-14T19:44:05.527871+08:00"
+  },
+  {
+    "word": "depreciating",
+    "phone": "dɪˈpriːʃieɪtɪŋ",
+    "senses": [
+      "adj. 正在贬值的（depreciate 指设备、货币随时间使用而掉价；depreciating hardware 指越用越不值钱的硬件）"
+    ],
+    "lesson_date": "2026-12-13",
+    "created_at": "2026-12-13T11:31:29.505251+08:00"
+  },
+  {
+    "word": "saddling",
+    "phone": "ˈsædlɪŋ",
+    "senses": [
+      "v. 使承担、把……压给（saddle sb with sth 让某人背上负担，原义是「给马装鞍」；saddling it with depreciating hardware = 让公司背上硬件贬值的包袱）"
+    ],
+    "lesson_date": "2026-12-13",
+    "created_at": "2026-12-13T11:31:24.815663+08:00"
+  },
+  {
+    "word": "recurring",
+    "phone": "rɪˈkɜːrɪŋ",
+    "senses": [
+      "adj. 反复发生的、经常性的（recurring revenue 经常性收入：像租金、订阅费那样按期反复进账的钱）"
+    ],
+    "lesson_date": "2026-12-13",
+    "created_at": "2026-12-13T11:31:14.524467+08:00"
+  },
+  {
+    "word": "citing",
+    "phone": "ˈsaɪtɪŋ",
+    "senses": [
+      "v. 引用，引证（cite 的现在分词）；援引（理由、原因），以……为由"
+    ],
+    "lesson_date": "2026-12-10",
+    "created_at": "2026-12-15T20:01:05.034086+08:00"
+  },
+  {
+    "word": "intensifying",
+    "phone": "ɪnˈtensɪfaɪɪŋ",
+    "senses": [
+      "v. 加剧、变得更强（intensify 的现在分词；竞争加剧 = competition is intensifying）"
+    ],
+    "lesson_date": "2026-12-10",
+    "created_at": "2026-12-15T20:00:39.816538+08:00"
+  },
+  {
+    "word": "quarter",
+    "phone": "ˈkwɔːtə(r)",
+    "senses": [
+      "n. 四分之一；一刻钟，十五分钟",
+      "v. 将……四等分；把……降至原先的四分之一"
+    ],
+    "lesson_date": "2026-12-10",
+    "created_at": "2026-12-15T19:36:05.403435+08:00"
+  },
+  {
+    "word": "structurally",
+    "phone": "ˈstrʌktʃərəli",
+    "senses": [
+      "adv. 结构性地（指不是一时波动，而是经济结构层面长期存在的状态）"
+    ],
+    "lesson_date": "2026-12-10",
+    "created_at": "2026-12-15T19:33:42.117006+08:00"
+  },
+  {
     "word": "headquarters",
     "phone": "ˌhedˈkwɔːtəz; ˈhedˌkwɔːtəz",
     "senses": [

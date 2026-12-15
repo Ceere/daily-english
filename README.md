@@ -132,8 +132,33 @@ python scripts/build_all.py
 
 <!-- WORDS:BEGIN -->
 
-共 **82** 个词，按课程日期倒序。这一节由 `scripts/export_words.py` 自动生成，不需要手动维护。
+共 **97** 个词，按课程日期倒序。这一节由 `scripts/export_words.py` 自动生成，不需要手动维护。
 
+
+**2026-12-13**（11 词）
+
+| 词 | 音标 | 释义 |
+|---|---|---|
+| remarks | /rɪˈmɑːks/ | 评论，言论，话语 |
+| tackling | /ˈtæklɪŋ/ | 应对、处理 |
+| lawmakers | /—/ | 立法者，议员（lawmaker 的复数） |
+| compliance | /kəmˈplaɪəns/ | 合规、遵守 |
+| scrutiny | /ˈskruːtəni/ | 审查、严密注视 |
+| amid | /əˈmɪd/ | 在……过程中，在……中 |
+| smuggling | /ˈsmʌɡlɪŋ/ | 走私 |
+| rent | /rent/ | 租金，租用费 |
+| depreciating | /dɪˈpriːʃieɪtɪŋ/ | 正在贬值的 |
+| saddling | /ˈsædlɪŋ/ | 使承担、把……压给 |
+| recurring | /rɪˈkɜːrɪŋ/ | 反复发生的、经常性的 |
+
+**2026-12-10**（4 词）
+
+| 词 | 音标 | 释义 |
+|---|---|---|
+| citing | /ˈsaɪtɪŋ/ | 引用，引证（cite 的现在分词） |
+| intensifying | /ɪnˈtensɪfaɪɪŋ/ | 加剧、变得更强 |
+| quarter | /ˈkwɔːtə(r)/ | 四分之一 |
+| structurally | /ˈstrʌktʃərəli/ | 结构性地（指不是一时波动，而是经济结构层面长期存在的状态） |
 
 **2026-12-06**（6 词）
 
