@@ -106,38 +106,99 @@
     "prep. 在……之后（这里不是形容词「接下来的」，而是说明 11 月的数据紧接在 10 月的涨幅之后）"
    ],
    "lemma": ""
+  },
+  "pushing": {
+   "phone": "ˈpʊʃɪŋ",
+   "senses": [
+    "v. 推动、推；压低（push 的现在分词；这里 pushing ... down 表示「把通胀率一路往下压」）"
+   ],
+   "lemma": "push"
+  },
+  "changes": {
+   "phone": "ˈtʃeɪndʒɪz",
+   "senses": [
+    "n. 变化、变动（change 的复数；这里作宾语，不是动词「改变」）"
+   ],
+   "lemma": "change"
+  },
+  "gain": {
+   "phone": "ɡeɪn",
+   "senses": [
+    "n. 增长、涨幅（a 30.9 per cent gain 即 30.9% 的涨幅；不是动词「获得」）"
+   ],
+   "lemma": ""
+  },
+  "measures": {
+   "phone": "ˈmeʒəz",
+   "senses": [
+    "v. 衡量、度量（measure 的第三人称单数；主语 CPI 为单数，这里是谓语动词）"
+   ],
+   "lemma": "measure"
+  },
+  "american": {
+   "phone": "əˈmerɪkən",
+   "senses": [
+    "adj. 美国的、北美的（North American 北美的；这里不是名词「美国人」）"
+   ],
+   "lemma": ""
+  },
+  "sharpest": {
+   "phone": "ˈʃɑːpɪst",
+   "senses": [
+    "adj. 最急剧的、最猛的（sharp 的最高级；at the sharpest pace 以最猛的速度）"
+   ],
+   "lemma": "sharp"
+  },
+  "pandemic": {
+   "phone": "pænˈdemɪk",
+   "senses": [
+    "n. 大流行病（the COVID-19 pandemic 新冠疫情；不是形容词「大规模流行的」）"
+   ],
+   "lemma": ""
+  },
+  "increases": {
+   "phone": "ɪnˈkriːsɪz",
+   "senses": [
+    "n. 增长、上涨（increase 的复数；price increases 物价上涨，这里不是动词）"
+   ],
+   "lemma": "increase"
   }
  },
  "sentences": [
   {
    "en": "Gas prices in November fell at the sharpest pace since the start of the COVID-19 pandemic, pushing the national inflation rate down to 2.4 per cent year over year, according to data released by Statistics Canada on Monday.",
    "zh": "加拿大统计局周一发布的数据显示，11 月汽油价格创下新冠疫情暴发以来最大跌幅，把全国通胀率同比拉低到 2.4%。",
-   "grammar": "<b>主干</b>：Gas prices（主语）+ fell（谓语）。fall 是<b>不及物动词</b>，所以不能说「跌了某个东西」；后面的 at the sharpest pace 是表示方式的<b>状语</b>（以最猛的速度下跌），since the start of the COVID-19 pandemic 是表示<b>时间起点</b>的状语（自新冠疫情暴发以来）。<br><b>in November</b>：时间状语，夹在主语和谓语之间，新闻里常用短短一个介词短语交代时间。<br><b>at the sharpest pace</b>：sharp 的最高级 sharpest 修饰 pace，「以最急剧的速度」。<br><b>pushing the national inflation rate down to 2.4 per cent year over year</b>：<b>现在分词短语作结果状语</b>，逻辑主语还是 Gas prices——油价下跌这件事「顺带把」全国通胀率推低了。分词 pushing 与它的宾语 the national inflation rate 分开成块；down to 表示「一路降到」；year over year 是固定说法「与去年同期相比、同比」；2.4 per cent 即 2.4%。<br><b>according to data released by Statistics Canada on Monday</b>：介词短语作状语，交代消息来源。其中 released by Statistics Canada 是<b>过去分词短语作后置定语</b>，修饰 data——数据是「被加拿大统计局发布的」。新闻里「先给结论、末尾补出处」是标准写法，according to 就是那个出处信号词。<br><b>时态</b>：全句用<b>一般过去时</b>（fell），因为 11 月的物价数据已经统计完毕，是一次完成的变动。",
+   "grammar": "<b>主干</b>：Gas prices（主语）+ fell（谓语）。fall 是<b>不及物动词</b>，所以不能说「跌了某个东西」；后面的 at the sharpest pace 是表示方式的<b>状语</b>（以最猛的速度下跌），since the start of the COVID-19 pandemic 是表示<b>时间起点</b>的状语（自新冠疫情暴发以来）。<br><b>in November</b>：时间状语，夹在主语和谓语之间，新闻里常用短短一个介词短语交代时间。<br><b>at the sharpest pace</b>：sharp 的最高级 sharpest 修饰 pace，「以最急剧的速度」。<br><b>pushing the national inflation rate down to 2.4 per cent year over year</b>：<b>现在分词短语作伴随/结果状语</b>，逻辑主语还是 Gas prices——油价下跌这件事「顺带把」全国通胀率推低了。分词 pushing 与它的宾语 the national inflation rate 分开成块；down to 表示「一路降到」；year over year 是固定说法「与去年同期相比、同比」；2.4 per cent 即 2.4%。<br><b>according to data released by Statistics Canada on Monday</b>：介词短语作状语，交代消息来源。其中 released by Statistics Canada 是<b>过去分词短语作后置定语</b>，修饰 data——数据是「被加拿大统计局发布的」。新闻里「先给结论、末尾补出处」是标准写法，according to 就是那个出处信号词。<br><b>时态</b>：全句用<b>一般过去时</b>（fell），因为 11 月的物价数据已经统计完毕，是一次完成的变动。",
    "parse": [
     {
      "t": "Gas prices ",
      "r": "s",
-     "g": 0
+     "g": 0,
+     "lbl": "主语"
     },
     {
      "t": "in November ",
      "r": "m",
-     "g": 1
+     "g": 1,
+     "lbl": "时间状语"
     },
     {
      "t": "fell ",
      "r": "v",
-     "g": 2
+     "g": 2,
+     "lbl": "谓语"
     },
     {
      "t": "at the sharpest pace ",
      "r": "m",
-     "g": 3
+     "g": 3,
+     "lbl": "方式状语"
     },
     {
      "t": "since the start ",
      "r": "m",
-     "g": 4
+     "g": 4,
+     "lbl": "时间状语"
     },
     {
      "t": "of the COVID-19 pandemic, ",
@@ -147,7 +208,8 @@
     {
      "t": "pushing ",
      "r": "m",
-     "g": 5
+     "g": 5,
+     "lbl": "伴随/结果状语"
     },
     {
      "t": "the national inflation rate ",
@@ -157,17 +219,20 @@
     {
      "t": "down to 2.4 per cent ",
      "r": "m",
-     "g": 6
+     "g": 6,
+     "lbl": "程度状语"
     },
     {
      "t": "year over year, ",
      "r": "m",
-     "g": 7
+     "g": 7,
+     "lbl": "比较状语"
     },
     {
      "t": "according to ",
      "r": "m",
-     "g": 8
+     "g": 8,
+     "lbl": "来源状语"
     },
     {
      "t": "data ",
@@ -199,7 +264,8 @@
     {
      "t": "The consumer price index ",
      "r": "s",
-     "g": 0
+     "g": 0,
+     "lbl": "主语"
     },
     {
      "t": "(CPI) ",
@@ -209,12 +275,14 @@
     {
      "t": "measures ",
      "r": "v",
-     "g": 1
+     "g": 1,
+     "lbl": "谓语"
     },
     {
      "t": "changes ",
      "r": "o",
-     "g": 2
+     "g": 2,
+     "lbl": "宾语"
     },
     {
      "t": "in the prices ",
@@ -229,7 +297,8 @@
     {
      "t": "and ",
      "r": "cc",
-     "g": 3
+     "g": 3,
+     "lbl": "连词"
     },
     {
      "t": "services ",
@@ -239,7 +308,8 @@
     {
      "t": "typically purchased ",
      "r": "m",
-     "g": 4
+     "g": 4,
+     "lbl": "后置定语"
     },
     {
      "t": "by Canadian households.",
@@ -256,7 +326,8 @@
     {
      "t": "The pace ",
      "r": "s",
-     "g": 0
+     "g": 0,
+     "lbl": "主语"
     },
     {
      "t": "of price increases ",
@@ -271,27 +342,32 @@
     {
      "t": "decelerated ",
      "r": "v",
-     "g": 1
+     "g": 1,
+     "lbl": "谓语"
     },
     {
      "t": "sharply ",
      "r": "m",
-     "g": 2
+     "g": 2,
+     "lbl": "程度状语"
     },
     {
      "t": "in November ",
      "r": "m",
-     "g": 3
+     "g": 3,
+     "lbl": "时间状语"
     },
     {
      "t": "to 11.1 per cent, ",
      "r": "m",
-     "g": 4
+     "g": 4,
+     "lbl": "结果状语"
     },
     {
      "t": "following ",
      "r": "m",
-     "g": 5
+     "g": 5,
+     "lbl": "时间状语"
     },
     {
      "t": "a 30.9 per cent gain ",
@@ -313,17 +389,20 @@
     {
      "t": "Statistics Canada ",
      "r": "s",
-     "g": 0
+     "g": 0,
+     "lbl": "主语"
     },
     {
      "t": "says ",
      "r": "v",
-     "g": 1
+     "g": 1,
+     "lbl": "谓语"
     },
     {
      "t": "higher output ",
      "r": "cs",
-     "g": 2
+     "g": 2,
+     "lbl": "宾语从句"
     },
     {
      "t": "at North American refineries ",
@@ -343,7 +422,8 @@
     {
      "t": "to fall ",
      "r": "m",
-     "g": 5
+     "g": 5,
+     "lbl": "宾补"
     },
     {
      "t": "13.6 per cent ",
@@ -353,7 +433,8 @@
     {
      "t": "last month.",
      "r": "m",
-     "g": 6
+     "g": 6,
+     "lbl": "时间状语"
     }
    ]
   }

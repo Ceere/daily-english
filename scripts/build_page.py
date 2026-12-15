@@ -86,15 +86,42 @@ def clean_sense(text, limit=48):
     return (pos + " " + out).strip() if pos else out
 
 
+INFLECT_RE = re.compile(r"(过去式|过去分词|复数|比较级|最高级|第三人称单数|现在分词|形式)")
+
+# 词典对个别高频变形词/兼类词的释义排序很误导（rose 先给「玫瑰」、fell 先给「山冈/砍伐」、
+# said 先给法条形容词），人工钉死第一条，其余候选仍保留在卡片里。
+SENSE_OVERRIDES = {
+    "rose": "v. 上涨、增加；上升（rise 的过去式；如 debt rose 债务增加）",
+    "fell": "v. 下跌、下降；跌落（fall 的过去式）",
+    "said": "v. 说，讲；表示（say 的过去式/过去分词）",
+    "left": "v. 离开；留下（leave 的过去式/过去分词）",
+    "saw": "v. 看见、看到（see 的过去式）",
+    "led": "v. 领导；引领；导致（lead 的过去式/过去分词）",
+    "held": "v. 举行；持有（hold 的过去式/过去分词）",
+    "sent": "v. 发送；派遣（send 的过去式/过去分词）",
+    "took": "v. 拿、取；花费；采取（take 的过去式）",
+    "made": "v. 制造；使得；做出（make 的过去式/过去分词）",
+    "gave": "v. 给；提供（give 的过去式）",
+    "found": "v. 找到；发现（find 的过去式/过去分词）",
+    "cut": "v. 削减；切、割（cut 的过去式/过去分词，形式不变）",
+    "brought": "v. 带来；导致（bring 的过去式/过去分词）",
+}
+
+
 def fetch_word(word):
-    """返回 {"phone":..., "senses":[...], "lemma":...} 或 {"miss": True}"""
+    """返回 {"phone":..., "senses":[...], "lemma":...} 或 {"miss": True}
+
+    词典按「常见程度」排释义：rose 第一条是「玫瑰」、fall 的过去式 fell 第一条是「山冈」，
+    直接截前两条会把变形词最需要的动词义挤掉。这里把「原形 + 过去式/分词/复数…」那条
+    提到最前，保留最多 3 条候选，供 prepare() 再按句子里实际成分挑选两条。
+    """
     url = "https://dict.youdao.com/jsonapi?q=" + urllib.parse.quote(word)
     try:
         d = http_json(url)
     except Exception:
         return {"miss": True}
 
-    phone, senses, lemma = "", [], ""
+    phone, raw_lines, lemma = "", [], ""
     ec = d.get("ec") or {}
     entries = ec.get("word") or []
     if isinstance(entries, dict):
@@ -107,7 +134,20 @@ def fetch_word(word):
             for item in block.get("tr") or []:
                 for line in (item.get("l") or {}).get("i") or []:
                     if isinstance(line, str) and line.strip():
-                        senses.append(clean_sense(line))
+                        raw_lines.append(line.strip())
+
+    def is_inflect(line):
+        low = line.lower()
+        return (bool(lemma) and lemma.lower() != word.lower()
+                and lemma.lower() in low and bool(INFLECT_RE.search(line)))
+
+    # 变形词义项优先（如 rose → rise 的过去式），其余保持词典原顺序
+    ordered = [x for x in raw_lines if is_inflect(x)] + [x for x in raw_lines if not is_inflect(x)]
+    senses = []
+    for line in ordered:
+        s = clean_sense(line)
+        if s and s not in senses:
+            senses.append(s)
     if not senses:
         try:
             sug = http_json("https://dict.youdao.com/suggest?q=%s&num=1&doctype=json"
@@ -120,7 +160,47 @@ def fetch_word(word):
             pass
     if not senses:
         return {"miss": True}
-    return {"phone": phone, "senses": senses[:2], "lemma": "" if lemma == word else lemma}
+    ov = SENSE_OVERRIDES.get(word.lower())
+    if ov:
+        senses = [ov] + [s for s in senses if s != ov]
+    return {"phone": phone, "senses": senses[:3], "lemma": "" if lemma == word else lemma}
+
+
+def token_roles(lesson):
+    """每个词在 parse 里出现过的成分，供按语境挑词性（动词位先给 v. 释义）"""
+    roles = {}
+    for s in lesson.get("sentences", []):
+        ps = s.get("parse") or []
+        if not ps or "".join(x.get("t", "") for x in ps) != s.get("en", ""):
+            continue
+        for p in ps:
+            for m in TOKEN_RE.finditer(p.get("t", "")):
+                w = m.group(0).lower().replace("’", "'")
+                roles.setdefault(w, []).append(p.get("r", ""))
+    return roles
+
+
+def pick_senses(senses, rs, word):
+    """按句子成分重排词典释义：谓语位优先 v.，主/宾位优先 n./adj.；分词按动词处理"""
+    if len(senses) < 2:
+        return senses
+    verb_roles = sum(1 for r in rs if r in ("v", "cv"))
+    noun_roles = sum(1 for r in rs if r in ("s", "o", "p", "cs", "co", "cp", "cs"))
+    part = sum(1 for r in rs if r == "m")
+    vre = re.compile(r"^(v|vt|vi|aux)\.", re.I)
+    nre = re.compile(r"^(n|adj|prep|pron|num)\.", re.I)
+    want_v = verb_roles > 0 or (part > 0 and rs and all(r == "m" for r in rs) and
+                                re.search(r"(?:ing|ed|en|wn|lt|pt)$", word) is not None)
+    want_n = noun_roles > 0 and not want_v
+    if want_v and not vre.match(senses[0]):
+        for i in range(1, len(senses)):
+            if vre.match(senses[i]):
+                return [senses[i], senses[0]]
+    if want_n and vre.match(senses[0]) and not nre.match(senses[0]):
+        for i in range(1, len(senses)):
+            if nre.match(senses[i]):
+                return [senses[i], senses[0]]
+    return senses
 
 
 # ---------- 语音：Edge 神经网络 TTS（比浏览器 speechSynthesis 自然得多） ----------
@@ -231,6 +311,7 @@ def prepare(lesson, cache):
 
     words = {}
     fetched = 0
+    roles = token_roles(lesson)
     for w in unique:
         if w in glosses:
             words[w] = glosses[w]
@@ -246,7 +327,12 @@ def prepare(lesson, cache):
             words[w] = {"phone": "", "senses": [], "lemma": ""}
         else:
             entry = dict(entry)
-            entry["senses"] = [clean_sense(s) for s in entry.get("senses", [])][:2]
+            cand = []
+            for s in entry.get("senses", []):
+                cs = clean_sense(s)
+                if cs not in cand:
+                    cand.append(cs)
+            entry["senses"] = pick_senses(cand[:3], roles.get(w, []), w)[:2]
             words[w] = entry
 
     lesson["words"] = words

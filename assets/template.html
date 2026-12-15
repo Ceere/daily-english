@@ -661,7 +661,9 @@ function renderEn(s){
       const t = g.items[0].t || "";
       html += flow(t, off, phs); off += t.length; return;
     }
-    const tag = '<span class="tg tg-' + g.role + '">' + ROLE_SHORT[g.role] + '</span>';
+    const head = g.items[0] || {};
+    const label = head.lbl ? String(head.lbl) : ROLE_SHORT[g.role];
+    const tag = '<span class="tg tg-' + g.role + '">' + label + '</span>';
     g.items.forEach((p, gi) => {
       const t = p.t || "";
       const lead = /^\s*/.exec(t)[0];
