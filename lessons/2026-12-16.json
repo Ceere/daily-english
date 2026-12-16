@@ -1,0 +1,679 @@
+{
+ "title": "巴西、加拿大、墨西哥组建经贸合作框架：在美国大范围关税下寻求经济关系多元化",
+ "date": "2026-12-16",
+ "topic": "经济 Economy",
+ "source": "Reuters · 2026-12-15",
+ "keywords": [
+  "deepen",
+  "critical",
+  "minerals",
+  "diversify",
+  "sweeping",
+  "tariffs",
+  "framework",
+  "pledged"
+ ],
+ "phrases": [
+  {
+   "t": "trade and investment ties",
+   "phone": "",
+   "senses": [
+    "贸易与投资关系（ties 在这里是「关系、联系」，不是「领带」）"
+   ]
+  },
+  {
+   "t": "critical minerals",
+   "phone": "",
+   "senses": [
+    "关键矿产（电动车、电池等产业不可或缺、供应又高度集中的矿产，如锂、稀土等）"
+   ]
+  },
+  {
+   "t": "on the sidelines of",
+   "phone": "",
+   "senses": [
+    "在……场边、在……期间（常指在大型会议的间隙或外围举行的会晤）"
+   ]
+  },
+  {
+   "t": "in a joint statement",
+   "phone": "",
+   "senses": [
+    "在一份联合声明中（joint 联合的、共同的）"
+   ]
+  }
+ ],
+ "glosses": {
+  "brazil": {
+   "phone": "brəˈzɪl",
+   "senses": [
+    "n. 巴西（南美洲最大经济体；文中与加拿大、墨西哥并列为三国）"
+   ],
+   "lemma": ""
+  },
+  "canada": {
+   "phone": "ˈkænədə",
+   "senses": [
+    "n. 加拿大（总理为 Mark Carney 卡尼）"
+   ],
+   "lemma": ""
+  },
+  "mexico": {
+   "phone": "ˈmeksɪkəʊ",
+   "senses": [
+    "n. 墨西哥（总统为 Claudia Sheinbaum 辛鲍姆）"
+   ],
+   "lemma": ""
+  },
+  "brazilian": {
+   "phone": "brəˈzɪliən",
+   "senses": [
+    "adj. 巴西的（Brazilian President 巴西总统；也作名词「巴西人」）"
+   ],
+   "lemma": ""
+  },
+  "canadian": {
+   "phone": "kəˈneɪdiən",
+   "senses": [
+    "adj. 加拿大的（Canadian Prime Minister 加拿大总理；也作名词「加拿大人」）"
+   ],
+   "lemma": ""
+  },
+  "mexican": {
+   "phone": "ˈmeksɪkən",
+   "senses": [
+    "adj. 墨西哥的（Mexican President 墨西哥总统；也作名词「墨西哥人」）"
+   ],
+   "lemma": ""
+  },
+  "donald": {
+   "phone": "ˈdɒnəld",
+   "senses": [
+    "n. 唐纳德（人名；Donald Trump 唐纳德·特朗普，美国总统）"
+   ],
+   "lemma": ""
+  },
+  "trump's": {
+   "phone": "trʌmps",
+   "senses": [
+    "特朗普的（Trump 的所有格；Donald Trump 唐纳德·特朗普，美国总统）"
+   ],
+   "lemma": ""
+  },
+  "luiz": {
+   "phone": "luˈiːz",
+   "senses": [
+    "n. 路易斯（人名；巴西总统全名 Luiz Inacio Lula da Silva 的一部分）"
+   ],
+   "lemma": ""
+  },
+  "inacio": {
+   "phone": "iˈnæsju",
+   "senses": [
+    "n. 伊纳西奥（人名；巴西总统卢拉全名的一部分）"
+   ],
+   "lemma": ""
+  },
+  "lula": {
+   "phone": "ˈluːlə",
+   "senses": [
+    "n. 卢拉（巴西总统卢拉的常用名；全名 Luiz Inacio Lula da Silva）"
+   ],
+   "lemma": ""
+  },
+  "da": {
+   "phone": "də",
+   "senses": [
+    "（葡萄牙语人名中的介词，相当于英语的 of，无实义；Luiz Inacio Lula da Silva）"
+   ],
+   "lemma": ""
+  },
+  "silva": {
+   "phone": "ˈsɪlvə",
+   "senses": [
+    "n. 席尔瓦（巴西总统卢拉的姓氏）"
+   ],
+   "lemma": ""
+  },
+  "mark": {
+   "phone": "mɑːk",
+   "senses": [
+    "n. 马克（人名；Mark Carney 马克·卡尼，加拿大总理）"
+   ],
+   "lemma": ""
+  },
+  "carney": {
+   "phone": "ˈkɑːni",
+   "senses": [
+    "n. 卡尼（Mark Carney，加拿大总理）"
+   ],
+   "lemma": ""
+  },
+  "claudia": {
+   "phone": "ˈklaʊdiə",
+   "senses": [
+    "n. 克劳迪娅（人名；Claudia Sheinbaum 克劳迪娅·辛鲍姆，墨西哥总统）"
+   ],
+   "lemma": ""
+  },
+  "sheinbaum": {
+   "phone": "ˈʃeɪnbaʊm",
+   "senses": [
+    "n. 辛鲍姆（Claudia Sheinbaum，墨西哥总统）"
+   ],
+   "lemma": ""
+  },
+  "us": {
+   "phone": "ˌjuː ˈes",
+   "senses": [
+    "abbr. 美国（United States 的缩写；US President 美国总统；文中不是代词 us「我们」）"
+   ],
+   "lemma": ""
+  },
+  "g": {
+   "phone": "dʒiː",
+   "senses": [
+    "n. 字母 G；（文中 G20 指二十国集团 Group of 20，由主要经济体组成的国际经济合作论坛）"
+   ],
+   "lemma": ""
+  },
+  "hit": {
+   "phone": "hɪt",
+   "senses": [
+    "v. 受到打击、遭受（hit 的过去分词，形式不变；all hit by... 即「都受到……的冲击」）"
+   ],
+   "lemma": ""
+  },
+  "following": {
+   "phone": "ˈfɒləʊɪŋ",
+   "senses": [
+    "prep. 在……之后（following talks 在会谈之后；不是形容词「接下来的」）"
+   ],
+   "lemma": ""
+  },
+  "measures": {
+   "phone": "ˈmeʒəz",
+   "senses": [
+    "n. 措施、手段（measure 的复数；trade measures 贸易措施；不是动词「测量」）"
+   ],
+   "lemma": "measure"
+  },
+  "sweeping": {
+   "phone": "ˈswiːpɪŋ",
+   "senses": [
+    "adj. 大范围的、全面的（sweeping tariffs 大范围加征的关税）"
+   ],
+   "lemma": ""
+  },
+  "critical": {
+   "phone": "ˈkrɪtɪkl",
+   "senses": [
+    "adj. 关键的、至关重要的（critical minerals 关键矿产；不是「批评的」）"
+   ],
+   "lemma": ""
+  },
+  "minerals": {
+   "phone": "ˈmɪnərəlz",
+   "senses": [
+    "n. 矿物、矿产（mineral 的复数；critical minerals 关键矿产）"
+   ],
+   "lemma": "mineral"
+  },
+  "ties": {
+   "phone": "taɪz",
+   "senses": [
+    "n. 关系、联系（tie 的复数；trade and investment ties 贸易与投资关系）"
+   ],
+   "lemma": "tie"
+  },
+  "summit": {
+   "phone": "ˈsʌmɪt",
+   "senses": [
+    "n. 峰会（a G20 summit 二十国集团峰会；不是「山顶」）"
+   ],
+   "lemma": ""
+  },
+  "sidelines": {
+   "phone": "ˈsaɪdlaɪnz",
+   "senses": [
+    "n. 场边、外围（on the sidelines of 在……期间、在……场外）"
+   ],
+   "lemma": "sideline"
+  },
+  "joint": {
+   "phone": "dʒɔɪnt",
+   "senses": [
+    "adj. 联合的、共同的（in a joint statement 在联合声明中）"
+   ],
+   "lemma": ""
+  },
+  "organized": {
+   "phone": "ˈɔːɡənaɪzd",
+   "senses": [
+    "adj. 有组织的（organized crime 有组织犯罪）"
+   ],
+   "lemma": ""
+  },
+  "combating": {
+   "phone": "ˈkɒmbætɪŋ",
+   "senses": [
+    "v. 打击、与……作斗争（combat 的现在分词，t 双写；combating organized crime 打击有组织犯罪）"
+   ],
+   "lemma": "combat"
+  },
+  "pledged": {
+   "phone": "pledʒd",
+   "senses": [
+    "v. 承诺、保证（pledge 的过去式；pledge to do sth 承诺做某事）"
+   ],
+   "lemma": "pledge"
+  },
+  "diversify": {
+   "phone": "daɪˈvɜːsɪfaɪ",
+   "senses": [
+    "v. 使多样化、使多元化（diversify their economic relationships 让经济关系更多元）"
+   ],
+   "lemma": ""
+  },
+  "deepen": {
+   "phone": "ˈdiːpən",
+   "senses": [
+    "v. 加深、深化（deepen trade and investment ties 深化贸易与投资关系）"
+   ],
+   "lemma": ""
+  },
+  "as": {
+   "phone": "æz; əz",
+   "senses": [
+    "conj. 随着、当……时；因为（引导状语从句；文中 as they seek... 即「随着/因为三国寻求……」，不是介词「作为」）"
+   ],
+   "lemma": ""
+  },
+  "framework": {
+   "phone": "ˈfreɪmwɜːk",
+   "senses": [
+    "n. 框架、框架协议（a new framework for cooperation 新的合作框架；不是建筑物「构架」）"
+   ],
+   "lemma": ""
+  },
+  "united": {
+   "phone": "juˈnaɪtɪd",
+   "senses": [
+    "adj. 联合的、合众的（the United States 美国；文中不是动词 unite「联合」的过去式）"
+   ],
+   "lemma": ""
+  },
+  "states": {
+   "phone": "steɪts",
+   "senses": [
+    "n. 州；国家（the United States 美国；文中不是「状态」，也不是动词「陈述」）"
+   ],
+   "lemma": "state"
+  },
+  "security": {
+   "phone": "sɪˈkjʊərəti",
+   "senses": [
+    "n. 安全、保障（food security 粮食安全；不是「保安部门」）"
+   ],
+   "lemma": ""
+  },
+  "chains": {
+   "phone": "tʃeɪnz",
+   "senses": [
+    "n. 链、链条（chain 的复数；supply chains 供应链，指从原料到成品的供应体系）"
+   ],
+   "lemma": "chain"
+  },
+  "relationships": {
+   "phone": "rɪˈleɪʃənʃɪps",
+   "senses": [
+    "n. 关系、联系（relationship 的复数；economic relationships 经济关系）"
+   ],
+   "lemma": "relationship"
+  },
+  "agreed": {
+   "phone": "əˈɡriːd",
+   "senses": [
+    "v. 达成一致、商定（agree 的过去式；agree on sth 就某事取得一致，agree to do sth 商定做某事）"
+   ],
+   "lemma": "agree"
+  }
+ },
+ "sentences": [
+  {
+   "en": "Brazil, Canada and Mexico agreed on Tuesday to deepen trade and investment ties and cooperate on critical minerals as they seek to diversify their economic relationships amid US President Donald Trump's sweeping tariffs on their goods.",
+   "zh": "巴西、加拿大和墨西哥周二同意深化贸易与投资关系，并在关键矿产领域开展合作；在美国总统特朗普对其商品大范围加征关税的背景下，三国正寻求让经济关系更加多元化。",
+   "grammar": "<b>主干</b>：Brazil, Canada and Mexico（并列主语）+ agreed（谓语）+ on Tuesday（时间状语）。agree on sth 表示「就某事取得一致」，agree to do sth 表示「商定、同意做某事」。<br><b>并列主语</b>：三个国家名并列作主语，and 单独成块标 <b>cc</b>（连词），谓语是复数概念。<br><b>to deepen ... and cooperate ...</b>：两个并列的<b>动词不定式短语作宾语</b>，说明三国商定的内容。to deepen 的宾语是 trade and investment ties（贸易与投资关系）：trade 与 investment 并列修饰 ties，and 单独成块标 cc；第二个不定式 cooperate 前省略了 to，与 deepen 并列；on critical minerals 是介词短语，说明合作的领域（关键矿产）。<br><b>as they seek to diversify their economic relationships</b>：as 引导<b>原因/时间状语从句</b>（随着、因为），从句内部再拆：从主 they / 从谓 seek / 目的状语 to diversify their economic relationships（seek to do sth 寻求做某事）。<br><b>amid US President Donald Trump's sweeping tariffs on their goods</b>：介词短语作<b>背景状语</b>，amid 意为「在……之中、在……背景下」；sweeping 是「大范围的、全面的」，sweeping tariffs 即大范围加征的关税。<br><b>时态</b>：一般过去时 agreed，报道周二已经发生的事。",
+   "parse": [
+    {
+     "t": "Brazil, ",
+     "r": "s",
+     "g": 0,
+     "lbl": "主语"
+    },
+    {
+     "t": "Canada ",
+     "r": "s",
+     "g": 0
+    },
+    {
+     "t": "and ",
+     "r": "cc",
+     "g": 1,
+     "lbl": "连词"
+    },
+    {
+     "t": "Mexico ",
+     "r": "s",
+     "g": 2,
+     "lbl": "主语"
+    },
+    {
+     "t": "agreed ",
+     "r": "v",
+     "g": 3,
+     "lbl": "谓语"
+    },
+    {
+     "t": "on Tuesday ",
+     "r": "m",
+     "g": 4,
+     "lbl": "时间状语"
+    },
+    {
+     "t": "to deepen ",
+     "r": "o",
+     "g": 5,
+     "lbl": "宾语（不定式）"
+    },
+    {
+     "t": "trade ",
+     "r": "o",
+     "g": 5
+    },
+    {
+     "t": "and ",
+     "r": "cc",
+     "g": 6,
+     "lbl": "连词"
+    },
+    {
+     "t": "investment ties ",
+     "r": "o",
+     "g": 7,
+     "lbl": "宾语"
+    },
+    {
+     "t": "and ",
+     "r": "cc",
+     "g": 8,
+     "lbl": "连词"
+    },
+    {
+     "t": "cooperate ",
+     "r": "o",
+     "g": 9,
+     "lbl": "宾语（并列不定式）"
+    },
+    {
+     "t": "on critical minerals ",
+     "r": "o",
+     "g": 9
+    },
+    {
+     "t": "as ",
+     "r": "c",
+     "g": 10,
+     "lbl": "原因状语从句"
+    },
+    {
+     "t": "they ",
+     "r": "cs",
+     "g": 11,
+     "lbl": "从主"
+    },
+    {
+     "t": "seek ",
+     "r": "cv",
+     "g": 12,
+     "lbl": "从谓"
+    },
+    {
+     "t": "to diversify ",
+     "r": "m",
+     "g": 13,
+     "lbl": "目的状语"
+    },
+    {
+     "t": "their economic relationships ",
+     "r": "m",
+     "g": 13
+    },
+    {
+     "t": "amid ",
+     "r": "m",
+     "g": 14,
+     "lbl": "背景状语"
+    },
+    {
+     "t": "US President Donald Trump's ",
+     "r": "m",
+     "g": 14
+    },
+    {
+     "t": "sweeping tariffs ",
+     "r": "m",
+     "g": 14
+    },
+    {
+     "t": "on their goods.",
+     "r": "m",
+     "g": 14
+    }
+   ]
+  },
+  {
+   "en": "The three nations, all hit by Trump's trade measures, announced a new framework for cooperation following talks between Brazilian President Luiz Inacio Lula da Silva, Canadian Prime Minister Mark Carney and Mexican President Claudia Sheinbaum on the sidelines of a G20 summit hosted by the United States.",
+   "zh": "这三个国家都受到特朗普贸易措施的冲击。在与巴西总统卢拉、加拿大总理卡尼和墨西哥总统辛鲍姆会谈之后，它们宣布了一项新的合作框架；会谈是在美国主办的一次二十国集团（G20）峰会期间举行的。",
+   "grammar": "<b>主干</b>：The three nations（主语）+ announced（谓语）+ a new framework（宾语）。<br><b>all hit by Trump's trade measures</b>：<b>过去分词短语作补充说明</b>（相当于非限制性定语从句 who were all hit by...），修饰主语 The three nations；hit 是过去分词「受到打击」，by 引出动作的执行者；trade measures 指贸易措施。<br><b>for cooperation</b>：介词短语作后置定语修饰 framework，a new framework for cooperation 即「新的合作框架」。<br><b>following talks ...</b>：following 是介词「在……之后」，整个介词短语作<b>时间状语</b>；talks 是名词「会谈」。between A, B and C 说明会谈在谁之间举行：三位领导人的头衔和姓名逐块切分，最后一位前的 and 单独成块标 <b>cc</b>。on the sidelines of a G20 summit 交代地点/场合「在二十国集团峰会场边」；on the sidelines of 是固定搭配，表示在大型会议期间或外围。<br><b>hosted by the United States</b>：<b>过去分词短语作后置定语</b>，修饰 a G20 summit——峰会「由美国主办」。<br><b>时态</b>：一般过去时 announced，叙述周二宣布的动作。",
+   "parse": [
+    {
+     "t": "The three nations, ",
+     "r": "s",
+     "g": 0,
+     "lbl": "主语"
+    },
+    {
+     "t": "all hit ",
+     "r": "m",
+     "g": 1,
+     "lbl": "补充说明（过去分词）"
+    },
+    {
+     "t": "by Trump's trade measures, ",
+     "r": "m",
+     "g": 1
+    },
+    {
+     "t": "announced ",
+     "r": "v",
+     "g": 2,
+     "lbl": "谓语"
+    },
+    {
+     "t": "a new framework ",
+     "r": "o",
+     "g": 3,
+     "lbl": "宾语"
+    },
+    {
+     "t": "for cooperation ",
+     "r": "o",
+     "g": 3
+    },
+    {
+     "t": "following ",
+     "r": "m",
+     "g": 4,
+     "lbl": "时间状语"
+    },
+    {
+     "t": "talks ",
+     "r": "m",
+     "g": 4
+    },
+    {
+     "t": "between ",
+     "r": "m",
+     "g": 5,
+     "lbl": "后置定语"
+    },
+    {
+     "t": "Brazilian President ",
+     "r": "m",
+     "g": 5
+    },
+    {
+     "t": "Luiz Inacio Lula da Silva, ",
+     "r": "m",
+     "g": 5
+    },
+    {
+     "t": "Canadian Prime Minister ",
+     "r": "m",
+     "g": 5
+    },
+    {
+     "t": "Mark Carney ",
+     "r": "m",
+     "g": 5
+    },
+    {
+     "t": "and ",
+     "r": "cc",
+     "g": 6,
+     "lbl": "连词"
+    },
+    {
+     "t": "Mexican President ",
+     "r": "m",
+     "g": 7,
+     "lbl": "后置定语"
+    },
+    {
+     "t": "Claudia Sheinbaum ",
+     "r": "m",
+     "g": 7
+    },
+    {
+     "t": "on the sidelines ",
+     "r": "m",
+     "g": 8,
+     "lbl": "地点状语"
+    },
+    {
+     "t": "of a G20 summit ",
+     "r": "m",
+     "g": 8
+    },
+    {
+     "t": "hosted ",
+     "r": "m",
+     "g": 9,
+     "lbl": "后置定语"
+    },
+    {
+     "t": "by the United States.",
+     "r": "m",
+     "g": 9
+    }
+   ]
+  },
+  {
+   "en": "In a joint statement, the leaders pledged to strengthen supply chains, expand investment and cooperate on food security, climate change and combating organized crime.",
+   "zh": "领导人们在联合声明中承诺，将加强供应链、扩大投资，并在粮食安全、气候变化和打击有组织犯罪方面开展合作。",
+   "grammar": "<b>主干</b>：the leaders（主语）+ pledged（谓语）+ 三个并列的不定式短语（宾语）。<br><b>In a joint statement</b>：介词短语作状语，交代消息来源和场合「在联合声明中」；joint 是「联合的、共同的」。<br><b>pledged to do sth</b>：pledge 是「承诺、保证」，后接不定式。三个并列不定式：to strengthen supply chains（加强供应链）、(to) expand investment（扩大投资）、and (to) cooperate on ...（并合作……）；后两个省略了 to，与第一个并列，and 单独成块标 <b>cc</b>。supply chains 是复合名词「供应链」。<br><b>on food security, climate change and combating organized crime</b>：介词 on 的宾语是三个并列成分：food security（粮食安全）、climate change（气候变化）、combating organized crime（打击有组织犯罪，动名词短语）；最后一项前的 and 单独成块标 cc。combat 意为「与……作斗争、打击」，organized crime 是「有组织犯罪」。<br><b>时态</b>：一般过去时 pledged，表示声明中已经作出的承诺。",
+   "parse": [
+    {
+     "t": "In a joint statement, ",
+     "r": "m",
+     "g": 0,
+     "lbl": "方式状语"
+    },
+    {
+     "t": "the leaders ",
+     "r": "s",
+     "g": 1,
+     "lbl": "主语"
+    },
+    {
+     "t": "pledged ",
+     "r": "v",
+     "g": 2,
+     "lbl": "谓语"
+    },
+    {
+     "t": "to strengthen ",
+     "r": "o",
+     "g": 3,
+     "lbl": "宾语（不定式）"
+    },
+    {
+     "t": "supply chains, ",
+     "r": "o",
+     "g": 3
+    },
+    {
+     "t": "expand ",
+     "r": "o",
+     "g": 4,
+     "lbl": "宾语（并列不定式）"
+    },
+    {
+     "t": "investment ",
+     "r": "o",
+     "g": 4
+    },
+    {
+     "t": "and ",
+     "r": "cc",
+     "g": 5,
+     "lbl": "连词"
+    },
+    {
+     "t": "cooperate ",
+     "r": "o",
+     "g": 6,
+     "lbl": "宾语（并列不定式）"
+    },
+    {
+     "t": "on food security, ",
+     "r": "o",
+     "g": 6
+    },
+    {
+     "t": "climate change ",
+     "r": "o",
+     "g": 6
+    },
+    {
+     "t": "and ",
+     "r": "cc",
+     "g": 7,
+     "lbl": "连词"
+    },
+    {
+     "t": "combating ",
+     "r": "o",
+     "g": 8,
+     "lbl": "动名词宾语"
+    },
+    {
+     "t": "organized crime.",
+     "r": "o",
+     "g": 8
+    }
+   ]
+  }
+ ]
+}

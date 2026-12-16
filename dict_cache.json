@@ -5854,5 +5854,137 @@
    "n. 落下，跌倒；（数量、水平、价格等的）下降，降低"
   ],
   "lemma": ""
+ },
+ "agreed": {
+  "phone": "əˈɡriːd",
+  "senses": [
+   "v. 同意，赞成（agree 的过去式和过去分词）",
+   "adj. 同意的，意见一致的；商定的，议定的，约定的"
+  ],
+  "lemma": "agree"
+ },
+ "investment": {
+  "phone": "ɪnˈvestmənt",
+  "senses": [
+   "n. 投资；值得买的东西"
+  ],
+  "lemma": ""
+ },
+ "cooperate": {
+  "phone": "kəʊˈɒpəreɪt",
+  "senses": [
+   "v. 合作，协作；配合，协助"
+  ],
+  "lemma": ""
+ },
+ "economic": {
+  "phone": "ˌiːkəˈnɒmɪk; ˌekəˈnɒmɪk",
+  "senses": [
+   "adj. 经济的，经济学的；有利可图的"
+  ],
+  "lemma": ""
+ },
+ "relationships": {
+  "phone": "rɪˈleʃənˈʃɪp",
+  "senses": [
+   "n. relationship 的复数（人际关系；情侣关系"
+  ],
+  "lemma": "relationship"
+ },
+ "tariffs": {
+  "phone": "ˈtærɪf",
+  "senses": [
+   "n. （税收）关税（tariff 的复数）"
+  ],
+  "lemma": "tariff"
+ },
+ "nations": {
+  "phone": "ˈneɪʃnz",
+  "senses": [
+   "n. 国家（nation 的复数）；民族，部族群体（nation 的复数）"
+  ],
+  "lemma": "nation"
+ },
+ "announced": {
+  "phone": "əˈnaʊnst",
+  "senses": [
+   "v. 宣布，宣告；通知",
+   "adj. 宣布的"
+  ],
+  "lemma": "announce"
+ },
+ "framework": {
+  "phone": "ˈfreɪmwɜːk",
+  "senses": [
+   "n. (建筑物或物体的）构架，结构；参照标准，准则"
+  ],
+  "lemma": ""
+ },
+ "cooperation": {
+  "phone": "kəʊˌɒpəˈreɪʃ(ə)n",
+  "senses": [
+   "n. 合作，协作；协助，配合"
+  ],
+  "lemma": ""
+ },
+ "talks": {
+  "phone": "tɔːks",
+  "senses": [
+   "n. （talk 的复数）会谈，谈判；谈话，交谈",
+   "v. （talk 的第三人称单数）说话，讲话；交谈"
+  ],
+  "lemma": "talk"
+ },
+ "hosted": {
+  "phone": "ˈhoʊstɪd",
+  "senses": [
+   "v. 主办，做……的东道主；做节目主持人"
+  ],
+  "lemma": "host"
+ },
+ "strengthen": {
+  "phone": "ˈstreŋ(k)θn",
+  "senses": [
+   "v. 使（情感、决心等）更强烈，使（关系）更加紧密；巩固（地位），加强（实力）"
+  ],
+  "lemma": ""
+ },
+ "supply": {
+  "phone": "səˈplaɪ",
+  "senses": [
+   "n. 供给量，储备；（商品、服务的）供应量",
+   "v. 供应，提供，供给；补充，填充"
+  ],
+  "lemma": ""
+ },
+ "chains": {
+  "phone": "tʃeɪnz",
+  "senses": [
+   "n. （chain 的复数）链条，链子；一连串，一系列",
+   "v. （chain 的第三人称单数形式）用链条系住；束缚"
+  ],
+  "lemma": "chain"
+ },
+ "expand": {
+  "phone": "ɪkˈspænd",
+  "senses": [
+   "v. 扩大，增加；扩展，发展"
+  ],
+  "lemma": ""
+ },
+ "climate": {
+  "phone": "ˈklaɪmət; ˈklaɪmɪt",
+  "senses": [
+   "n. 气候；气候区"
+  ],
+  "lemma": ""
+ },
+ "crime": {
+  "phone": "kraɪm",
+  "senses": [
+   "n. 罪，罪行；犯罪，犯罪活动",
+   "v. <英，非正式>（尤指在军队里）指控……有罪，判……有罪"
+  ],
+  "lemma": ""
  }
 }
