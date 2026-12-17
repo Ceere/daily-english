@@ -132,8 +132,24 @@ python scripts/build_all.py
 
 <!-- WORDS:BEGIN -->
 
-共 **97** 个词，按课程日期倒序。这一节由 `scripts/export_words.py` 自动生成，不需要手动维护。
+共 **108** 个词，按课程日期倒序。这一节由 `scripts/export_words.py` 自动生成，不需要手动维护。
 
+
+**2026-12-16**（11 词）
+
+| 词 | 音标 | 释义 |
+|---|---|---|
+| combating | /ˈkɒmbætɪŋ/ | 打击、与……作斗争 |
+| pledged | /pledʒd/ | 承诺、保证 |
+| summit | /ˈsʌmɪt/ | 峰会（a G20 summit 二十国集团峰会 |
+| sidelines | /ˈsaɪdlaɪnz/ | 场边、外围 |
+| hit | /hɪt/ | 受到打击、遭受 |
+| tariffs | /ˈtærɪf/ | （税收）关税（tariff 的复数） |
+| sweeping | /ˈswiːpɪŋ/ | 大范围的、全面的（sweeping tariffs 大范围加征的关税） |
+| diversify | /daɪˈvɜːsɪfaɪ/ | 使多样化、使多元化 |
+| critical minerals | /—/ | 关键矿产 |
+| ties | /taɪz/ | 关系、联系 |
+| brazil | /brəˈzɪl/ | 巴西（南美洲最大经济体 |
 
 **2026-12-13**（11 词）
 

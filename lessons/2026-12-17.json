@@ -1,0 +1,699 @@
+{
+ "title": "印尼央行连续第二个月加息：基准利率升至 6.25%，力挺被低估的印尼盾",
+ "date": "2026-12-17",
+ "topic": "经济 Economy",
+ "source": "Reuters · 2026-12-16",
+ "keywords": [
+  "consecutive",
+  "opting",
+  "undervalued",
+  "uncertainty",
+  "repurchase",
+  "hiked",
+  "forecasting",
+  "worst-performing"
+ ],
+ "phrases": [
+  {
+   "t": "benchmark interest rate",
+   "phone": "",
+   "senses": [
+    "基准利率（央行用来调节借贷成本的政策利率）"
+   ]
+  },
+  {
+   "t": "consecutive month",
+   "phone": "",
+   "senses": [
+    "连续第二个月（for a second consecutive month 连续第二个月）"
+   ]
+  },
+  {
+   "t": "basis points",
+   "phone": "",
+   "senses": [
+    "基点（利率或债券收益率的最小计量单位，1 个基点 = 0.01 个百分点）"
+   ]
+  },
+  {
+   "t": "hold steady",
+   "phone": "",
+   "senses": [
+    "保持不变、维持稳定（hold steady 指利率按兵不动）"
+   ]
+  },
+  {
+   "t": "emerging Asian currency",
+   "phone": "",
+   "senses": [
+    "亚洲新兴市场货币（emerging 新兴的）"
+   ]
+  }
+ ],
+ "glosses": {
+  "indonesia's": {
+   "phone": "ˌɪndəˈniːʒəz",
+   "senses": [
+    "印度尼西亚的（Indonesia 的所有格；文中 Indonesia's central bank 即印尼央行）"
+   ],
+   "lemma": ""
+  },
+  "indonesia": {
+   "phone": "ˌɪndəˈniːʒə",
+   "senses": [
+    "n. 印度尼西亚（东南亚国家；Bank Indonesia 即印度尼西亚银行，印尼央行）"
+   ],
+   "lemma": ""
+  },
+  "rupiah": {
+   "phone": "ruːˈpiːə",
+   "senses": [
+    "n. 印尼盾（印度尼西亚货币单位）"
+   ],
+   "lemma": ""
+  },
+  "reuters": {
+   "phone": "ˈrɔɪtəz",
+   "senses": [
+    "n. 路透社（国际通讯社；surveyed by Reuters 路透社调查的）"
+   ],
+   "lemma": ""
+  },
+  "benchmark": {
+   "phone": "ˈbentʃmɑːk",
+   "senses": [
+    "n./adj. 基准、基准的（benchmark interest rate 基准利率；benchmark rate 基准利率）"
+   ],
+   "lemma": ""
+  },
+  "interest": {
+   "phone": "ˈɪntrəst",
+   "senses": [
+    "n. 利息（interest rate 利率；文中不是「兴趣」）"
+   ],
+   "lemma": ""
+  },
+  "rate": {
+   "phone": "reɪt",
+   "senses": [
+    "n. 利率、比率（interest rate 利率；benchmark rate 基准利率）"
+   ],
+   "lemma": ""
+  },
+  "rates": {
+   "phone": "reɪts",
+   "senses": [
+    "n. 利率（rate 的复数；deposit facility and lending facility rates 存款便利与贷款便利利率）"
+   ],
+   "lemma": "rate"
+  },
+  "consecutive": {
+   "phone": "kənˈsekjətɪv",
+   "senses": [
+    "adj. 连续的、接连的（for a second consecutive month 连续第二个月）"
+   ],
+   "lemma": ""
+  },
+  "opting": {
+   "phone": "ˈɒptɪŋ",
+   "senses": [
+    "v. 选择、决定（opt 的现在分词；opt for sth 选择某事；文中作伴随状语）"
+   ],
+   "lemma": "opt"
+  },
+  "basis-point": {
+   "phone": "ˈbeɪsɪs pɔɪnt",
+   "senses": [
+    "n. 基点（利率单位，1 个基点 = 0.01 个百分点；25-basis-point hike 加息 25 个基点）"
+   ],
+   "lemma": ""
+  },
+  "basis": {
+   "phone": "ˈbeɪsɪs",
+   "senses": [
+    "n. 基础、基准（a 25-basis-point hike 中的 basis-point 即「基点」；150 basis points 150 个基点）"
+   ],
+   "lemma": ""
+  },
+  "points": {
+   "phone": "pɔɪnts",
+   "senses": [
+    "n. 点、基点（point 的复数；basis points 基点，1 点 = 0.01 个百分点）"
+   ],
+   "lemma": "point"
+  },
+  "bps": {
+   "phone": "ˌbiː piː ˈes",
+   "senses": [
+    "abbr. 基点（basis points 的缩写；25 bps 即 25 个基点、0.25 个百分点）"
+   ],
+   "lemma": ""
+  },
+  "hike": {
+   "phone": "haɪk",
+   "senses": [
+    "n. 加息、上调（利率）；大幅提高（a 25-basis-point hike 加息 25 个基点；不是「徒步旅行」）"
+   ],
+   "lemma": ""
+  },
+  "hiked": {
+   "phone": "haɪkt",
+   "senses": [
+    "v. 上调、提高（hike 的过去分词；were hiked 被上调、被加息）"
+   ],
+   "lemma": "hike"
+  },
+  "defend": {
+   "phone": "dɪˈfend",
+   "senses": [
+    "v. 捍卫、保卫、支撑（defend the rupiah 捍卫印尼盾汇率）"
+   ],
+   "lemma": ""
+  },
+  "undervalued": {
+   "phone": "ˌʌndəˈvæljuːd",
+   "senses": [
+    "adj. 被低估的、币值偏低的（an undervalued rupiah 被低估的印尼盾）"
+   ],
+   "lemma": ""
+  },
+  "uncertainty": {
+   "phone": "ʌnˈsɜːtnti",
+   "senses": [
+    "n. 不确定性（global market uncertainty 全球市场不确定性）"
+   ],
+   "lemma": ""
+  },
+  "reverse": {
+   "phone": "rɪˈvɜːs",
+   "senses": [
+    "n./adj. 逆、反向的（reverse repurchase 逆回购；reverse repurchase rate 逆回购利率）"
+   ],
+   "lemma": ""
+  },
+  "repurchase": {
+   "phone": "ˌriːˈpɜːtʃəs",
+   "senses": [
+    "n. 回购（repurchase 回购；reverse repurchase rate 逆回购利率，央行向银行体系回收流动性的工具利率）"
+   ],
+   "lemma": ""
+  },
+  "surveyed": {
+   "phone": "səˈveɪd",
+   "senses": [
+    "v. 调查、受访（survey 的过去分词；economists surveyed by Reuters 路透社调查的经济学家）"
+   ],
+   "lemma": "survey"
+  },
+  "hold": {
+   "phone": "həʊld",
+   "senses": [
+    "v. 保持、维持（hold steady 保持不变，指利率按兵不动）"
+   ],
+   "lemma": ""
+  },
+  "steady": {
+   "phone": "ˈstedi",
+   "senses": [
+    "adj. 稳定的、不变的（hold steady 保持不变）"
+   ],
+   "lemma": ""
+  },
+  "rest": {
+   "phone": "rest",
+   "senses": [
+    "n. 其余部分、其余的人（the rest 其余的经济学家；不是「休息」）"
+   ],
+   "lemma": ""
+  },
+  "forecasting": {
+   "phone": "ˈfɔːkɑːstɪŋ",
+   "senses": [
+    "v. 预测、预计（forecast 的现在分词；forecasting a 25 bps increase 预计加息 25 个基点）"
+   ],
+   "lemma": "forecast"
+  },
+  "overnight": {
+   "phone": "ˌəʊvəˈnaɪt",
+   "senses": [
+    "adj. 隔夜的（overnight deposit facility 隔夜存款便利工具）"
+   ],
+   "lemma": ""
+  },
+  "deposit": {
+   "phone": "dɪˈpɒzɪt",
+   "senses": [
+    "n. 存款（deposit facility 存款便利工具；不是动词「存放」）"
+   ],
+   "lemma": ""
+  },
+  "facility": {
+   "phone": "fəˈsɪləti",
+   "senses": [
+    "n. 便利工具、安排（deposit facility 存款便利工具；lending facility 贷款便利工具；不是「设施、场所」）"
+   ],
+   "lemma": ""
+  },
+  "lending": {
+   "phone": "ˈlendɪŋ",
+   "senses": [
+    "adj./n. 贷款的、放贷（lending facility 贷款便利工具）"
+   ],
+   "lemma": ""
+  },
+  "respectively": {
+   "phone": "rɪˈspektɪvli",
+   "senses": [
+    "adv. 分别地、各自地（表示前后数字一一对应）"
+   ],
+   "lemma": ""
+  },
+  "as": {
+   "phone": "æz; əz",
+   "senses": [
+    "conj. 随着、当……时；因为（引导状语从句；文中 as it bids to defend... 即「随着/在它力图捍卫……之际」，不是介词「作为」）"
+   ],
+   "lemma": ""
+  },
+  "may": {
+   "phone": "meɪ",
+   "senses": [
+    "n. 五月（May，首字母大写，指 5 月；since May 自 5 月以来；不是情态动词「可能」）"
+   ],
+   "lemma": ""
+  },
+  "bids": {
+   "phone": "bɪdz",
+   "senses": [
+    "v. 力图、努力争取（bid 的第三人称单数；bid to do sth 力图做某事，此处不是「出价、投标」）"
+   ],
+   "lemma": "bid"
+  },
+  "worst-performing": {
+   "phone": "ˌwɜːst pəˈfɔːmɪŋ",
+   "senses": [
+    "adj. 表现最差的（worst-performing emerging Asian currency 表现最差的亚洲新兴市场货币）"
+   ],
+   "lemma": ""
+  },
+  "emerging": {
+   "phone": "ɪˈmɜːdʒɪŋ",
+   "senses": [
+    "adj. 新兴的（emerging markets 新兴市场；emerging Asian currency 亚洲新兴市场货币）"
+   ],
+   "lemma": ""
+  },
+  "asian": {
+   "phone": "ˈeɪʃn",
+   "senses": [
+    "adj. 亚洲的（Asian currency 亚洲货币）"
+   ],
+   "lemma": ""
+  },
+  "currency": {
+   "phone": "ˈkʌrənsi",
+   "senses": [
+    "n. 货币（emerging Asian currency 亚洲新兴市场货币）"
+   ],
+   "lemma": ""
+  },
+  "to": {
+   "phone": "tuː; tə",
+   "senses": [
+    "prep. 到、至（to 6.25% 上调至 6.25%）；不定式符号（to defend / to hold steady 中 to 引导不定式，表目的或作宾补）"
+   ],
+   "lemma": ""
+  },
+  "for": {
+   "phone": "fɔː(r); fə(r)",
+   "senses": [
+    "prep. 持续（一段时间）（for a second consecutive month 连续第二个月）；为了；对"
+   ],
+   "lemma": ""
+  },
+  "on": {
+   "phone": "ɒn",
+   "senses": [
+    "prep. 在（某一天、某日）（on Wednesday 在周三）；在……上"
+   ],
+   "lemma": ""
+  },
+  "with": {
+   "phone": "wɪð",
+   "senses": [
+    "prep. 随着、在……情况下（with the rest forecasting... 为 with 复合结构/独立主格，作伴随状语）；和……一起"
+   ],
+   "lemma": ""
+  },
+  "had": {
+   "phone": "hæd; həd",
+   "senses": [
+    "aux. 已经（与过去分词构成过去完成时；had expected 表示在加息前市场早已预计）；v. 有（have 的过去式/过去分词）"
+   ],
+   "lemma": ""
+  },
+  "has": {
+   "phone": "hæz; həz",
+   "senses": [
+    "aux. 已经（与过去分词构成现在完成时；has raised 表示从 5 月至今已累计上调）；v. 有（have 的第三人称单数）"
+   ],
+   "lemma": ""
+  },
+  "what": {
+   "phone": "wɒt",
+   "senses": [
+    "pron. 所……的事物（what it said 即「它所说的话」，what 引导宾语从句并在从句中作 said 的宾语）；什么"
+   ],
+   "lemma": ""
+  },
+  "day": {
+   "phone": "deɪ",
+   "senses": [
+    "n. 天、日（7-day reverse repurchase rate 7 天期逆回购利率）；白天"
+   ],
+   "lemma": ""
+  }
+ },
+ "sentences": [
+  {
+   "en": "Indonesia's central bank raised its benchmark interest rate for a second consecutive month on Wednesday, opting for a 25-basis-point hike to defend what it said was an undervalued rupiah amid global market uncertainty.",
+   "zh": "印尼央行周三连续第二个月上调基准利率，选择加息 25 个基点，以捍卫其所说的被低估的印尼盾；此举正值全球市场充满不确定性之际。",
+   "grammar": "<b>主干</b>：Indonesia's central bank（主语）+ raised（谓语）+ its benchmark interest rate（宾语）。raise 在这里是「上调、提高」，benchmark interest rate 即「基准利率」。<br><b>for a second consecutive month</b>：介词短语作<b>时间状语</b>；consecutive 是「连续的」，for a second consecutive month 表示「连续第二个月」，说明这次加息并非一次性动作。<br><b>on Wednesday</b>：时间状语，交代加息宣布的日期。<br><b>opting for a 25-basis-point hike</b>：现在分词短语作<b>伴随状语</b>，补充说明央行是以「选择加息 25 个基点」的方式行动的；opt for sth 意为「选择某事」，hike 在财经语境指「加息」，basis point 是「基点」，1 个基点等于 0.01 个百分点。<br><b>to defend ...</b>：不定式短语作<b>目的状语</b>，说明加息的目的是捍卫印尼盾；defend 的宾语是一个<b>宾语从句</b> what it said was an undervalued rupiah——what 引导从句并在从句中作 said 的宾语，it 是从句主语，said 是从句谓语，was 后接表语 an undervalued rupiah（被低估的印尼盾）。<br><b>amid global market uncertainty</b>：介词短语作<b>背景/原因状语</b>，amid 意为「在……之中、在……背景下」。<br><b>时态</b>：一般过去时 raised，报道周三已经宣布的决定；opting 与主句动作同时发生。",
+   "parse": [
+    {
+     "t": "Indonesia's central bank ",
+     "r": "s",
+     "g": 0,
+     "lbl": "主语"
+    },
+    {
+     "t": "raised ",
+     "r": "v",
+     "g": 1,
+     "lbl": "谓语"
+    },
+    {
+     "t": "its benchmark interest rate ",
+     "r": "o",
+     "g": 2,
+     "lbl": "宾语"
+    },
+    {
+     "t": "for a second consecutive month ",
+     "r": "m",
+     "g": 3,
+     "lbl": "时间状语"
+    },
+    {
+     "t": "on Wednesday, ",
+     "r": "m",
+     "g": 4,
+     "lbl": "时间状语"
+    },
+    {
+     "t": "opting for ",
+     "r": "m",
+     "g": 5,
+     "lbl": "伴随状语"
+    },
+    {
+     "t": "a 25-basis-point hike ",
+     "r": "m",
+     "g": 5
+    },
+    {
+     "t": "to defend ",
+     "r": "m",
+     "g": 5,
+     "lbl": "目的状语"
+    },
+    {
+     "t": "what ",
+     "r": "c",
+     "g": 6,
+     "lbl": "宾语从句"
+    },
+    {
+     "t": "it ",
+     "r": "cs",
+     "g": 7,
+     "lbl": "从主"
+    },
+    {
+     "t": "said ",
+     "r": "cv",
+     "g": 8,
+     "lbl": "从谓"
+    },
+    {
+     "t": "was ",
+     "r": "cv",
+     "g": 9,
+     "lbl": "从谓"
+    },
+    {
+     "t": "an undervalued rupiah ",
+     "r": "cp",
+     "g": 10,
+     "lbl": "从表"
+    },
+    {
+     "t": "amid ",
+     "r": "m",
+     "g": 11,
+     "lbl": "背景状语"
+    },
+    {
+     "t": "global market uncertainty.",
+     "r": "m",
+     "g": 11
+    }
+   ]
+  },
+  {
+   "en": "Bank Indonesia raised the benchmark 7-day reverse repurchase rate to 6.25%.",
+   "zh": "印尼央行将 7 天期逆回购基准利率上调至 6.25%。",
+   "grammar": "<b>主干</b>：Bank Indonesia（主语，印尼央行）+ raised（谓语）+ the benchmark 7-day reverse repurchase rate（宾语）+ to 6.25%（介词短语作<b>结果状语</b>，表示上调后的水平）。<br><b>Benchmark 7-day reverse repurchase rate</b>：专有名词短语，即「7 天期逆回购基准利率」，是印尼央行最主要政策利率；reverse repurchase 是「逆回购」，央行借此调节银行体系的流动性。<br><b>时态</b>：一般过去时 raised，与上句同日宣布的动作；数字 6.25% 前的 to 表示「调至」。",
+   "parse": [
+    {
+     "t": "Bank Indonesia ",
+     "r": "s",
+     "g": 0,
+     "lbl": "主语"
+    },
+    {
+     "t": "raised ",
+     "r": "v",
+     "g": 1,
+     "lbl": "谓语"
+    },
+    {
+     "t": "the benchmark 7-day reverse repurchase rate ",
+     "r": "o",
+     "g": 2,
+     "lbl": "宾语"
+    },
+    {
+     "t": "to 6.25%.",
+     "r": "m",
+     "g": 3,
+     "lbl": "结果状语"
+    }
+   ]
+  },
+  {
+   "en": "More than 60% of economists surveyed by Reuters had expected it to hold steady, with the rest forecasting a 25 bps increase.",
+   "zh": "路透社调查的经济学家中，超过 60% 此前预计印尼央行会按兵不动，其余人则预计会加息 25 个基点。",
+   "grammar": "<b>主干</b>：More than 60% of economists（主语）+ had expected（谓语）+ it（宾语）+ to hold steady（宾语补足语）。<br><b>More than 60% of economists</b>：百分比作主语中心，of economists 说明范围；hold steady 是固定搭配「保持不变」，这里指利率按兵不动。<br><b>surveyed by Reuters</b>：过去分词短语作<b>后置定语</b>，修饰 economists——这些经济学家是「被路透社调查的」。<br><b>had expected</b>：过去完成时，表示在央行周三宣布加息之前，市场早已形成预期（过去的过去）。<br><b>with the rest forecasting a 25 bps increase</b>：with + 名词 + 现在分词的<b>独立主格结构</b>，作<b>伴随状语</b>，补充说明另一部分人的预期；the rest 指「其余的人」，forecast 是「预计」，bps 是 basis points（基点）的缩写。<br><b>时态</b>：主句用过去完成时 had expected，与从句动作的先后关系清楚。",
+   "parse": [
+    {
+     "t": "More than 60% of economists ",
+     "r": "s",
+     "g": 0,
+     "lbl": "主语"
+    },
+    {
+     "t": "surveyed ",
+     "r": "m",
+     "g": 1,
+     "lbl": "后置定语"
+    },
+    {
+     "t": "by Reuters ",
+     "r": "m",
+     "g": 1
+    },
+    {
+     "t": "had expected ",
+     "r": "v",
+     "g": 2,
+     "lbl": "谓语"
+    },
+    {
+     "t": "it ",
+     "r": "o",
+     "g": 3,
+     "lbl": "宾语"
+    },
+    {
+     "t": "to hold steady, ",
+     "r": "o",
+     "g": 4,
+     "lbl": "宾补"
+    },
+    {
+     "t": "with ",
+     "r": "m",
+     "g": 5,
+     "lbl": "伴随状语"
+    },
+    {
+     "t": "the rest ",
+     "r": "m",
+     "g": 5
+    },
+    {
+     "t": "forecasting ",
+     "r": "m",
+     "g": 5
+    },
+    {
+     "t": "a 25 bps increase.",
+     "r": "m",
+     "g": 5
+    }
+   ]
+  },
+  {
+   "en": "Its overnight deposit facility and lending facility rates were also hiked by the same amount to 5.50% and 7.00% respectively.",
+   "zh": "该行的隔夜存款便利利率和贷款便利利率也以同样幅度上调，分别升至 5.50% 和 7.00%。",
+   "grammar": "<b>主干</b>：Its overnight deposit facility and lending facility rates（并列主语）+ were hiked（谓语，被动语态）+ by the same amount（程度/幅度状语）。<br><b>并列主语</b>：Its overnight deposit facility（隔夜存款便利工具）与 lending facility rates（贷款便利利率）由 and 连接，and 单独成块标 <b>cc</b>；谓语的复数 were 与并列主语一致。<br><b>were also hiked</b>：一般过去时的<b>被动语态</b>，利率是「被上调」的；hike 作动词意为「上调」。<br><b>by the same amount</b>：by 表示幅度「以……之差」，the same amount 指与基准利率同样的 25 个基点。<br><b>to 5.50% and 7.00% respectively</b>：to 表示上调后的水平，两个百分比并列，and 单独成块标 cc，respectively 是「分别地」，表示 5.50% 对应存款便利利率、7.00% 对应贷款便利利率。<br><b>时态语态</b>：一般过去时被动 were hiked，与主句 raised 同时。",
+   "parse": [
+    {
+     "t": "Its overnight deposit facility ",
+     "r": "s",
+     "g": 0,
+     "lbl": "主语"
+    },
+    {
+     "t": "and ",
+     "r": "cc",
+     "g": 1,
+     "lbl": "连词"
+    },
+    {
+     "t": "lending facility rates ",
+     "r": "s",
+     "g": 2,
+     "lbl": "主语"
+    },
+    {
+     "t": "were also hiked ",
+     "r": "v",
+     "g": 3,
+     "lbl": "谓语（被动）"
+    },
+    {
+     "t": "by the same amount ",
+     "r": "m",
+     "g": 4,
+     "lbl": "幅度状语"
+    },
+    {
+     "t": "to 5.50% ",
+     "r": "m",
+     "g": 5,
+     "lbl": "结果状语"
+    },
+    {
+     "t": "and ",
+     "r": "cc",
+     "g": 6,
+     "lbl": "连词"
+    },
+    {
+     "t": "7.00% ",
+     "r": "m",
+     "g": 7
+    },
+    {
+     "t": "respectively.",
+     "r": "m",
+     "g": 7
+    }
+   ]
+  },
+  {
+   "en": "The central bank has raised the benchmark rate by 150 basis points since May as it bids to defend the rupiah, the worst-performing emerging Asian currency.",
+   "zh": "自 5 月以来，该央行已累计上调基准利率 150 个基点，力图捍卫印尼盾——今年表现最差的亚洲新兴市场货币。",
+   "grammar": "<b>主干</b>：The central bank（主语）+ has raised（谓语，现在完成时）+ the benchmark rate（宾语）。<br><b>by 150 basis points</b>：by 表示变动幅度「相差……」，150 basis points 即 150 个基点（1.5 个百分点）。<br><b>since May</b>：介词短语作<b>时间状语</b>，since + 时间点是现在完成时的典型标志，表示动作从 5 月持续到现在；May 首字母大写，指「五月」。<br><b>as it bids to defend the rupiah</b>：as 引导<b>时间/原因状语从句</b>（随着、因为），as 单独成块标 c；从句内部：从主 it / 从谓 bids / 目的状语 to defend the rupiah；bid to do sth 意为「力图、争取做某事」。<br><b>the worst-performing emerging Asian currency</b>：名词短语作 rupiah 的<b>同位语</b>，说明印尼盾是表现最差的亚洲新兴市场货币；worst-performing 是「表现最差的」，emerging 是「新兴的」。<br><b>时态</b>：现在完成时 has raised，强调从 5 月至今的累计结果。",
+   "parse": [
+    {
+     "t": "The central bank ",
+     "r": "s",
+     "g": 0,
+     "lbl": "主语"
+    },
+    {
+     "t": "has raised ",
+     "r": "v",
+     "g": 1,
+     "lbl": "谓语"
+    },
+    {
+     "t": "the benchmark rate ",
+     "r": "o",
+     "g": 2,
+     "lbl": "宾语"
+    },
+    {
+     "t": "by 150 basis points ",
+     "r": "m",
+     "g": 3,
+     "lbl": "幅度状语"
+    },
+    {
+     "t": "since May ",
+     "r": "m",
+     "g": 4,
+     "lbl": "时间状语"
+    },
+    {
+     "t": "as ",
+     "r": "c",
+     "g": 5,
+     "lbl": "时间状语从句"
+    },
+    {
+     "t": "it ",
+     "r": "cs",
+     "g": 6,
+     "lbl": "从主"
+    },
+    {
+     "t": "bids ",
+     "r": "cv",
+     "g": 7,
+     "lbl": "从谓"
+    },
+    {
+     "t": "to defend ",
+     "r": "m",
+     "g": 8,
+     "lbl": "目的状语"
+    },
+    {
+     "t": "the rupiah, ",
+     "r": "m",
+     "g": 8
+    },
+    {
+     "t": "the worst-performing emerging Asian currency.",
+     "r": "o",
+     "g": 9,
+     "lbl": "同位语"
+    }
+   ]
+  }
+ ]
+}
