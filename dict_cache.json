@@ -6012,5 +6012,90 @@
    "adv. 同样"
   ],
   "lemma": ""
+ },
+ "shortly": {
+  "phone": "ˈʃɔːtli",
+  "senses": [
+   "adv. 不久，很快，立刻；简短地，扼要地"
+  ],
+  "lemma": ""
+ },
+ "monetary": {
+  "phone": "ˈmʌnɪtri",
+  "senses": [
+   "adj. 货币的，金融的；能用金钱衡量的"
+  ],
+  "lemma": ""
+ },
+ "among": {
+  "phone": "əˈmʌŋ",
+  "senses": [
+   "prep. 在……当中，周围是；与……在一起"
+  ],
+  "lemma": ""
+ },
+ "evidence": {
+  "phone": "ˈevɪdəns; ˈevədəns",
+  "senses": [
+   "n. 根据，证明；（呈上法庭的）证据，证词",
+   "v. 证实，证明"
+  ],
+  "lemma": ""
+ },
+ "then": {
+  "phone": "ðen",
+  "senses": [
+   "adv. （指过去）当时，（指将来）到那时；接下来，然后",
+   "adj. 当时（任职等）的"
+  ],
+  "lemma": ""
+ },
+ "although": {
+  "phone": "ɔːlˈðəʊ",
+  "senses": [
+   "conj. 虽然，尽管；但是，然而"
+  ],
+  "lemma": ""
+ },
+ "soon": {
+  "phone": "suːn",
+  "senses": [
+   "adv. 很快，马上，不久；早，快"
+  ],
+  "lemma": ""
+ },
+ "possible": {
+  "phone": "ˈpɒsəb(ə)l",
+  "senses": [
+   "adj. 可能的，可能做到的；可能发生的，可能存在的",
+   "n. 可能适合的人（事物）；可能性，能完成的事（the possible）"
+  ],
+  "lemma": ""
+ },
+ "losing": {
+  "phone": "ˈluːzɪŋ",
+  "senses": [
+   "v. 失去；损失（lose 的 ing 形式）",
+   "n. 失败，失利；损失，丧失",
+   "adj. 输的，失败的；亏损的"
+  ],
+  "lemma": "lose"
+ },
+ "half": {
+  "phone": "hɑːf",
+  "senses": [
+   "n. 一半，二分之一；半场，半局",
+   "pron. 一半；（时间）……点半（=half past）",
+   "det. 一半"
+  ],
+  "lemma": ""
+ },
+ "value": {
+  "phone": "ˈvæljuː",
+  "senses": [
+   "n. 价值；等值，等价，物有所值",
+   "v. 尊重，重视；给……估价，给……定价"
+  ],
+  "lemma": ""
  }
 }

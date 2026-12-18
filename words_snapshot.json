@@ -1,5 +1,68 @@
 [
   {
+    "word": "bids",
+    "phone": "bɪdz",
+    "senses": [
+      "v. 力图、努力争取（bid 的第三人称单数；bid to do sth 力图做某事，此处不是「出价、投标」）"
+    ],
+    "lesson_date": "2026-12-17",
+    "created_at": "2026-12-17T09:00:39.788478+08:00"
+  },
+  {
+    "word": "facility",
+    "phone": "fəˈsɪləti",
+    "senses": [
+      "n. 便利工具、安排（deposit facility 存款便利工具；lending facility 贷款便利工具；不是「设施、场所」）"
+    ],
+    "lesson_date": "2026-12-17",
+    "created_at": "2026-12-17T08:59:52.812194+08:00"
+  },
+  {
+    "word": "reuters",
+    "phone": "ˈrɔɪtəz",
+    "senses": [
+      "n. 路透社（国际通讯社；surveyed by Reuters 路透社调查的）"
+    ],
+    "lesson_date": "2026-12-17",
+    "created_at": "2026-12-17T08:59:29.228734+08:00"
+  },
+  {
+    "word": "rupiah",
+    "phone": "ruːˈpiːə",
+    "senses": [
+      "n. 印尼盾（印度尼西亚货币单位）"
+    ],
+    "lesson_date": "2026-12-17",
+    "created_at": "2026-12-17T08:58:56.876229+08:00"
+  },
+  {
+    "word": "undervalued",
+    "phone": "ˌʌndəˈvæljuːd",
+    "senses": [
+      "adj. 被低估的、币值偏低的（an undervalued rupiah 被低估的印尼盾）"
+    ],
+    "lesson_date": "2026-12-17",
+    "created_at": "2026-12-17T08:58:51.305665+08:00"
+  },
+  {
+    "word": "hike",
+    "phone": "haɪk",
+    "senses": [
+      "n. 加息、上调（利率）；大幅提高（a 25-basis-point hike 加息 25 个基点；不是「徒步旅行」）"
+    ],
+    "lesson_date": "2026-12-17",
+    "created_at": "2026-12-17T08:58:39.337383+08:00"
+  },
+  {
+    "word": "consecutive month",
+    "phone": "",
+    "senses": [
+      "连续第二个月（for a second consecutive month 连续第二个月）"
+    ],
+    "lesson_date": "2026-12-17",
+    "created_at": "2026-12-17T08:58:20.734482+08:00"
+  },
+  {
     "word": "combating",
     "phone": "ˈkɒmbætɪŋ",
     "senses": [

@@ -1,0 +1,686 @@
+{
+ "title": "英国央行意外按下加息暂停键：5 比 4 维持利率 4.0%，英镑与国债收益率应声回落",
+ "date": "2026-12-18",
+ "topic": "经济 Economy",
+ "source": "Reuters · 2026-12-17",
+ "keywords": [
+  "mirroring",
+  "maintain",
+  "back-to-back",
+  "justify",
+  "slumped",
+  "gilt",
+  "yields",
+  "basis"
+ ],
+ "phrases": [
+  {
+   "t": "holding off on a hike",
+   "phone": "",
+   "senses": [
+    "暂缓加息（hold off on sth 暂缓、推迟做某事；a hike 在财经语境指一次加息）"
+   ]
+  },
+  {
+   "t": "back-to-back increase",
+   "phone": "",
+   "senses": [
+    "连续第二次上调（back-to-back 背靠背的、紧接着的；这里指 11 月刚加息、本月再接一次）"
+   ]
+  },
+  {
+   "t": "as soon as February",
+   "phone": "",
+   "senses": [
+    "最早在明年 2 月（as soon as + 时间名词 = 最早在……）"
+   ]
+  },
+  {
+   "t": "gilt yields",
+   "phone": "",
+   "senses": [
+    "英国国债收益率（gilt 是英国政府债券的俗称；yield 收益率）"
+   ]
+  },
+  {
+   "t": "by as much as",
+   "phone": "",
+   "senses": [
+    "多达……（by 表示变动的幅度；as much as five basis points 跌幅多达 5 个基点）"
+   ]
+  }
+ ],
+ "glosses": {
+  "boe's": {
+   "phone": "ˌbiː əʊ ˈiːz",
+   "senses": [
+    "英国央行的（Bank of England 的所有格缩写；BoE 即英国央行、英格兰银行）"
+   ],
+   "lemma": ""
+  },
+  "mpc": {
+   "phone": "ˌem piː ˈsiː",
+   "senses": [
+    "n. 货币政策委员会（Monetary Policy Committee 的缩写，英国央行负责制定利率的机构）"
+   ],
+   "lemma": ""
+  },
+  "andrew": {
+   "phone": "ˈændruː",
+   "senses": [
+    "安德鲁（Andrew Bailey 安德鲁·贝利，英国央行行长）"
+   ],
+   "lemma": ""
+  },
+  "bailey": {
+   "phone": "ˈbeɪli",
+   "senses": [
+    "贝利（英国央行行长 Andrew Bailey 的姓）"
+   ],
+   "lemma": ""
+  },
+  "governor": {
+   "phone": "ˈɡʌvənə(r)",
+   "senses": [
+    "n. （央行的）行长；总督、州长（文中 Governor Andrew Bailey 即英国央行行长贝利）"
+   ],
+   "lemma": ""
+  },
+  "us": {
+   "phone": "ˌjuː ˈes",
+   "senses": [
+    "abbr. 美国（United States 的缩写；文中 the US Federal Reserve 即美联储，不是「我们」）"
+   ],
+   "lemma": ""
+  },
+  "federal": {
+   "phone": "ˈfedərəl",
+   "senses": [
+    "adj. 联邦的（Federal Reserve 美国联邦储备委员会，即美国央行、美联储）"
+   ],
+   "lemma": ""
+  },
+  "reserve": {
+   "phone": "rɪˈzɜːv",
+   "senses": [
+    "n. 储备（Federal Reserve 美联储，美国中央银行）；预订、保留"
+   ],
+   "lemma": ""
+  },
+  "sterling": {
+   "phone": "ˈstɜːlɪŋ",
+   "senses": [
+    "n. 英镑（英国货币，也指英镑汇率）"
+   ],
+   "lemma": ""
+  },
+  "gilt": {
+   "phone": "ɡɪlt",
+   "senses": [
+    "n. 英国国债（gilt-edged bond 的简称，英国政府发行的债券）；镀金"
+   ],
+   "lemma": ""
+  },
+  "yields": {
+   "phone": "jiːldz",
+   "senses": [
+    "n. 收益率（yield 的复数，指债券收益率；不是「产量」）"
+   ],
+   "lemma": "yield"
+  },
+  "hike": {
+   "phone": "haɪk",
+   "senses": [
+    "n. 加息、上调利率（a hike 一次加息；不是「徒步旅行」）"
+   ],
+   "lemma": ""
+  },
+  "rate": {
+   "phone": "reɪt",
+   "senses": [
+    "n. 利率（Bank Rate 英国央行基准利率；interest rate 利率）"
+   ],
+   "lemma": ""
+  },
+  "rates": {
+   "phone": "reɪts",
+   "senses": [
+    "n. 利率（rate 的复数；raised rates 加息）"
+   ],
+   "lemma": "rate"
+  },
+  "bank": {
+   "phone": "bæŋk",
+   "senses": [
+    "n. 银行（Bank Rate 英国央行基准利率；the European Central Bank 欧洲中央银行）"
+   ],
+   "lemma": ""
+  },
+  "basis": {
+   "phone": "ˈbeɪsɪs",
+   "senses": [
+    "n. 基础；basis points 基点（利率、收益率的计量单位，1 个基点 = 0.01 个百分点）"
+   ],
+   "lemma": ""
+  },
+  "points": {
+   "phone": "pɔɪnts",
+   "senses": [
+    "n. 点（point 的复数；basis points 基点、百分点）"
+   ],
+   "lemma": "point"
+  },
+  "back-to-back": {
+   "phone": "ˌbæk tə ˈbæk",
+   "senses": [
+    "adj. 连续的、紧接着的（a back-to-back increase 连续第二次加息）"
+   ],
+   "lemma": ""
+  },
+  "justify": {
+   "phone": "ˈdʒʌstɪfaɪ",
+   "senses": [
+    "v. 证明……正当；成为……的充分理由（does not justify a back-to-back increase 不足以成为连续加息的理由）"
+   ],
+   "lemma": ""
+  },
+  "slumped": {
+   "phone": "slʌmpt",
+   "senses": [
+    "v. 暴跌、大幅下滑（slump 的过去式；Sterling slumped 英镑大幅走软）"
+   ],
+   "lemma": "slump"
+  },
+  "mirroring": {
+   "phone": "ˈmɪrərɪŋ",
+   "senses": [
+    "v. 与……如出一辙、呼应（mirror 的现在分词；mirroring last week's move by the Fed 与美联储上周的行动相仿）"
+   ],
+   "lemma": "mirror"
+  },
+  "maintain": {
+   "phone": "meɪnˈteɪn",
+   "senses": [
+    "v. 维持、保持（maintain Bank Rate at 4.0% 将基准利率维持在 4.0%）"
+   ],
+   "lemma": ""
+  },
+  "committee": {
+   "phone": "kəˈmɪti",
+   "senses": [
+    "n. 委员会（the Committee 指英国央行货币政策委员会）"
+   ],
+   "lemma": ""
+  },
+  "holding": {
+   "phone": "ˈhəʊldɪŋ",
+   "senses": [
+    "v. 保持、维持（hold 的现在分词；hold off on sth 暂缓、推迟做某事）"
+   ],
+   "lemma": "hold"
+  },
+  "judges": {
+   "phone": "dʒʌdʒɪz",
+   "senses": [
+    "v. 判断、认为（judge 的第三人称单数；此处不是名词「法官」的复数）"
+   ],
+   "lemma": "judge"
+  },
+  "voted": {
+   "phone": "ˈvəʊtɪd",
+   "senses": [
+    "v. 投票决定（vote 的过去式；voted 5-4 to maintain 以 5 比 4 投票决定维持）"
+   ],
+   "lemma": "vote"
+  },
+  "announcement": {
+   "phone": "əˈnaʊnsmənt",
+   "senses": [
+    "n. 公告、宣布（after the announcement 消息公布后）"
+   ],
+   "lemma": ""
+  },
+  "cent": {
+   "phone": "sent",
+   "senses": [
+    "n. 美分、分（half a cent 半美分，这里用来形容英镑兑美元的跌幅）"
+   ],
+   "lemma": ""
+  },
+  "dollar": {
+   "phone": "ˈdɒlə(r)",
+   "senses": [
+    "n. 美元（the US dollar 美元）"
+   ],
+   "lemma": ""
+  },
+  "two-year": {
+   "phone": "ˈtuː jɪə(r)",
+   "senses": [
+    "adj. 两年期的（two-year gilt 两年期英国国债）"
+   ],
+   "lemma": ""
+  },
+  "week's": {
+   "phone": "wiːks",
+   "senses": [
+    "n. 一周的（week 的所有格；last week's move 上周的行动）"
+   ],
+   "lemma": "week"
+  },
+  "raised": {
+   "phone": "reɪzd",
+   "senses": [
+    "v. 上调、提高（raise 的过去式；raised rates 加息、上调利率）；举起、使升高"
+   ],
+   "lemma": "raise"
+  },
+  "move": {
+   "phone": "muːv",
+   "senses": [
+    "n. 行动、举措（last week's move 上周的行动）；v. 移动、改变位置"
+   ],
+   "lemma": ""
+  },
+  "meeting": {
+   "phone": "ˈmiːtɪŋ",
+   "senses": [
+    "n. 会议（at this meeting 在本次会议上）；v. 会面（meet 的现在分词）"
+   ],
+   "lemma": ""
+  },
+  "against": {
+   "phone": "əˈɡenst; əˈɡeɪnst",
+   "senses": [
+    "prep. 对着、相对于（against the US dollar 兑美元）；反对"
+   ],
+   "lemma": ""
+  },
+  "much": {
+   "phone": "mʌtʃ",
+   "senses": [
+    "det./adv. 多（as much as five basis points 多达 5 个基点）；许多"
+   ],
+   "lemma": ""
+  },
+  "having": {
+   "phone": "ˈhævɪŋ",
+   "senses": [
+    "aux. 已经（have 的现在分词，Having done 为完成式分词，表示动作先于主句谓语发生：Having increased Bank Rate 已经在 11 月加息）；v. 有"
+   ],
+   "lemma": ""
+  },
+  "does": {
+   "phone": "dʌz",
+   "senses": [
+    "aux. 构成一般现在时的否定或疑问（does not justify 不足以成为……的理由）；v. 做（do 的第三人称单数）"
+   ],
+   "lemma": ""
+  },
+  "as": {
+   "phone": "æz; əz",
+   "senses": [
+    "prep./conj. 如同、像（as much as 多达；as soon as February 最早在 2 月）；也可引导时间、原因状语从句"
+   ],
+   "lemma": ""
+  },
+  "off": {
+   "phone": "ɒf",
+   "senses": [
+    "adv. 离开；（hold off on sth）暂缓、推迟（holding off on a hike 暂缓加息）"
+   ],
+   "lemma": ""
+  },
+  "for": {
+   "phone": "fɔː(r); fə(r)",
+   "senses": [
+    "prep. 持续（一段时间）；for now 目前、暂时"
+   ],
+   "lemma": ""
+  },
+  "with": {
+   "phone": "wɪð",
+   "senses": [
+    "prep. 随着、伴随（with + 名词 + 介词短语构成 with 复合结构，作伴随状语）"
+   ],
+   "lemma": ""
+  },
+  "on": {
+   "phone": "ɒn",
+   "senses": [
+    "prep. 在……上；关于（on a hike 在加息这件事上；on Thursday 在周四）"
+   ],
+   "lemma": ""
+  },
+  "to": {
+   "phone": "tuː; tə",
+   "senses": [
+    "prep. 到、至；不定式符号（to maintain 中 to 引导不定式）"
+   ],
+   "lemma": ""
+  },
+  "at": {
+   "phone": "æt; ət",
+   "senses": [
+    "prep. 在、处于（at 4.0% 处于 4.0% 的水平；at this meeting 在本次会议上）"
+   ],
+   "lemma": ""
+  },
+  "since": {
+   "phone": "sɪns",
+   "senses": [
+    "adv. 自那以后（since then 自那以后、此后的）"
+   ],
+   "lemma": ""
+  }
+ },
+ "sentences": [
+  {
+   "en": "Shortly before the European Central Bank raised rates on Thursday, mirroring last week's move by the US Federal Reserve, the BoE's Monetary Policy Committee voted 5-4 to maintain Bank Rate at 4.0% with Governor Andrew Bailey among those holding off on a hike for now.",
+   "zh": "就在欧洲央行周四加息前不久——此举与美联储上周的行动如出一辙——英国央行货币政策委员会以 5 比 4 的投票结果决定将银行基准利率维持在 4.0%，行长安德鲁·贝利也在暂缓加息之列。",
+   "grammar": "<b>主干</b>：the BoE's Monetary Policy Committee（主语）+ voted（谓语）+ 5-4（方式状语，以 5 比 4 的票数）+ to maintain Bank Rate at 4.0%（目的状语，投票的目的是维持利率）。<br><b>Shortly before the European Central Bank raised rates on Thursday</b>：before 引导<b>时间状语从句</b>（就在……之前不久），shortly 是副词修饰 before；从句内部：从主 the European Central Bank / 从谓 raised / 从宾 rates / 时间状语 on Thursday。<br><b>mirroring last week's move by the US Federal Reserve</b>：现在分词短语作<b>伴随状语</b>（插入语），说明英国央行这次行动与美联储上周的行动相呼应；mirror 在这里是动词「与……如出一辙」，the US Federal Reserve 即美联储。<br><b>to maintain ...</b>：不定式短语表示投票的目的，maintain Bank Rate at 4.0% 即「将银行基准利率维持在 4.0%」，at 4.0% 作<b>宾补</b>补充说明维持的水平。<br><b>with Governor Andrew Bailey among those holding off on a hike for now</b>：with + 名词 + 介词短语构成的<b>with 复合结构</b>，作<b>伴随状语</b>；holding off on a hike 是现在分词短语作 those 的<b>后置定语</b>，hold off on sth 意为「暂缓、推迟某事」，for now 是「暂时」。<br><b>时态</b>：一般过去时 voted，报道周四已经公布的决议；before 从句交代欧洲央行加息发生在英国央行投票之前不久。",
+   "parse": [
+    {
+     "t": "Shortly before ",
+     "r": "c",
+     "g": 0,
+     "lbl": "时间状语从句"
+    },
+    {
+     "t": "the European Central Bank ",
+     "r": "cs",
+     "g": 1,
+     "lbl": "从主"
+    },
+    {
+     "t": "raised ",
+     "r": "cv",
+     "g": 2,
+     "lbl": "从谓"
+    },
+    {
+     "t": "rates ",
+     "r": "co",
+     "g": 3,
+     "lbl": "从宾"
+    },
+    {
+     "t": "on Thursday, ",
+     "r": "m",
+     "g": 4,
+     "lbl": "时间状语"
+    },
+    {
+     "t": "mirroring ",
+     "r": "m",
+     "g": 5,
+     "lbl": "伴随状语"
+    },
+    {
+     "t": "last week's move ",
+     "r": "m",
+     "g": 5
+    },
+    {
+     "t": "by the US Federal Reserve, ",
+     "r": "m",
+     "g": 5
+    },
+    {
+     "t": "the BoE's Monetary Policy Committee ",
+     "r": "s",
+     "g": 6,
+     "lbl": "主语"
+    },
+    {
+     "t": "voted ",
+     "r": "v",
+     "g": 7,
+     "lbl": "谓语"
+    },
+    {
+     "t": "5-4 ",
+     "r": "m",
+     "g": 8,
+     "lbl": "方式状语"
+    },
+    {
+     "t": "to maintain ",
+     "r": "m",
+     "g": 9,
+     "lbl": "目的状语"
+    },
+    {
+     "t": "Bank Rate ",
+     "r": "o",
+     "g": 10,
+     "lbl": "宾语"
+    },
+    {
+     "t": "at 4.0% ",
+     "r": "m",
+     "g": 11,
+     "lbl": "宾补"
+    },
+    {
+     "t": "with ",
+     "r": "m",
+     "g": 12,
+     "lbl": "伴随状语"
+    },
+    {
+     "t": "Governor Andrew Bailey ",
+     "r": "m",
+     "g": 12
+    },
+    {
+     "t": "among those ",
+     "r": "m",
+     "g": 12
+    },
+    {
+     "t": "holding off ",
+     "r": "m",
+     "g": 12
+    },
+    {
+     "t": "on a hike ",
+     "r": "m",
+     "g": 12
+    },
+    {
+     "t": "for now.",
+     "r": "m",
+     "g": 12
+    }
+   ]
+  },
+  {
+   "en": "\"Having increased Bank Rate in November, the Committee judges that the evidence since then does not justify a back-to-back increase at this meeting, although a further increase as soon as February is possible,\" the MPC said.",
+   "zh": "“鉴于 11 月已经上调银行基准利率，委员会判断，此后的证据不足以支持在本次会议上连续加息，不过最早在明年 2 月进一步加息仍有可能，”货币政策委员会表示。",
+   "grammar": "<b>引语 + 报道分句</b>：引号内是货币政策委员会的声明，句末 the MPC said 是<b>报道分句</b>（主语 the MPC + 谓语 said），新闻英语常把 said 放在直接引语之后。<br><b>引语主干</b>：the Committee（主语）+ judges（谓语）+ that 引导的<b>宾语从句</b>。<br><b>Having increased Bank Rate in November</b>：完成式现在分词短语作<b>时间状语</b>，表示「已经在 11 月加息」这一先行动作，强调它对现在判断的影响。<br><b>that the evidence since then does not justify a back-to-back increase at this meeting</b>：that 引导<b>宾语从句</b>；从句内部：从主 the evidence（since then 作<b>后置定语</b>，指此后的证据）/ 从谓 does not justify / 从宾 a back-to-back increase / 时间状语 at this meeting。justify 意为「成为……的充分理由」，back-to-back 是「连续的、紧接着的」。<br><b>although a further increase as soon as February is possible</b>：although 引导<b>让步状语从句</b>；从句内部：从主 a further increase as soon as February（as soon as February 修饰 increase，意为「最早在 2 月的进一步加息」）/ 从谓 is / 从表 possible。主句说「不足以支持本次连续加息」，从句用 although 转折，保留「2 月仍可能加息」的空间。<br><b>时态</b>：judges 用一般现在时，表示委员会在声明中作出的判断；Having increased 是完成式分词，动作先于 judges 发生。",
+   "parse": [
+    {
+     "t": "\"Having increased ",
+     "r": "m",
+     "g": 0,
+     "lbl": "时间状语"
+    },
+    {
+     "t": "Bank Rate ",
+     "r": "m",
+     "g": 0
+    },
+    {
+     "t": "in November, ",
+     "r": "m",
+     "g": 0
+    },
+    {
+     "t": "the Committee ",
+     "r": "s",
+     "g": 1,
+     "lbl": "主语"
+    },
+    {
+     "t": "judges ",
+     "r": "v",
+     "g": 2,
+     "lbl": "谓语"
+    },
+    {
+     "t": "that ",
+     "r": "c",
+     "g": 3,
+     "lbl": "宾语从句"
+    },
+    {
+     "t": "the evidence ",
+     "r": "cs",
+     "g": 4,
+     "lbl": "从主"
+    },
+    {
+     "t": "since then ",
+     "r": "m",
+     "g": 5,
+     "lbl": "后置定语"
+    },
+    {
+     "t": "does not justify ",
+     "r": "cv",
+     "g": 6,
+     "lbl": "从谓"
+    },
+    {
+     "t": "a back-to-back increase ",
+     "r": "co",
+     "g": 7,
+     "lbl": "从宾"
+    },
+    {
+     "t": "at this meeting, ",
+     "r": "m",
+     "g": 8,
+     "lbl": "时间状语"
+    },
+    {
+     "t": "although ",
+     "r": "c",
+     "g": 9,
+     "lbl": "让步状语从句"
+    },
+    {
+     "t": "a further increase ",
+     "r": "cs",
+     "g": 10,
+     "lbl": "从主"
+    },
+    {
+     "t": "as soon as February ",
+     "r": "cs",
+     "g": 10
+    },
+    {
+     "t": "is ",
+     "r": "cv",
+     "g": 11,
+     "lbl": "从谓"
+    },
+    {
+     "t": "possible,\" ",
+     "r": "cp",
+     "g": 12,
+     "lbl": "从表"
+    },
+    {
+     "t": "the MPC ",
+     "r": "s",
+     "g": 13,
+     "lbl": "主语"
+    },
+    {
+     "t": "said.",
+     "r": "v",
+     "g": 14,
+     "lbl": "谓语"
+    }
+   ]
+  },
+  {
+   "en": "Sterling slumped after the announcement, losing more than half a cent in value against the US dollar, and two-year gilt yields fell by as much as five basis points.",
+   "zh": "消息公布后，英镑大幅走软，兑美元贬值超过半美分；两年期英国国债收益率也下跌多达 5 个基点。",
+   "grammar": "<b>主干</b>：由 and 连接的两个并列分句。第一分句：Sterling（主语）+ slumped（谓语）+ after the announcement（时间状语）；第二分句：two-year gilt yields（主语）+ fell（谓语）+ by as much as five basis points（程度/幅度状语）。<br><b>and</b> 是并列连词，单独成块标 <b>cc</b>，连接两个各自完整的主谓结构。<br><b>losing more than half a cent in value against the US dollar</b>：现在分词短语作<b>伴随状语</b>，补充说明英镑下跌的幅度——兑美元贬值超过半美分；in value 指「在价值上」，against the US dollar 表示「兑美元」。<br><b>gilt yields</b>：英国国债收益率；gilt 是英国政府债券的俗称，yield 在财经语境指「收益率」。<br><b>by as much as five basis points</b>：by 表示变动幅度「相差……」，as much as 强调「多达」，basis point 是基点（1 个基点 = 0.01 个百分点）。<br><b>时态</b>：一般过去时 slumped / fell，描述决议公布后市场的即时反应；losing 与 fell 同时发生。",
+   "parse": [
+    {
+     "t": "Sterling ",
+     "r": "s",
+     "g": 0,
+     "lbl": "主语"
+    },
+    {
+     "t": "slumped ",
+     "r": "v",
+     "g": 1,
+     "lbl": "谓语"
+    },
+    {
+     "t": "after the announcement, ",
+     "r": "m",
+     "g": 2,
+     "lbl": "时间状语"
+    },
+    {
+     "t": "losing ",
+     "r": "m",
+     "g": 3,
+     "lbl": "伴随状语"
+    },
+    {
+     "t": "more than half a cent ",
+     "r": "m",
+     "g": 3
+    },
+    {
+     "t": "in value ",
+     "r": "m",
+     "g": 3
+    },
+    {
+     "t": "against the US dollar, ",
+     "r": "m",
+     "g": 3
+    },
+    {
+     "t": "and ",
+     "r": "cc",
+     "g": 4,
+     "lbl": "连词"
+    },
+    {
+     "t": "two-year gilt yields ",
+     "r": "s",
+     "g": 5,
+     "lbl": "主语"
+    },
+    {
+     "t": "fell ",
+     "r": "v",
+     "g": 6,
+     "lbl": "谓语"
+    },
+    {
+     "t": "by as much as ",
+     "r": "m",
+     "g": 7,
+     "lbl": "程度状语"
+    },
+    {
+     "t": "five basis points.",
+     "r": "m",
+     "g": 7
+    }
+   ]
+  }
+ ]
+}

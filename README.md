@@ -132,8 +132,20 @@ python scripts/build_all.py
 
 <!-- WORDS:BEGIN -->
 
-共 **108** 个词，按课程日期倒序。这一节由 `scripts/export_words.py` 自动生成，不需要手动维护。
+共 **115** 个词，按课程日期倒序。这一节由 `scripts/export_words.py` 自动生成，不需要手动维护。
 
+
+**2026-12-17**（7 词）
+
+| 词 | 音标 | 释义 |
+|---|---|---|
+| bids | /bɪdz/ | 力图、努力争取 |
+| facility | /fəˈsɪləti/ | 便利工具、安排 |
+| reuters | /ˈrɔɪtəz/ | 路透社 |
+| rupiah | /ruːˈpiːə/ | 印尼盾（印度尼西亚货币单位） |
+| undervalued | /ˌʌndəˈvæljuːd/ | 被低估的、币值偏低的 |
+| hike | /haɪk/ | 加息、上调（利率） |
+| consecutive month | /—/ | 连续第二个月 |
 
 **2026-12-16**（11 词）
 
