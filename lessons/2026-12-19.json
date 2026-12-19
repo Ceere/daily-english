@@ -1,0 +1,749 @@
+{
+ "title": "日本央行今年第三次加息：政策利率升至 1.5%，37 年来首次一年三度上调",
+ "date": "2026-12-19",
+ "topic": "经济 Economy",
+ "source": "BBC · 2026-12-18",
+ "keywords": [
+  "grapples",
+  "widely-expected",
+  "borrowing",
+  "hikes",
+  "decades-long",
+  "strategy",
+  "ease",
+  "pressure"
+ ],
+ "phrases": [
+  {
+   "t": "for the third time",
+   "phone": "",
+   "senses": [
+    "第三次（for the + 序数词 + time 表示「第几次」，for the third time this year 今年第三次）"
+   ],
+   "audio": {
+    "us": "audio/2026-12-19/be6f28a034ab.mp3",
+    "uk": "audio/2026-12-19/63a646345f23.mp3"
+   }
+  },
+  {
+   "t": "grapples with",
+   "phone": "",
+   "senses": [
+    "努力应对、设法解决（grapple with sth 固定搭配，后面常接难题、通胀、危机等）"
+   ],
+   "audio": {
+    "us": "audio/2026-12-19/0e2c83f7d670.mp3",
+    "uk": "audio/2026-12-19/09873affa132.mp3"
+   }
+  },
+  {
+   "t": "in a single year",
+   "phone": "",
+   "senses": [
+    "在一年之内（single 强调「同一个」，a single year 一年之内）"
+   ],
+   "audio": {
+    "us": "audio/2026-12-19/1dcca18b6847.mp3",
+    "uk": "audio/2026-12-19/0ee6d86d0100.mp3"
+   }
+  },
+  {
+   "t": "in the midst of",
+   "phone": "",
+   "senses": [
+    "正处于……之中（be in the midst of doing sth 正在做某事的过程中）"
+   ],
+   "audio": {
+    "us": "audio/2026-12-19/9d970008e8cd.mp3",
+    "uk": "audio/2026-12-19/7dcee1ee160d.mp3"
+   }
+  },
+  {
+   "t": "moving away from",
+   "phone": "",
+   "senses": [
+    "摆脱、远离（move away from sth 从……转变开去、不再坚持……）"
+   ],
+   "audio": {
+    "us": "audio/2026-12-19/7b098056c886.mp3",
+    "uk": "audio/2026-12-19/0e6dc3803aca.mp3"
+   }
+  }
+ ],
+ "glosses": {
+  "japan": {
+   "phone": "dʒəˈpæn",
+   "senses": [
+    "n. 日本（the Bank of Japan 日本银行，即日本央行）"
+   ],
+   "lemma": ""
+  },
+  "boj": {
+   "phone": "ˌbiː əʊ ˈdʒeɪ",
+   "senses": [
+    "abbr. 日本央行（Bank of Japan 的缩写，文中 The BoJ 指日本银行）"
+   ],
+   "lemma": ""
+  },
+  "japan's": {
+   "phone": "dʒəˈpænz",
+   "senses": [
+    "日本的（Japan 的所有格；Japan's central bank 日本央行）"
+   ],
+   "lemma": ""
+  },
+  "bank": {
+   "phone": "bæŋk",
+   "senses": [
+    "n. 银行（central bank 中央银行；the Bank of Japan 日本银行）"
+   ],
+   "lemma": ""
+  },
+  "nation": {
+   "phone": "ˈneɪʃn",
+   "senses": [
+    "n. 国家、民族（文中 the nation 指日本）"
+   ],
+   "lemma": ""
+  },
+  "grapples": {
+   "phone": "ˈɡræplz",
+   "senses": [
+    "v. 努力应对、设法解决（grapple 的第三人称单数；grapple with sth 应对某事）"
+   ],
+   "lemma": "grapple"
+  },
+  "with": {
+   "phone": "wɪð",
+   "senses": [
+    "prep. 与、和（grapple with 应对、处理）；用、以"
+   ],
+   "lemma": ""
+  },
+  "controlling": {
+   "phone": "kənˈtrəʊlɪŋ",
+   "senses": [
+    "v. 控制（control 的动名词；controlling inflation 控制通胀）"
+   ],
+   "lemma": "control"
+  },
+  "inflation": {
+   "phone": "ɪnˈfleɪʃn",
+   "senses": [
+    "n. 通货膨胀、通胀（物价持续上涨）"
+   ],
+   "lemma": ""
+  },
+  "interest": {
+   "phone": "ˈɪntrəst",
+   "senses": [
+    "n. 利息（interest rate 利率）；兴趣、关注"
+   ],
+   "lemma": ""
+  },
+  "rate": {
+   "phone": "reɪt",
+   "senses": [
+    "n. 利率（interest rate 利率；policy rate 政策利率）；速度、比率"
+   ],
+   "lemma": ""
+  },
+  "raised": {
+   "phone": "reɪzd",
+   "senses": [
+    "v. 上调、提高（raise 的过去式；raised its interest rate 上调利率、加息）；举起、使升高"
+   ],
+   "lemma": "raise"
+  },
+  "has": {
+   "phone": "hæz",
+   "senses": [
+    "aux. 构成现在完成时（has raised 已经上调）；v. 有（have 的第三人称单数）"
+   ],
+   "lemma": ""
+  },
+  "for": {
+   "phone": "fɔː(r)",
+   "senses": [
+    "prep. 为了、给（for the third time 第……次）；持续（一段时间）"
+   ],
+   "lemma": ""
+  },
+  "third": {
+   "phone": "θɜːd",
+   "senses": [
+    "num. 第三（for the third time 第三次）"
+   ],
+   "lemma": ""
+  },
+  "time": {
+   "phone": "taɪm",
+   "senses": [
+    "n. 次（the first time 首次；three times 三次）；时间"
+   ],
+   "lemma": ""
+  },
+  "as": {
+   "phone": "æz; əz",
+   "senses": [
+    "conj. 因为、既然（文中引导原因状语从句）；随着、当……时；像……一样"
+   ],
+   "lemma": ""
+  },
+  "widely-expected": {
+   "phone": "ˈwaɪdli ɪkˈspektɪd",
+   "senses": [
+    "adj. 普遍预期的（widely 广泛地 + expected 被预期的；widely-expected decision 市场普遍预料到的决定）"
+   ],
+   "lemma": ""
+  },
+  "decision": {
+   "phone": "dɪˈsɪʒn",
+   "senses": [
+    "n. 决定、决策"
+   ],
+   "lemma": ""
+  },
+  "marks": {
+   "phone": "mɑːks",
+   "senses": [
+    "v. 标志着、是……的标志（mark 的第三人称单数；此处不是名词「标记」）"
+   ],
+   "lemma": "mark"
+  },
+  "first": {
+   "phone": "fɜːst",
+   "senses": [
+    "det. 第一的、首次的（the first time 第一次）"
+   ],
+   "lemma": ""
+  },
+  "in": {
+   "phone": "ɪn",
+   "senses": [
+    "prep. 在……内、在……期间（in 37 years 37 年来；in a single year 一年之内）"
+   ],
+   "lemma": ""
+  },
+  "years": {
+   "phone": "jɪəz",
+   "senses": [
+    "n. 年（year 的复数；in 37 years 37 年来）"
+   ],
+   "lemma": "year"
+  },
+  "that": {
+   "phone": "ðæt",
+   "senses": [
+    "conj. 此处引导定语从句修饰 the first time（不是「那个」）"
+   ],
+   "lemma": ""
+  },
+  "central": {
+   "phone": "ˈsentrəl",
+   "senses": [
+    "adj. 中央的（central bank 中央银行）；起支配作用的"
+   ],
+   "lemma": ""
+  },
+  "increased": {
+   "phone": "ɪnˈkriːst",
+   "senses": [
+    "v. 提高、增加（increase 的过去分词；has increased 已经上调）"
+   ],
+   "lemma": "increase"
+  },
+  "borrowing": {
+   "phone": "ˈbɒrəʊɪŋ",
+   "senses": [
+    "n. 借入、借贷（borrowing costs 借贷成本）；v. 借（borrow 的现在分词）"
+   ],
+   "lemma": "borrow"
+  },
+  "costs": {
+   "phone": "kɒsts",
+   "senses": [
+    "n. 成本、费用（cost 的复数；borrowing costs 借贷成本）"
+   ],
+   "lemma": "cost"
+  },
+  "three": {
+   "phone": "θriː",
+   "senses": [
+    "num. 三（three times 三次）"
+   ],
+   "lemma": ""
+  },
+  "times": {
+   "phone": "taɪmz",
+   "senses": [
+    "n. 次、倍（time 的复数；three times 三次；不是「乘以」）"
+   ],
+   "lemma": "time"
+  },
+  "single": {
+   "phone": "ˈsɪŋɡl",
+   "senses": [
+    "adj. 单一的、同一个（a single year 一年之内）；单身的"
+   ],
+   "lemma": ""
+  },
+  "following": {
+   "phone": "ˈfɒləʊɪŋ",
+   "senses": [
+    "prep. 在……之后（following hikes 在此前的加息之后）；adj. 之后的、接下来的"
+   ],
+   "lemma": "follow"
+  },
+  "hikes": {
+   "phone": "haɪks",
+   "senses": [
+    "n. 加息、上调（hike 的复数，财经语境指利率上调；不是「徒步旅行」）"
+   ],
+   "lemma": "hike"
+  },
+  "june": {
+   "phone": "dʒuːn",
+   "senses": [
+    "n. 六月（June，首字母大写）"
+   ],
+   "lemma": ""
+  },
+  "september": {
+   "phone": "sepˈtembə(r)",
+   "senses": [
+    "n. 九月（September，首字母大写）"
+   ],
+   "lemma": ""
+  },
+  "which": {
+   "phone": "wɪtʃ",
+   "senses": [
+    "pron. 此处引导非限制性定语从句，指代前面的 The BoJ（不是「哪一个」）"
+   ],
+   "lemma": ""
+  },
+  "policy": {
+   "phone": "ˈpɒləsi",
+   "senses": [
+    "n. 政策、方针（policy rate 政策利率）"
+   ],
+   "lemma": ""
+  },
+  "to": {
+   "phone": "tuː; tə",
+   "senses": [
+    "prep. 到、至（to 1.5% 上调至 1.5%）；不定式符号"
+   ],
+   "lemma": ""
+  },
+  "from": {
+   "phone": "frɒm; frəm",
+   "senses": [
+    "prep. 从、自（from 1.25% 从 1.25% 起）"
+   ],
+   "lemma": ""
+  },
+  "is": {
+   "phone": "ɪz",
+   "senses": [
+    "v. 是（be 的第三人称单数）"
+   ],
+   "lemma": ""
+  },
+  "midst": {
+   "phone": "mɪdst",
+   "senses": [
+    "n. 中间、中部（in the midst of 正处于……之中）"
+   ],
+   "lemma": ""
+  },
+  "moving": {
+   "phone": "ˈmuːvɪŋ",
+   "senses": [
+    "v. 移动、转变（move 的现在分词；moving away from 摆脱、远离）"
+   ],
+   "lemma": "move"
+  },
+  "away": {
+   "phone": "əˈweɪ",
+   "senses": [
+    "adv. 离开、远离（move away from 从……离开、摆脱）"
+   ],
+   "lemma": ""
+  },
+  "decades-long": {
+   "phone": "ˈdekeɪdz lɒŋ",
+   "senses": [
+    "adj. 持续数十年的（decades 数十年 + long 长久的）"
+   ],
+   "lemma": ""
+  },
+  "strategy": {
+   "phone": "ˈstrætədʒi",
+   "senses": [
+    "n. 战略、策略（a decades-long strategy 持续数十年的战略）"
+   ],
+   "lemma": ""
+  },
+  "holding": {
+   "phone": "ˈhəʊldɪŋ",
+   "senses": [
+    "v. 保持、维持（hold 的现在分词；holding ultra low interest rates 维持超低利率）；持有"
+   ],
+   "lemma": "hold"
+  },
+  "ultra": {
+   "phone": "ˈʌltrə",
+   "senses": [
+    "adj. 超、极端的（ultra low 超低；不是名词「过激分子」）"
+   ],
+   "lemma": ""
+  },
+  "low": {
+   "phone": "ləʊ",
+   "senses": [
+    "adj. 低的（ultra low interest rates 超低利率）"
+   ],
+   "lemma": ""
+  },
+  "rates": {
+   "phone": "reɪts",
+   "senses": [
+    "n. 利率（rate 的复数；interest rates 利率，不是「价格、费用」）"
+   ],
+   "lemma": "rate"
+  },
+  "so": {
+   "phone": "səʊ",
+   "senses": [
+    "conj. 以便、为了（文中引导目的状语从句）；所以、因此"
+   ],
+   "lemma": ""
+  },
+  "it": {
+   "phone": "ɪt",
+   "senses": [
+    "pron. 它（文中指日本）"
+   ],
+   "lemma": ""
+  },
+  "can": {
+   "phone": "kæn; kən",
+   "senses": [
+    "modal v. 能、可以（表示能力或可能）"
+   ],
+   "lemma": ""
+  },
+  "ease": {
+   "phone": "iːz",
+   "senses": [
+    "v. 缓解、减轻（ease the pressure 缓解压力；不是名词「容易」）"
+   ],
+   "lemma": ""
+  },
+  "economic": {
+   "phone": "ˌiːkəˈnɒmɪk",
+   "senses": [
+    "adj. 经济的（economic pressure 经济压力）"
+   ],
+   "lemma": ""
+  },
+  "pressure": {
+   "phone": "ˈpreʃə(r)",
+   "senses": [
+    "n. 压力（the economic pressure facing the nation 该国面临的经济压力）"
+   ],
+   "lemma": ""
+  },
+  "facing": {
+   "phone": "ˈfeɪsɪŋ",
+   "senses": [
+    "v. 面临、面对（face 的现在分词，作后置定语修饰 pressure）；面朝"
+   ],
+   "lemma": "face"
+  }
+ },
+ "sentences": [
+  {
+   "en": "The Bank of Japan (BoJ) has raised its interest rate for the third time this year as the nation grapples with controlling inflation.",
+   "zh": "日本央行（BoJ）今年第三次上调利率，因为该国正努力控制通货膨胀。",
+   "grammar": "<b>主干</b>：The Bank of Japan（主语）+ has raised（谓语，现在完成时）+ its interest rate（宾语）。<br><b>The Bank of Japan (BoJ)</b>：括号里的 BoJ 是 Bank of Japan 的缩写，作<b>同位语</b>，与主语同组；raise its interest rate 即「加息、上调利率」。<br><b>for the third time this year</b>：介词短语作<b>时间状语</b>，for the third time 表示「第三次」，this year 限定范围「今年」；现在完成时 has raised 表示截至目前的年内动作。<br><b>as the nation grapples with controlling inflation</b>：as 引导<b>原因状语从句</b>（因为），也可理解为时间状语「随着」；从句内部：从主 the nation / 从谓 grapples with / 从宾 controlling inflation（动名词短语作介词 with 的宾语）。grapple with sth 是固定搭配「努力应对、设法解决（难题）」。<br><b>时态</b>：现在完成时 has raised 强调「今年到现在已经第三次」，与下一句的 the first time in 37 years 相呼应。",
+   "parse": [
+    {
+     "t": "The Bank of Japan ",
+     "r": "s",
+     "g": 0,
+     "lbl": "主语"
+    },
+    {
+     "t": "(BoJ) ",
+     "r": "s",
+     "g": 0
+    },
+    {
+     "t": "has raised ",
+     "r": "v",
+     "g": 1,
+     "lbl": "谓语"
+    },
+    {
+     "t": "its interest rate ",
+     "r": "o",
+     "g": 2,
+     "lbl": "宾语"
+    },
+    {
+     "t": "for the third time ",
+     "r": "m",
+     "g": 3,
+     "lbl": "时间状语"
+    },
+    {
+     "t": "this year ",
+     "r": "m",
+     "g": 3
+    },
+    {
+     "t": "as ",
+     "r": "c",
+     "g": 4,
+     "lbl": "原因状语从句"
+    },
+    {
+     "t": "the nation ",
+     "r": "cs",
+     "g": 5,
+     "lbl": "从主"
+    },
+    {
+     "t": "grapples with ",
+     "r": "cv",
+     "g": 6,
+     "lbl": "从谓"
+    },
+    {
+     "t": "controlling inflation.",
+     "r": "co",
+     "g": 7,
+     "lbl": "从宾"
+    }
+   ],
+   "audio": {
+    "us": "audio/2026-12-19/fa6dc1c74427.mp3"
+   }
+  },
+  {
+   "en": "The widely-expected decision marks the first time in 37 years that Japan's central bank has increased borrowing costs three times in a single year following hikes in June and September.",
+   "zh": "这一普遍预期的决定，标志着 37 年来日本央行首次在一年之内三次提高借贷成本——此前该行已在 6 月和 9 月两次加息。",
+   "grammar": "<b>主干</b>：The widely-expected decision（主语）+ marks（谓语）+ the first time（宾语）。<br><b>The widely-expected decision</b>：复合形容词 widely-expected（普遍预期的）修饰 decision（决定），指市场此前已普遍预料到的这次加息。<br><b>in 37 years</b>：时间状语，the first time in 37 years 即「37 年来第一次」；years 用复数，37 是时间跨度。<br><b>that Japan's central bank has increased borrowing costs three times in a single year</b>：that 引导的<b>定语从句</b>，修饰 the first time，说明「第一次」的具体内容；从句内部：从主 Japan's central bank / 从谓 has increased / 从宾 borrowing costs / 频率状语 three times / 时间状语 in a single year。increase borrowing costs 即「提高借贷成本（加息）」；Japan's central bank 指日本央行。<br><b>following hikes in June and September</b>：following 是介词「在……之后」，整个介词短语作<b>时间状语</b>；hikes 是名词复数「加息」，in June and September 说明这两次加息发生在 6 月和 9 月；and 连接两个并列的时间，单独成块标 <b>cc</b>。<br><b>时态</b>：marks 用一般现在时，新闻里表示「标志着」这一客观事实；从句用现在完成时 has increased，表示今年内已累计三次。",
+   "parse": [
+    {
+     "t": "The widely-expected decision ",
+     "r": "s",
+     "g": 0,
+     "lbl": "主语"
+    },
+    {
+     "t": "marks ",
+     "r": "v",
+     "g": 1,
+     "lbl": "谓语"
+    },
+    {
+     "t": "the first time ",
+     "r": "o",
+     "g": 2,
+     "lbl": "宾语"
+    },
+    {
+     "t": "in 37 years ",
+     "r": "m",
+     "g": 3,
+     "lbl": "时间状语"
+    },
+    {
+     "t": "that ",
+     "r": "c",
+     "g": 4,
+     "lbl": "定语从句"
+    },
+    {
+     "t": "Japan's central bank ",
+     "r": "cs",
+     "g": 5,
+     "lbl": "从主"
+    },
+    {
+     "t": "has increased ",
+     "r": "cv",
+     "g": 6,
+     "lbl": "从谓"
+    },
+    {
+     "t": "borrowing costs ",
+     "r": "co",
+     "g": 7,
+     "lbl": "从宾"
+    },
+    {
+     "t": "three times ",
+     "r": "m",
+     "g": 8,
+     "lbl": "频率状语"
+    },
+    {
+     "t": "in a single year ",
+     "r": "m",
+     "g": 9,
+     "lbl": "时间状语"
+    },
+    {
+     "t": "following ",
+     "r": "m",
+     "g": 10,
+     "lbl": "时间状语"
+    },
+    {
+     "t": "hikes ",
+     "r": "m",
+     "g": 10
+    },
+    {
+     "t": "in June ",
+     "r": "m",
+     "g": 11,
+     "lbl": "时间状语"
+    },
+    {
+     "t": "and ",
+     "r": "cc",
+     "g": 12,
+     "lbl": "连词"
+    },
+    {
+     "t": "September.",
+     "r": "m",
+     "g": 13,
+     "lbl": "时间状语"
+    }
+   ],
+   "audio": {
+    "us": "audio/2026-12-19/40b1104ccc75.mp3"
+   }
+  },
+  {
+   "en": "The BoJ, which raised its policy rate to 1.5% from 1.25%, is in the midst of moving away from a decades-long strategy of holding ultra low interest rates so it can ease the economic pressure facing the nation.",
+   "zh": "日本央行此次将政策利率从 1.25% 上调至 1.5%；该行正处在摆脱持续数十年的超低利率战略的过程中，以便缓解这个国家所面临的经济压力。",
+   "grammar": "<b>主干</b>：The BoJ（主语）+ is（系动词）+ in the midst ...（表语），构成 be in the midst of doing sth「正处在做某事的过程中」。<br><b>which raised its policy rate to 1.5% from 1.25%</b>：which 引导<b>非限制性定语从句</b>，修饰 The BoJ，用逗号隔开作补充说明；从句内部：从主 which / 从谓 raised / 从宾 its policy rate / 结果状语 to 1.5% / 来源状语 from 1.25%，说明政策利率从 1.25% 上调至 1.5%。<br><b>in the midst of moving away from a decades-long strategy of holding ultra low interest rates</b>：介词短语作<b>表语</b>；of 后面接动名词 moving away from（摆脱、远离），a decades-long strategy（持续数十年的战略）由 of holding ultra low interest rates（维持超低利率）作后置定语说明其内容。<br><b>so it can ease the economic pressure facing the nation</b>：so 引导<b>目的状语从句</b>（以便、为了）；从句内部：从主 it（指日本）/ 从谓 can ease / 从宾 the economic pressure；facing the nation 是现在分词短语作<b>后置定语</b>，修饰 pressure——这个国家所面临的经济压力。ease 是动词「缓解、减轻」。<br><b>时态</b>：is 用一般现在时说明当前所处的阶段；raised 用一般过去时，指刚刚宣布的这次加息动作。",
+   "parse": [
+    {
+     "t": "The BoJ, ",
+     "r": "s",
+     "g": 0,
+     "lbl": "主语"
+    },
+    {
+     "t": "which ",
+     "r": "c",
+     "g": 1,
+     "lbl": "定语从句"
+    },
+    {
+     "t": "raised ",
+     "r": "cv",
+     "g": 2,
+     "lbl": "从谓"
+    },
+    {
+     "t": "its policy rate ",
+     "r": "co",
+     "g": 3,
+     "lbl": "从宾"
+    },
+    {
+     "t": "to 1.5% ",
+     "r": "m",
+     "g": 4,
+     "lbl": "结果状语"
+    },
+    {
+     "t": "from 1.25%, ",
+     "r": "m",
+     "g": 5,
+     "lbl": "来源状语"
+    },
+    {
+     "t": "is ",
+     "r": "v",
+     "g": 6,
+     "lbl": "谓语（系动词）"
+    },
+    {
+     "t": "in the midst ",
+     "r": "p",
+     "g": 7,
+     "lbl": "表语"
+    },
+    {
+     "t": "of moving away ",
+     "r": "p",
+     "g": 7
+    },
+    {
+     "t": "from a decades-long strategy ",
+     "r": "p",
+     "g": 7
+    },
+    {
+     "t": "of holding ",
+     "r": "p",
+     "g": 7
+    },
+    {
+     "t": "ultra low interest rates ",
+     "r": "p",
+     "g": 7
+    },
+    {
+     "t": "so ",
+     "r": "c",
+     "g": 8,
+     "lbl": "目的状语从句"
+    },
+    {
+     "t": "it ",
+     "r": "cs",
+     "g": 9,
+     "lbl": "从主"
+    },
+    {
+     "t": "can ease ",
+     "r": "cv",
+     "g": 10,
+     "lbl": "从谓"
+    },
+    {
+     "t": "the economic pressure ",
+     "r": "co",
+     "g": 11,
+     "lbl": "从宾"
+    },
+    {
+     "t": "facing ",
+     "r": "m",
+     "g": 12,
+     "lbl": "后置定语"
+    },
+    {
+     "t": "the nation.",
+     "r": "m",
+     "g": 12
+    }
+   ],
+   "audio": {
+    "us": "audio/2026-12-19/793b713f800c.mp3"
+   }
+  }
+ ]
+}
