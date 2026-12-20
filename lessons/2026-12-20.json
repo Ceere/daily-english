@@ -1,0 +1,953 @@
+{
+ "title": "美国 12 月消费者信心回升至 56.4：连续第二个月改善，不确定性仍未散去",
+ "date": "2026-12-20",
+ "topic": "经济 Economy",
+ "source": "Reuters · 2026-12-18",
+ "keywords": [
+  "sentiment",
+  "uncertainty",
+  "outlook",
+  "lingered",
+  "unrevised",
+  "outnumbered",
+  "expecting"
+ ],
+ "phrases": [
+  {
+   "t": "consumer sentiment",
+   "phone": "",
+   "senses": [
+    "消费者信心（消费者对经济前景和自身财务状况的整体看法；sentiment 此处指「情绪、信心」，不是「情感」）"
+   ]
+  },
+  {
+   "t": "a final reading",
+   "phone": "",
+   "senses": [
+    "终值读数（final 最终的，reading 此处作名词「读数、数值」；与初值 preliminary reading 相对）"
+   ]
+  },
+  {
+   "t": "polled by Reuters",
+   "phone": "",
+   "senses": [
+    "由路透社调查的（poll 作动词「对……作调查」，过去分词短语作后置定语）"
+   ]
+  },
+  {
+   "t": "across the board",
+   "phone": "",
+   "senses": [
+    "全面地、普遍地（指各个群体、各个领域都出现同样情况）"
+   ]
+  },
+  {
+   "t": "for the first time",
+   "phone": "",
+   "senses": [
+    "首次、第一次（for the + 序数词 + time 表示「第几次」）"
+   ]
+  }
+ ],
+ "glosses": {
+  "us": {
+   "phone": "ˌjuː ˈes",
+   "senses": [
+    "abbr. 美国（United States 的缩写；文中 US 修饰 consumer sentiment，指美国的；不是代词 us「我们」）"
+   ],
+   "lemma": ""
+  },
+  "consumer": {
+   "phone": "kənˈsjuːmə(r)",
+   "senses": [
+    "n. 消费者（consumer sentiment 消费者信心）"
+   ],
+   "lemma": ""
+  },
+  "sentiment": {
+   "phone": "ˈsentɪmənt",
+   "senses": [
+    "n. 情绪、看法、信心（consumer sentiment 消费者信心；此处不是「情感」）"
+   ],
+   "lemma": ""
+  },
+  "improved": {
+   "phone": "ɪmˈpruːvd",
+   "senses": [
+    "v. 改善、好转（improve 的过去式）"
+   ],
+   "lemma": "improve"
+  },
+  "in": {
+   "phone": "ɪn",
+   "senses": [
+    "prep. 在……期间（in December 在 12 月）；在……里"
+   ],
+   "lemma": ""
+  },
+  "december": {
+   "phone": "dɪˈsembə(r)",
+   "senses": [
+    "n. 十二月"
+   ],
+   "lemma": ""
+  },
+  "though": {
+   "phone": "ðəʊ",
+   "senses": [
+    "conj. 虽然、尽管（引导让步状语从句）；不过"
+   ],
+   "lemma": ""
+  },
+  "uncertainty": {
+   "phone": "ʌnˈsɜːtnti",
+   "senses": [
+    "n. 不确定性、不确定（uncertain 的名词形式）"
+   ],
+   "lemma": ""
+  },
+  "over": {
+   "phone": "ˈəʊvə(r)",
+   "senses": [
+    "prep. 关于、在……方面（uncertainty over the outlook 对前景的不确定）；在……上方"
+   ],
+   "lemma": ""
+  },
+  "the": {
+   "phone": "ðə; ði",
+   "senses": [
+    "art. 这；那（定冠词）"
+   ],
+   "lemma": ""
+  },
+  "economic": {
+   "phone": "ˌiːkəˈnɒmɪk",
+   "senses": [
+    "adj. 经济的（economic outlook 经济前景）"
+   ],
+   "lemma": ""
+  },
+  "outlook": {
+   "phone": "ˈaʊtlʊk",
+   "senses": [
+    "n. 前景、展望（economic outlook 经济前景）"
+   ],
+   "lemma": ""
+  },
+  "lingered": {
+   "phone": "ˈlɪŋɡəd",
+   "senses": [
+    "v. 继续存在、挥之不去（linger 的过去式；uncertainty lingered 不确定性依然存在）"
+   ],
+   "lemma": "linger"
+  },
+  "a": {
+   "phone": "ə; eɪ",
+   "senses": [
+    "art. 一（个）；任一"
+   ],
+   "lemma": ""
+  },
+  "survey": {
+   "phone": "ˈsɜːveɪ",
+   "senses": [
+    "n. 调查、民意调查（a survey showed 一项调查显示）"
+   ],
+   "lemma": ""
+  },
+  "showed": {
+   "phone": "ʃəʊd",
+   "senses": [
+    "v. 显示、表明（show 的过去式）"
+   ],
+   "lemma": "show"
+  },
+  "on": {
+   "phone": "ɒn",
+   "senses": [
+    "prep. 在（某一天；on Friday 在周五）"
+   ],
+   "lemma": ""
+  },
+  "friday": {
+   "phone": "ˈfraɪdeɪ",
+   "senses": [
+    "n. 星期五"
+   ],
+   "lemma": ""
+  },
+  "university": {
+   "phone": "ˌjuːnɪˈvɜːsəti",
+   "senses": [
+    "n. 大学（University of Michigan 密歇根大学）"
+   ],
+   "lemma": ""
+  },
+  "of": {
+   "phone": "ɒv; əv",
+   "senses": [
+    "prep. ……的（the University of Michigan 密歇根大学）"
+   ],
+   "lemma": ""
+  },
+  "michigan's": {
+   "phone": "ˈmɪʃɪɡənz",
+   "senses": [
+    "密歇根的（Michigan 的所有格；University of Michigan's Surveys of Consumers 密歇根大学消费者调查中心）"
+   ],
+   "lemma": ""
+  },
+  "surveys": {
+   "phone": "ˈsɜːveɪz",
+   "senses": [
+    "n. 调查（survey 的复数；Surveys of Consumers 消费者调查中心）；v. 调查（第三人称单数）"
+   ],
+   "lemma": "survey"
+  },
+  "consumers": {
+   "phone": "kənˈsjuːməz",
+   "senses": [
+    "n. 消费者（consumer 的复数；Surveys of Consumers 消费者调查中心）"
+   ],
+   "lemma": "consumer"
+  },
+  "said": {
+   "phone": "sed",
+   "senses": [
+    "v. 表示、说（say 的过去式；用于转述机构公布的数据）"
+   ],
+   "lemma": "say"
+  },
+  "its": {
+   "phone": "ɪts",
+   "senses": [
+    "pron. 它的（it 的所有格）"
+   ],
+   "lemma": ""
+  },
+  "index": {
+   "phone": "ˈɪndeks",
+   "senses": [
+    "n. 指数（Consumer Sentiment Index 消费者信心指数）"
+   ],
+   "lemma": ""
+  },
+  "increased": {
+   "phone": "ɪnˈkriːst",
+   "senses": [
+    "v. 上升、增长（increase 的过去式，不及物）"
+   ],
+   "lemma": "increase"
+  },
+  "to": {
+   "phone": "tuː; tə",
+   "senses": [
+    "prep. 到、至（increased to 56.4 上升至 56.4）"
+   ],
+   "lemma": ""
+  },
+  "final": {
+   "phone": "ˈfaɪnl",
+   "senses": [
+    "adj. 最终的（final reading 终值，相对初值 preliminary reading）"
+   ],
+   "lemma": ""
+  },
+  "reading": {
+   "phone": "ˈriːdɪŋ",
+   "senses": [
+    "n. 读数、数值（a final reading of 56.4 终值 56.4；不是「阅读」）"
+   ],
+   "lemma": "read"
+  },
+  "this": {
+   "phone": "ðɪs",
+   "senses": [
+    "det. 这个（this month 本月）"
+   ],
+   "lemma": ""
+  },
+  "month": {
+   "phone": "mʌnθ",
+   "senses": [
+    "n. 月、月份"
+   ],
+   "lemma": ""
+  },
+  "from": {
+   "phone": "frɒm; frəm",
+   "senses": [
+    "prep. 从、自（from 55.7 earlier 从此前公布的 55.7 起）"
+   ],
+   "lemma": ""
+  },
+  "earlier": {
+   "phone": "ˈɜːliə(r)",
+   "senses": [
+    "adv. 早些时候、此前（此处指本月早先公布的初值）"
+   ],
+   "lemma": "early"
+  },
+  "and": {
+   "phone": "ænd; ənd",
+   "senses": [
+    "conj. 和、与（连接并列的两个比较基数 55.7 earlier 与 51.5 in November）"
+   ],
+   "lemma": ""
+  },
+  "november": {
+   "phone": "nəʊˈvembə(r)",
+   "senses": [
+    "n. 十一月"
+   ],
+   "lemma": ""
+  },
+  "economists": {
+   "phone": "ɪˈkɒnəmɪsts",
+   "senses": [
+    "n. 经济学家（economist 的复数）"
+   ],
+   "lemma": "economist"
+  },
+  "polled": {
+   "phone": "pəʊld",
+   "senses": [
+    "v. 调查、征询意见（poll 的过去分词；polled by Reuters 路透社调查的）"
+   ],
+   "lemma": "poll"
+  },
+  "by": {
+   "phone": "baɪ",
+   "senses": [
+    "prep. 被、由（polled by Reuters 由路透社调查的）"
+   ],
+   "lemma": ""
+  },
+  "reuters": {
+   "phone": "ˈrɔɪtəz",
+   "senses": [
+    "n. 路透社（英国通讯社；Economists polled by Reuters 路透社调查的经济学家）"
+   ],
+   "lemma": ""
+  },
+  "had": {
+   "phone": "hæd; həd",
+   "senses": [
+    "aux. 已经（构成过去完成时 had forecast，表示在调查结果公布之前经济学家就已作出预测）；v. 有（have 的过去式）"
+   ],
+   "lemma": ""
+  },
+  "forecast": {
+   "phone": "ˈfɔːkɑːst",
+   "senses": [
+    "v. 预测（过去式同形；had forecast 曾预测）"
+   ],
+   "lemma": ""
+  },
+  "would": {
+   "phone": "wʊd; wəd",
+   "senses": [
+    "modal v. 将会（will 的过去式，用于宾语从句表示过去将来）"
+   ],
+   "lemma": ""
+  },
+  "be": {
+   "phone": "biː; bi",
+   "senses": [
+    "v. 是（would be unrevised 将保持不变）"
+   ],
+   "lemma": ""
+  },
+  "unrevised": {
+   "phone": "ˌʌnrɪˈvaɪzd",
+   "senses": [
+    "adj. 未经修正的、维持原值的（un- 否定 + revised 修订过的；此处指终值不修正初值）"
+   ],
+   "lemma": ""
+  },
+  "at": {
+   "phone": "æt; ət",
+   "senses": [
+    "prep. 在、处于（at 55.7 维持在 55.7 的水平）"
+   ],
+   "lemma": ""
+  },
+  "second": {
+   "phone": "ˈsekənd",
+   "senses": [
+    "num. 第二（的）（the second straight monthly increase 连续第二个月上升）"
+   ],
+   "lemma": ""
+  },
+  "straight": {
+   "phone": "streɪt",
+   "senses": [
+    "adj. 连续的、不间断的（second straight monthly increase 连续第二个月增长）；直的"
+   ],
+   "lemma": ""
+  },
+  "monthly": {
+   "phone": "ˈmʌnθli",
+   "senses": [
+    "adj. 每月的、按月的（monthly increase 月度上升）"
+   ],
+   "lemma": ""
+  },
+  "increase": {
+   "phone": "ˈɪnkriːs",
+   "senses": [
+    "n. 增长、上升（monthly increase 月度增长；此处为名词，不是动词）"
+   ],
+   "lemma": ""
+  },
+  "was": {
+   "phone": "wɒz; wəz",
+   "senses": [
+    "v. 是（be 的过去式，用于过去时叙述调查结果）"
+   ],
+   "lemma": "be"
+  },
+  "across": {
+   "phone": "əˈkrɒs",
+   "senses": [
+    "prep. 遍及、横跨（across the board 全面地、各个领域都）"
+   ],
+   "lemma": ""
+  },
+  "board": {
+   "phone": "bɔːd",
+   "senses": [
+    "n. 板、董事会（across the board 全面、普遍，原指赛马押注所有名次）"
+   ],
+   "lemma": ""
+  },
+  "remained": {
+   "phone": "rɪˈmeɪnd",
+   "senses": [
+    "v. 仍然是、保持（remain 的过去式，系动词，后接表语 below…）"
+   ],
+   "lemma": "remain"
+  },
+  "below": {
+   "phone": "bɪˈləʊ",
+   "senses": [
+    "prep. 低于、在……以下（below February's levels 低于 2 月的水平）"
+   ],
+   "lemma": ""
+  },
+  "february's": {
+   "phone": "ˈfebruəriz",
+   "senses": [
+    "二月的（February 的所有格；February's levels 2 月的水平）"
+   ],
+   "lemma": ""
+  },
+  "levels": {
+   "phone": "ˈlevlz",
+   "senses": [
+    "n. 水平、程度（level 的复数）"
+   ],
+   "lemma": "level"
+  },
+  "just": {
+   "phone": "dʒʌst",
+   "senses": [
+    "adv. 恰好、正好（just before 就在……之前）"
+   ],
+   "lemma": ""
+  },
+  "before": {
+   "phone": "bɪˈfɔː(r)",
+   "senses": [
+    "conj. 在……之前（引导时间状语从句）"
+   ],
+   "lemma": ""
+  },
+  "israel": {
+   "phone": "ˈɪzreɪəl",
+   "senses": [
+    "n. 以色列（国家名）"
+   ],
+   "lemma": ""
+  },
+  "attacked": {
+   "phone": "əˈtækt",
+   "senses": [
+    "v. 袭击、攻击（attack 的过去式）"
+   ],
+   "lemma": "attack"
+  },
+  "iran": {
+   "phone": "ɪˈrɑːn",
+   "senses": [
+    "n. 伊朗（国家名）"
+   ],
+   "lemma": ""
+  },
+  "for": {
+   "phone": "fɔː(r); fə(r)",
+   "senses": [
+    "prep. 为了、对于（for the first time 首次）"
+   ],
+   "lemma": ""
+  },
+  "first": {
+   "phone": "fɜːst",
+   "senses": [
+    "det. 第一的、首次的（for the first time 首次）"
+   ],
+   "lemma": ""
+  },
+  "time": {
+   "phone": "taɪm",
+   "senses": [
+    "n. 次（for the first time 首次）；时间"
+   ],
+   "lemma": ""
+  },
+  "year": {
+   "phone": "jɪə(r)",
+   "senses": [
+    "n. 年"
+   ],
+   "lemma": ""
+  },
+  "share": {
+   "phone": "ʃeə(r)",
+   "senses": [
+    "n. 比例、份额（the share of consumers ……的消费者所占比例；此处不是动词「分享」）"
+   ],
+   "lemma": ""
+  },
+  "expressing": {
+   "phone": "ɪkˈspresɪŋ",
+   "senses": [
+    "v. 表达、表示（express 的现在分词，作后置定语修饰 consumers）"
+   ],
+   "lemma": "express"
+  },
+  "business": {
+   "phone": "ˈbɪznəs",
+   "senses": [
+    "n. 商业、经营（business conditions 商业环境）"
+   ],
+   "lemma": ""
+  },
+  "conditions": {
+   "phone": "kənˈdɪʃnz",
+   "senses": [
+    "n. 状况、环境（condition 的复数；business conditions 商业环境）"
+   ],
+   "lemma": "condition"
+  },
+  "next": {
+   "phone": "nekst",
+   "senses": [
+    "adj. 下一个的、接下来的（in the next 12 months 未来 12 个月内）"
+   ],
+   "lemma": ""
+  },
+  "months": {
+   "phone": "mʌnθs",
+   "senses": [
+    "n. 月（month 的复数）"
+   ],
+   "lemma": "month"
+  },
+  "outnumbered": {
+   "phone": "ˌaʊtˈnʌmbəd",
+   "senses": [
+    "v. 在数量上超过（outnumber 的过去式；out- 超过 + number 数量）"
+   ],
+   "lemma": "outnumber"
+  },
+  "those": {
+   "phone": "ðəʊz",
+   "senses": [
+    "pron. 那些人（指代 consumers；those expecting poor conditions 那些预计状况不佳的消费者）"
+   ],
+   "lemma": ""
+  },
+  "expecting": {
+   "phone": "ɪkˈspektɪŋ",
+   "senses": [
+    "v. 预计、预期（expect 的现在分词，作后置定语修饰 those）"
+   ],
+   "lemma": "expect"
+  },
+  "poor": {
+   "phone": "pɔː(r)",
+   "senses": [
+    "adj. 糟糕的、差的（poor conditions 糟糕的状况）；贫穷的"
+   ],
+   "lemma": ""
+  }
+ },
+ "sentences": [
+  {
+   "en": "US consumer sentiment improved in December, though uncertainty over the economic outlook lingered, a survey showed on Friday.",
+   "zh": "周五公布的一项调查显示，美国 12 月消费者信心有所改善，但对经济前景的不确定性仍挥之不去。",
+   "grammar": "<b>主干</b>：US consumer sentiment（主语）+ improved（谓语，不及物动词）+ in December（时间状语）。<br><b>though uncertainty over the economic outlook lingered</b>：though 引导<b>让步状语从句</b>（虽然、尽管）；从句内部：从主 uncertainty / over the economic outlook（介词短语作后置定语，说明是哪方面的不确定），从谓 lingered。over 此处意为「关于、在……方面」，不是「在……上方」。<br><b>a survey showed on Friday</b>：插在句末的报道来源，a survey（主语）+ showed（谓语）+ on Friday（时间状语）。新闻英语常用这种结构交代数据出处。<br><b>时态</b>：improved、lingered、showed 都用一般过去时，叙述周五公布的调查结果；sentiment 此处指「信心、情绪」，consumer sentiment 即「消费者信心」。",
+   "parse": [
+    {
+     "t": "US consumer sentiment ",
+     "r": "s",
+     "g": 0,
+     "lbl": "主语"
+    },
+    {
+     "t": "improved ",
+     "r": "v",
+     "g": 1,
+     "lbl": "谓语"
+    },
+    {
+     "t": "in December, ",
+     "r": "m",
+     "g": 2,
+     "lbl": "时间状语"
+    },
+    {
+     "t": "though ",
+     "r": "c",
+     "g": 3,
+     "lbl": "让步状语从句"
+    },
+    {
+     "t": "uncertainty ",
+     "r": "cs",
+     "g": 4,
+     "lbl": "从主"
+    },
+    {
+     "t": "over the economic outlook ",
+     "r": "cs",
+     "g": 4
+    },
+    {
+     "t": "lingered, ",
+     "r": "cv",
+     "g": 5,
+     "lbl": "从谓"
+    },
+    {
+     "t": "a survey ",
+     "r": "s",
+     "g": 6,
+     "lbl": "主语"
+    },
+    {
+     "t": "showed ",
+     "r": "v",
+     "g": 7,
+     "lbl": "谓语"
+    },
+    {
+     "t": "on Friday.",
+     "r": "m",
+     "g": 8,
+     "lbl": "时间状语"
+    }
+   ]
+  },
+  {
+   "en": "The University of Michigan's Surveys of Consumers said its Consumer Sentiment Index increased to a final reading of 56.4 this month from 55.7 earlier and 51.5 in November.",
+   "zh": "密歇根大学消费者调查中心表示，其消费者信心指数本月升至 56.4 的终值，高于早先公布的 55.7 以及 11 月的 51.5。",
+   "grammar": "<b>主干</b>：The University of Michigan's Surveys of Consumers（主语，机构专名「密歇根大学消费者调查中心」）+ said（谓语）+ its Consumer Sentiment Index increased …（省略 that 的<b>宾语从句</b>）。<br><b>宾语从句</b>：从主 its Consumer Sentiment Index，从谓 increased，结果状语 to a final reading of 56.4（a final reading of 56.4 意为「终值 56.4」），时间状语 this month，来源状语 from 55.7 earlier。<br><b>and 51.5 in November</b>：and 连接两个并列的比较基数——55.7 earlier 与 51.5 in November，共同作 from 的宾语，连词单独成块标 <b>cc</b>；earlier 指本月早些时候公布的初值，in November 指 11 月的终值。<br><b>时态</b>：said 用一般过去时转述机构说法；从句 increased 也用一般过去时，表示本月已经公布的数据变化。increase to…from… 是「从……上升到……」的固定搭配。",
+   "parse": [
+    {
+     "t": "The University ",
+     "r": "s",
+     "g": 0,
+     "lbl": "主语"
+    },
+    {
+     "t": "of Michigan's Surveys ",
+     "r": "s",
+     "g": 0
+    },
+    {
+     "t": "of Consumers ",
+     "r": "s",
+     "g": 0
+    },
+    {
+     "t": "said ",
+     "r": "v",
+     "g": 1,
+     "lbl": "谓语"
+    },
+    {
+     "t": "its Consumer Sentiment Index ",
+     "r": "cs",
+     "g": 2,
+     "lbl": "宾语从句"
+    },
+    {
+     "t": "increased ",
+     "r": "cv",
+     "g": 3,
+     "lbl": "从谓"
+    },
+    {
+     "t": "to a final reading ",
+     "r": "m",
+     "g": 4,
+     "lbl": "结果状语"
+    },
+    {
+     "t": "of 56.4 ",
+     "r": "m",
+     "g": 4
+    },
+    {
+     "t": "this month ",
+     "r": "m",
+     "g": 5,
+     "lbl": "时间状语"
+    },
+    {
+     "t": "from 55.7 ",
+     "r": "m",
+     "g": 6,
+     "lbl": "来源状语"
+    },
+    {
+     "t": "earlier ",
+     "r": "m",
+     "g": 6
+    },
+    {
+     "t": "and ",
+     "r": "cc",
+     "g": 7,
+     "lbl": "连词"
+    },
+    {
+     "t": "51.5 ",
+     "r": "m",
+     "g": 8,
+     "lbl": "来源状语"
+    },
+    {
+     "t": "in November.",
+     "r": "m",
+     "g": 8
+    }
+   ]
+  },
+  {
+   "en": "Economists polled by Reuters had forecast the index would be unrevised at 55.7.",
+   "zh": "路透社调查的经济学家此前预测，该指数将维持在 55.7 不变。",
+   "grammar": "<b>主干</b>：Economists（主语）+ had forecast（谓语，过去完成时）+ the index would be unrevised at 55.7（省略 that 的宾语从句）。<br><b>polled by Reuters</b>：过去分词短语作<b>后置定语</b>修饰 Economists，相当于 who were polled by Reuters（接受路透社调查的经济学家）；poll 作动词意为「对……作调查」。<br><b>宾语从句</b>：从主 the index，从谓 would be，从表 unrevised，状语 at 55.7。would be 是过去将来时，站在 had forecast 的过去视角看之后的结果；unrevised 由 un- + revised 构成，意为「未经修正的、维持原值的」。<br><b>时态</b>：had forecast 用过去完成时，表示经济学家的预测发生在调查结果公布之前（过去的过去），为下文实际数据与之形成对比做铺垫。",
+   "parse": [
+    {
+     "t": "Economists ",
+     "r": "s",
+     "g": 0,
+     "lbl": "主语"
+    },
+    {
+     "t": "polled ",
+     "r": "m",
+     "g": 1,
+     "lbl": "后置定语"
+    },
+    {
+     "t": "by Reuters ",
+     "r": "m",
+     "g": 1
+    },
+    {
+     "t": "had forecast ",
+     "r": "v",
+     "g": 2,
+     "lbl": "谓语"
+    },
+    {
+     "t": "the index ",
+     "r": "cs",
+     "g": 3,
+     "lbl": "宾语从句"
+    },
+    {
+     "t": "would be ",
+     "r": "cv",
+     "g": 4,
+     "lbl": "从谓"
+    },
+    {
+     "t": "unrevised ",
+     "r": "cp",
+     "g": 5,
+     "lbl": "从表"
+    },
+    {
+     "t": "at 55.7.",
+     "r": "m",
+     "g": 6,
+     "lbl": "状语"
+    }
+   ]
+  },
+  {
+   "en": "The second straight monthly increase was across the board, though sentiment remained below February's levels, just before the US and Israel attacked Iran.",
+   "zh": "这是连续第二个月全面上升，但消费者信心仍低于 2 月的水平——那是在美国和以色列袭击伊朗之前。",
+   "grammar": "<b>主干</b>：The second straight monthly increase（主语）+ was（系动词）+ across the board（表语，意为「全面的、各个领域都」）；straight 此处是「连续的」，the second straight monthly increase 即「连续第二个月上升」。<br><b>though sentiment remained below February's levels</b>：though 引导<b>让步状语从句</b>；从句内部：从主 sentiment，从谓 remained（系动词，保持、仍然是），从表 below February's levels（介词短语作表语，低于 2 月的水平）。<br><b>just before the US and Israel attacked Iran</b>：just before 引导<b>时间状语从句</b>，说明「2 月」这个时间点正是美以袭击伊朗之前；从句内部：从主 the US and Israel（and 连接两个并列主语，单独成块标 <b>cc</b>），从谓 attacked，从宾 Iran。<br><b>时态</b>：was、remained 用一般过去时描述 12 月数据；attacked 用一般过去时叙述已发生的袭击事件。",
+   "parse": [
+    {
+     "t": "The second straight monthly increase ",
+     "r": "s",
+     "g": 0,
+     "lbl": "主语"
+    },
+    {
+     "t": "was ",
+     "r": "v",
+     "g": 1,
+     "lbl": "谓语（系动词）"
+    },
+    {
+     "t": "across the board, ",
+     "r": "p",
+     "g": 2,
+     "lbl": "表语"
+    },
+    {
+     "t": "though ",
+     "r": "c",
+     "g": 3,
+     "lbl": "让步状语从句"
+    },
+    {
+     "t": "sentiment ",
+     "r": "cs",
+     "g": 4,
+     "lbl": "从主"
+    },
+    {
+     "t": "remained ",
+     "r": "cv",
+     "g": 5,
+     "lbl": "从谓（系动词）"
+    },
+    {
+     "t": "below February's levels, ",
+     "r": "cp",
+     "g": 6,
+     "lbl": "从表"
+    },
+    {
+     "t": "just before ",
+     "r": "c",
+     "g": 7,
+     "lbl": "时间状语从句"
+    },
+    {
+     "t": "the US ",
+     "r": "cs",
+     "g": 8,
+     "lbl": "从主"
+    },
+    {
+     "t": "and ",
+     "r": "cc",
+     "g": 9,
+     "lbl": "连词"
+    },
+    {
+     "t": "Israel ",
+     "r": "cs",
+     "g": 10,
+     "lbl": "从主"
+    },
+    {
+     "t": "attacked ",
+     "r": "cv",
+     "g": 11,
+     "lbl": "从谓"
+    },
+    {
+     "t": "Iran.",
+     "r": "co",
+     "g": 12,
+     "lbl": "从宾"
+    }
+   ]
+  },
+  {
+   "en": "For the first time this year, the share of consumers expressing uncertainty over business conditions in the next 12 months outnumbered those expecting poor conditions.",
+   "zh": "今年首次，表示不确定未来 12 个月商业环境的消费者比例，超过了预计商业环境会糟糕的消费者比例。",
+   "grammar": "<b>主干</b>：the share（主语）+ outnumbered（谓语，在数量上超过）+ those（宾语，指代消费者）。<br><b>For the first time this year</b>：介词短语作<b>时间状语</b>，放在句首；this year 限定范围「今年」。<br><b>of consumers expressing uncertainty over business conditions in the next 12 months</b>：of consumers 作后置定语说明 share（……的消费者所占比例）；expressing 是现在分词，引导短语作<b>后置定语</b>修饰 consumers——表示不确定未来 12 个月商业环境的（消费者）；over business conditions 中 over 意为「关于、在……方面」，in the next 12 months 是时间状语。<br><b>those expecting poor conditions</b>：those 指代 consumers，expecting poor conditions 是现在分词短语作后置定语（预期状况糟糕的消费者）。<br><b>时态</b>：outnumbered 用一般过去时，叙述本次调查结果；outnumber = out-（超过）+ number（数量），即「在数量上多于」。",
+   "parse": [
+    {
+     "t": "For the first time ",
+     "r": "m",
+     "g": 0,
+     "lbl": "时间状语"
+    },
+    {
+     "t": "this year, ",
+     "r": "m",
+     "g": 0
+    },
+    {
+     "t": "the share ",
+     "r": "s",
+     "g": 1,
+     "lbl": "主语"
+    },
+    {
+     "t": "of consumers ",
+     "r": "s",
+     "g": 1
+    },
+    {
+     "t": "expressing ",
+     "r": "m",
+     "g": 2,
+     "lbl": "后置定语"
+    },
+    {
+     "t": "uncertainty ",
+     "r": "m",
+     "g": 2
+    },
+    {
+     "t": "over business conditions ",
+     "r": "m",
+     "g": 2
+    },
+    {
+     "t": "in the next 12 months ",
+     "r": "m",
+     "g": 3,
+     "lbl": "时间状语"
+    },
+    {
+     "t": "outnumbered ",
+     "r": "v",
+     "g": 4,
+     "lbl": "谓语"
+    },
+    {
+     "t": "those ",
+     "r": "o",
+     "g": 5,
+     "lbl": "宾语"
+    },
+    {
+     "t": "expecting ",
+     "r": "m",
+     "g": 6,
+     "lbl": "后置定语"
+    },
+    {
+     "t": "poor conditions.",
+     "r": "m",
+     "g": 6
+    }
+   ]
+  }
+ ]
+}
