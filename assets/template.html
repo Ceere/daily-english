@@ -126,9 +126,7 @@
   .tg-cv{color:#b04a35}
   .tg-co{color:#2f7a52}
   .tg-cp{color:#2c6a80}
-  /* 同一成分内部的细分：块与块之间用浅灰斜线分开，成分标签只在组首出现一次 */
-  .sep{color:#c4c8d1;font-weight:400;margin:0 1.5px;font-size:.92em}
-  .chk-off .en .sep{display:none}
+  /* 同一成分内部的细分：成分标签只在组首出现一次，块与块之间按原文空格自然衔接 */
   .legend{display:flex;flex-wrap:wrap;gap:9px;align-items:center;margin:-2px 0 14px;font-size:11.5px}
   .legend .lgk{color:#b3aca2}
   .legend .rl{font-weight:700;font-size:11.5px}
@@ -644,8 +642,8 @@ function flow(text, base, phs, tagHtml, inChunk){
 function renderEn(s){
   const phs = findPhrases(s.en, LESSON.phrases);
   if (!parseOk(s)) return flow(s.en, 0, phs);
-  /* 按「成分组」渲染：相邻且 g 相同的片段同属一个成分，只在组首标一次标签，
-     组内细分用斜线 / 分开；没有 g 的片段各自成组（向后兼容旧数据）。 */
+  /* 按「成分组」渲染：相邻且 g 相同的片段同属一个成分，只在组首标一次标签；
+     组内各块按原文空格自然衔接（不再加斜线）；没有 g 的片段各自成组（向后兼容旧数据）。 */
   const groups = [];
   s.parse.forEach((p, i) => {
     const r = p.r;
@@ -672,7 +670,6 @@ function renderEn(s){
       const core = body.slice(0, body.length - trail.length);   // 尾部空格留在块外，虚线才不会拖到空格下
       const tg = gi === 0 ? tag : "";
       let tail = trail;
-      if (gi < g.items.length - 1) tail += '<span class="sep">/</span> ';
       if (core){
         html += lead + '<span class="ch ch-' + g.role + '">' +
                 flow(core, off + lead.length, phs, tg, true) + '</span>' + tail;
@@ -896,12 +893,24 @@ function openSheet(key, defOverride, display){
   sayCurrent(2);
 }
 
+/* 短语没有单独音标时，用组成词的音标依次拼出来 */
+function phrasePhone(p){
+  if (p && p.phone) return p.phone;
+  const words = (LESSON && LESSON.words) || {};
+  return String((p && p.t) || "").split(/\s+/).map(tok => {
+    const k = wordKey(tok.replace(/^[^A-Za-z]+|[^A-Za-z'’\-]+$/g, ""));
+    const d = words[k];
+    if (!d || !d.phone) return "";
+    return String(d.phone).split(/[;；]/)[0].trim();
+  }).filter(Boolean).join(" ");
+}
+
 /* 短句：整块虚线标注，点开给整句/短语释义，发音读整条短语 */
 function openPhrase(idx){
   const p = (LESSON.phrases || [])[idx];
   if (!p) return;
   const key = String(p.t || "").toLowerCase();
-  openSheet(key, { phone: p.phone || "", senses: p.senses || [], lemma: "", audio: p.audio || null }, p.t);
+  openSheet(key, { phone: phrasePhone(p), senses: p.senses || [], lemma: "", audio: p.audio || null }, p.t);
 }
 
 function closeSheet(){

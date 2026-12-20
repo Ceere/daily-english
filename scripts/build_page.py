@@ -300,6 +300,63 @@ def ensure_audio(lesson):
     return stat
 
 
+def first_phone(phone):
+    """取音标字段的第一种读法（去掉 ';' 分隔的变体）"""
+    return str(phone or "").replace("；", ";").split(";")[0].strip()
+
+
+def fill_missing_phones(lesson, words, cache, glosses, fetched):
+    """给缺音标的词补音标：连字符复合词按各部件拼接，所有格按词尾清浊加 /s/ /z/ /ɪz/"""
+    def lookup(part):
+        nonlocal fetched
+        if part in glosses and first_phone(glosses[part].get("phone")):
+            return first_phone(glosses[part]["phone"])
+        if part in words and first_phone(words[part].get("phone")):
+            return first_phone(words[part]["phone"])
+        entry = cache.get(part)
+        if entry is None:
+            entry = fetch_word(part)
+            cache[part] = entry
+            fetched += 1
+            time.sleep(0.12)
+        return first_phone((entry or {}).get("phone"))
+
+    def possessive(phone):
+        tail = phone.rstrip("）)").split("(")[0] if phone.endswith(")") and "(" in phone else phone
+        if tail.endswith(("s", "z", "ʃ", "ʒ", "dʒ", "tʃ")):
+            return phone + "ɪz"
+        if tail.endswith(("p", "t", "k", "f", "θ")):
+            return phone + "s"
+        return phone + "z"
+
+    for w in list(words.keys()):
+        if first_phone(words[w].get("phone")):
+            continue
+        if "-" in w:
+            parts = [p for p in w.split("-") if p]
+            phones = [lookup(p) for p in parts]
+            if phones and all(phones):
+                words[w]["phone"] = " ".join(phones)
+        elif w.endswith("'s") and len(w) > 2:
+            base = lookup(w[:-2]) or lookup(w[:-1])
+            if base:
+                words[w]["phone"] = possessive(base)
+
+    # 短语音标：把组成词的音标依次拼接（短语本身没有独立音标时）
+    for p in lesson.get("phrases", []) or []:
+        if first_phone(p.get("phone")):
+            continue
+        phones = []
+        for m in TOKEN_RE.findall(p.get("t", "")):
+            key = m.lower().replace("’", "'")
+            ph = first_phone((words.get(key) or {}).get("phone"))
+            if ph:
+                phones.append(ph)
+        if phones:
+            p["phone"] = " ".join(phones)
+    return fetched
+
+
 def prepare(lesson, cache):
     """补齐释义与语音，返回 (lesson, tokens, unique, fetched)"""
     glosses = lesson.get("glosses", {})
@@ -336,6 +393,7 @@ def prepare(lesson, cache):
             words[w] = entry
 
     lesson["words"] = words
+    fetched = fill_missing_phones(lesson, words, cache, glosses, fetched)
     lesson["words_count"] = len(tokens)
     lesson.setdefault("keywords", list(glosses.keys())[:8])
     lesson["keywords"] = [k for k in lesson["keywords"] if k in words]
