@@ -1,0 +1,886 @@
+{
+ "title": "美国同意扩大关税退款：小型进口商最多可追回 300 亿美元",
+ "date": "2026-12-21",
+ "topic": "经济 Economy",
+ "source": "Reuters · 2026-12-18",
+ "keywords": [
+  "refunds",
+  "importers",
+  "reimbursements",
+  "tariffs",
+  "illegally",
+  "recover",
+  "implementation"
+ ],
+ "phrases": [
+  {
+   "t": "on Friday",
+   "phone": "ɒn ˈfaɪdeɪ",
+   "senses": [
+    "在周五（新闻报道中用 on + 星期几表示具体某一天；此处交代协议与裁决的时间）"
+   ]
+  },
+  {
+   "t": "as much as",
+   "phone": "æz mʌtʃ æz",
+   "senses": [
+    "多达、高达（表示金额上限的估计；此处指小型进口商最多可追回的关税金额）"
+   ]
+  },
+  {
+   "t": "within 60 days",
+   "phone": "wɪˈðɪn ˈsɪksti deɪz",
+   "senses": [
+    "在 60 天内（within + 时间段表示「不超过……之内」；文中指法院给政府更新退款系统设定的期限）"
+   ]
+  },
+  {
+   "t": "is not inclined to",
+   "phone": "ɪz nɒt ɪnˈklaɪnd tuː",
+   "senses": [
+    "不倾向于、无意（be inclined to do sth 倾向于做某事；此处指法官表示即使政府上诉，他也不打算推迟退款）"
+   ]
+  }
+ ],
+ "glosses": {
+  "the": {
+   "phone": "ðə; ði",
+   "senses": [
+    "art. 这；那（定冠词，特指双方已知的人或事物）"
+   ],
+   "lemma": ""
+  },
+  "trump": {
+   "phone": "trʌmp",
+   "senses": [
+    "特朗普（美国总统特朗普，Donald Trump）"
+   ],
+   "lemma": ""
+  },
+  "administration": {
+   "phone": "ədˌmɪnɪˈstreɪʃn",
+   "senses": [
+    "n. 政府、行政当局（the Trump administration 特朗普政府；不是「管理」）"
+   ],
+   "lemma": ""
+  },
+  "agreed": {
+   "phone": "əˈɡriːd",
+   "senses": [
+    "v. 同意、达成一致（agree 的过去式；agree to do sth 同意做某事）"
+   ],
+   "lemma": "agree"
+  },
+  "on": {
+   "phone": "ɒn",
+   "senses": [
+    "prep. 在（某一天；on Friday 在周五）"
+   ],
+   "lemma": ""
+  },
+  "friday": {
+   "phone": "ˈfraɪdeɪ",
+   "senses": [
+    "n. 星期五"
+   ],
+   "lemma": ""
+  },
+  "to": {
+   "phone": "tuː; tə",
+   "senses": [
+    "prep./不定式符号：与动词原形连用构成不定式（to begin 开始）；也作介词「到、向」"
+   ],
+   "lemma": ""
+  },
+  "begin": {
+   "phone": "bɪˈɡɪn",
+   "senses": [
+    "v. 开始（begin doing sth 开始做某事；后接动名词 processing）"
+   ],
+   "lemma": ""
+  },
+  "processing": {
+   "phone": "ˈprəʊsesɪŋ",
+   "senses": [
+    "v. 处理、办理（process 的动名词形式；process refunds 办理退款）"
+   ],
+   "lemma": "process"
+  },
+  "potentially": {
+   "phone": "pəˈtenʃəli",
+   "senses": [
+    "adv. 可能地、潜在地（表示金额只是一个可能的规模）"
+   ],
+   "lemma": ""
+  },
+  "billions": {
+   "phone": "ˈbɪljənz",
+   "senses": [
+    "n. 数十亿（billion 的复数；billions of dollars 数十亿美元）"
+   ],
+   "lemma": "billion"
+  },
+  "of": {
+   "phone": "ɒv; əv",
+   "senses": [
+    "prep. ……的（表示所属、数量或内容）"
+   ],
+   "lemma": ""
+  },
+  "dollars": {
+   "phone": "ˈdɒləz",
+   "senses": [
+    "n. 美元（dollar 的复数）"
+   ],
+   "lemma": "dollar"
+  },
+  "in": {
+   "phone": "ɪn",
+   "senses": [
+    "prep. 以……形式、在……方面（in refunds 以退款的形式）；在……里、在（某地；in Manhattan 在曼哈顿）"
+   ],
+   "lemma": ""
+  },
+  "refunds": {
+   "phone": "ˈriːfʌndz",
+   "senses": [
+    "n. 退款（refund 的复数；此处为名词，重音在前，不是动词「退款给」）"
+   ],
+   "lemma": "refund"
+  },
+  "for": {
+   "phone": "fɔː(r); fə(r)",
+   "senses": [
+    "prep. 给、供……的（refunds for smaller importers 给小型进口商的退款）；为了"
+   ],
+   "lemma": ""
+  },
+  "smaller": {
+   "phone": "ˈsmɔːlə(r)",
+   "senses": [
+    "adj. 较小的（small 的比较级；smaller importers 规模较小的进口商）"
+   ],
+   "lemma": "small"
+  },
+  "importers": {
+   "phone": "ɪmˈpɔːtəz",
+   "senses": [
+    "n. 进口商（importer 的复数；进口商品的企业）"
+   ],
+   "lemma": "importer"
+  },
+  "excluded": {
+   "phone": "ɪkˈskluːdɪd",
+   "senses": [
+    "v. 被排除在外的（exclude 的过去分词，作后置定语；excluded from… 被排除在……之外）"
+   ],
+   "lemma": "exclude"
+  },
+  "from": {
+   "phone": "frɒm; frəm",
+   "senses": [
+    "prep. 从、自（excluded from 被排除在……之外）"
+   ],
+   "lemma": ""
+  },
+  "earlier": {
+   "phone": "ˈɜːliə(r)",
+   "senses": [
+    "adj. 早先的、之前的（earlier reimbursements 早先的退款；不是「更早地」副词）"
+   ],
+   "lemma": "early"
+  },
+  "reimbursements": {
+   "phone": "ˌriːɪmˈbɜːsmənts",
+   "senses": [
+    "n. 退还、报销（reimbursement 的复数；指政府此前已经办理的关税退款）"
+   ],
+   "lemma": "reimbursement"
+  },
+  "tariff": {
+   "phone": "ˈtærɪf",
+   "senses": [
+    "n. 关税（此处作修饰语；tariff payments 关税款项）"
+   ],
+   "lemma": ""
+  },
+  "payments": {
+   "phone": "ˈpeɪmənts",
+   "senses": [
+    "n. 付款、缴纳的款项（payment 的复数；tariff payments 关税缴纳款）"
+   ],
+   "lemma": "payment"
+  },
+  "that": {
+   "phone": "ðæt; ðət",
+   "senses": [
+    "pron./conj. 关系代词，引导定语从句修饰 tariff payments（指代「这些关税」）；也可引导宾语从句，无实义"
+   ],
+   "lemma": ""
+  },
+  "us": {
+   "phone": "ˌjuː ˈes",
+   "senses": [
+    "abbr. 美国（United States 的缩写；the US Supreme Court 美国最高法院；不是代词 us「我们」）"
+   ],
+   "lemma": ""
+  },
+  "supreme": {
+   "phone": "suːˈpriːm",
+   "senses": [
+    "adj. 最高的（Supreme Court 最高法院）"
+   ],
+   "lemma": ""
+  },
+  "court": {
+   "phone": "kɔːt",
+   "senses": [
+    "n. 法院、法庭（the US Supreme Court 美国最高法院）"
+   ],
+   "lemma": ""
+  },
+  "said": {
+   "phone": "sed",
+   "senses": [
+    "v. 说、表示（say 的过去式；用于转述法院的认定）"
+   ],
+   "lemma": "say"
+  },
+  "were": {
+   "phone": "wɜː(r); wə(r)",
+   "senses": [
+    "v. 是（be 的过去式复数，与过去分词连用构成被动语态 were collected 被征收）"
+   ],
+   "lemma": "be"
+  },
+  "illegally": {
+   "phone": "ɪˈliːɡəli",
+   "senses": [
+    "adv. 非法地、不合法地（illegal 的副词；说明关税是被违法征收的）"
+   ],
+   "lemma": ""
+  },
+  "collected": {
+   "phone": "kəˈlektɪd",
+   "senses": [
+    "v. 征收、收取（collect 的过去分词；collect tariffs 征收关税，不是「收集」）"
+   ],
+   "lemma": "collect"
+  },
+  "judge": {
+   "phone": "dʒʌdʒ",
+   "senses": [
+    "n. 法官（Judge Richard Eaton 理查德·伊顿法官）"
+   ],
+   "lemma": ""
+  },
+  "richard": {
+   "phone": "ˈrɪtʃəd",
+   "senses": [
+    "理查德（人名，法官 Richard Eaton 的名）"
+   ],
+   "lemma": ""
+  },
+  "eaton": {
+   "phone": "ˈiːtən",
+   "senses": [
+    "伊顿（人名，美国国际贸易法院法官 Richard Eaton）"
+   ],
+   "lemma": ""
+  },
+  "manhattan": {
+   "phone": "mænˈhætən",
+   "senses": [
+    "n. 曼哈顿（美国纽约市的一个区，此处指设在曼哈顿的法院）"
+   ],
+   "lemma": ""
+  },
+  "ordered": {
+   "phone": "ˈɔːdəd",
+   "senses": [
+    "v. 命令、裁定（order 的过去式；order sb to do sth 命令某人做某事）"
+   ],
+   "lemma": "order"
+  },
+  "government": {
+   "phone": "ˈɡʌvənmənt",
+   "senses": [
+    "n. 政府（此处指特朗普政府）"
+   ],
+   "lemma": ""
+  },
+  "update": {
+   "phone": "ˌʌpˈdeɪt",
+   "senses": [
+    "v. 更新、升级（update its electronic refund system 更新其电子退款系统）"
+   ],
+   "lemma": ""
+  },
+  "its": {
+   "phone": "ɪts",
+   "senses": [
+    "pron. 它的（it 的所有格）"
+   ],
+   "lemma": ""
+  },
+  "electronic": {
+   "phone": "ɪˌlekˈtrɒnɪk",
+   "senses": [
+    "adj. 电子的（electronic refund system 电子退款系统）"
+   ],
+   "lemma": ""
+  },
+  "refund": {
+   "phone": "ˈriːfʌnd",
+   "senses": [
+    "n. 退款（electronic refund system 电子退款系统；additional refund 额外的退款）"
+   ],
+   "lemma": ""
+  },
+  "system": {
+   "phone": "ˈsɪstəm",
+   "senses": [
+    "n. 系统（refund system 退款系统）"
+   ],
+   "lemma": ""
+  },
+  "and": {
+   "phone": "ænd; ənd",
+   "senses": [
+    "conj. 并且、和（连接两个并列的不定式 update 与 allow）"
+   ],
+   "lemma": ""
+  },
+  "allow": {
+   "phone": "əˈlaʊ",
+   "senses": [
+    "v. 允许、使能够（allow access to 让……获得准入；与 update 并列，前省略 to）"
+   ],
+   "lemma": ""
+  },
+  "access": {
+   "phone": "ˈækses",
+   "senses": [
+    "n. 准入、使用权（allow access to more importers 允许更多进口商使用）"
+   ],
+   "lemma": ""
+  },
+  "more": {
+   "phone": "mɔː(r)",
+   "senses": [
+    "det. 更多的（more importers 更多进口商）"
+   ],
+   "lemma": ""
+  },
+  "within": {
+   "phone": "wɪˈðɪn",
+   "senses": [
+    "prep. 在……之内（within 60 days 在 60 天内）"
+   ],
+   "lemma": ""
+  },
+  "days": {
+   "phone": "deɪz",
+   "senses": [
+    "n. 天、日（day 的复数）"
+   ],
+   "lemma": "day"
+  },
+  "ruling": {
+   "phone": "ˈruːlɪŋ",
+   "senses": [
+    "n. 裁决、裁定（rule 作动词意为「裁定」，此处 ruling 为名词）"
+   ],
+   "lemma": ""
+  },
+  "could": {
+   "phone": "kʊd; kəd",
+   "senses": [
+    "modal v. 可能、能够（can 的过去式，此处表示可能性，语气比 can 委婉）"
+   ],
+   "lemma": ""
+  },
+  "recover": {
+   "phone": "rɪˈkʌvə(r)",
+   "senses": [
+    "v. 追回、收回（recover money 追回款项；不是「恢复健康」）"
+   ],
+   "lemma": ""
+  },
+  "as": {
+   "phone": "æz; əz",
+   "senses": [
+    "adv. 达到、如此（as much as 多达、高达）"
+   ],
+   "lemma": ""
+  },
+  "much": {
+   "phone": "mʌtʃ",
+   "senses": [
+    "adv./det. 多、大量（as much as 多达）"
+   ],
+   "lemma": ""
+  },
+  "billion": {
+   "phone": "ˈbɪljən",
+   "senses": [
+    "num. 十亿（$30 billion 300 亿美元）"
+   ],
+   "lemma": ""
+  },
+  "tariffs": {
+   "phone": "ˈtærɪfs",
+   "senses": [
+    "n. 关税（tariff 的复数；illegally collected tariffs 非法征收的关税）"
+   ],
+   "lemma": "tariff"
+  },
+  "imposed": {
+   "phone": "ɪmˈpəʊzd",
+   "senses": [
+    "v. 征收、强加（impose 的过去分词；impose tariffs 征收关税）"
+   ],
+   "lemma": "impose"
+  },
+  "under": {
+   "phone": "ˈʌndə(r)",
+   "senses": [
+    "prep. 依据、根据（under the … Act 依据《……法》）；在……下面"
+   ],
+   "lemma": ""
+  },
+  "international": {
+   "phone": "ˌɪntəˈnæʃnəl",
+   "senses": [
+    "adj. 国际的（International Emergency Economic Powers Act《国际紧急经济权力法》）"
+   ],
+   "lemma": ""
+  },
+  "emergency": {
+   "phone": "ɪˈmɜːdʒənsi",
+   "senses": [
+    "n./adj. 紧急状态、紧急的（emergency powers 紧急权力）"
+   ],
+   "lemma": ""
+  },
+  "economic": {
+   "phone": "ˌiːkəˈnɒmɪk",
+   "senses": [
+    "adj. 经济的（economic powers 经济权力）"
+   ],
+   "lemma": ""
+  },
+  "powers": {
+   "phone": "ˈpaʊəz",
+   "senses": [
+    "n. 权力、职权（power 的复数；emergency economic powers 紧急经济权力；不是「电力、电源」）"
+   ],
+   "lemma": "power"
+  },
+  "act": {
+   "phone": "ækt",
+   "senses": [
+    "n. 法案、法令（此处在法律名称中；不是动词「行动」）"
+   ],
+   "lemma": ""
+  },
+  "ieepa": {
+   "phone": "ˌaɪ iː piː ˈeɪ",
+   "senses": [
+    "abbr. 《国际紧急经济权力法》（International Emergency Economic Powers Act 的首字母缩写）"
+   ],
+   "lemma": ""
+  },
+  "eaton's": {
+   "phone": "ˈiːtənz",
+   "senses": [
+    "伊顿的（Eaton 的所有格；Eaton's order 伊顿法官的裁定）"
+   ],
+   "lemma": ""
+  },
+  "order": {
+   "phone": "ˈɔːdə(r)",
+   "senses": [
+    "n. 裁定、命令（Eaton's order 伊顿的裁定/命令；此处不是「订单」）"
+   ],
+   "lemma": ""
+  },
+  "he": {
+   "phone": "hiː",
+   "senses": [
+    "pron. 他（指伊顿法官）"
+   ],
+   "lemma": ""
+  },
+  "is": {
+   "phone": "ɪz",
+   "senses": [
+    "v. 是（be 的第三人称单数形式，此处作系动词）"
+   ],
+   "lemma": "be"
+  },
+  "not": {
+   "phone": "nɒt",
+   "senses": [
+    "adv. 不、没有（否定词）"
+   ],
+   "lemma": ""
+  },
+  "inclined": {
+   "phone": "ɪnˈklaɪnd",
+   "senses": [
+    "adj. 倾向于……的、愿意的（be inclined to do sth 倾向于/打算做某事）"
+   ],
+   "lemma": ""
+  },
+  "delay": {
+   "phone": "dɪˈleɪ",
+   "senses": [
+    "v. 推迟、拖延（delay implementation 推迟实施）"
+   ],
+   "lemma": ""
+  },
+  "implementation": {
+   "phone": "ˌɪmplɪmenˈteɪʃn",
+   "senses": [
+    "n. 实施、执行（implement 的名词形式；implementation of the additional refund 额外退款的实施）"
+   ],
+   "lemma": ""
+  },
+  "additional": {
+   "phone": "əˈdɪʃənl",
+   "senses": [
+    "adj. 额外的、追加的（additional refund 额外的退款）"
+   ],
+   "lemma": ""
+  },
+  "if": {
+   "phone": "ɪf",
+   "senses": [
+    "conj. 如果、倘若（引导条件状语从句）"
+   ],
+   "lemma": ""
+  },
+  "appeals": {
+   "phone": "əˈpiːlz",
+   "senses": [
+    "v. 上诉（appeal 的第三人称单数；if the government appeals 如果政府提出上诉）"
+   ],
+   "lemma": "appeal"
+  }
+ },
+ "sentences": [
+  {
+   "en": "The Trump administration agreed on Friday to begin processing potentially billions of dollars in refunds for smaller importers excluded from earlier reimbursements for tariff payments that the US Supreme Court said were illegally collected.",
+   "zh": "特朗普政府周五同意，开始为先前被排除在退款之外的小型进口商办理退款，涉及金额可能达数十亿美元；这些关税缴纳款被美国最高法院认定为非法征收。",
+   "grammar": "<b>主干</b>：The Trump administration（主语）+ agreed（谓语）+ on Friday（时间状语）+ to begin processing …（不定式短语作宾语，agree to do sth 同意做某事）。<br><b>宾语部分</b>：processing 的宾语核心是 potentially billions of dollars，in refunds 说明是「以退款的形式」，for smaller importers 说明退款的对象；potentially 表示「可能达」，数额只是估计。<br><b>excluded from earlier reimbursements for tariff payments</b>：过去分词短语作<b>后置定语</b>修饰 smaller importers，相当于 who were excluded from…，指这些小型进口商此前被排除在关税退还之外（early/earlier 表「早先的」）。<br><b>that the US Supreme Court said were illegally collected</b>：that 引导<b>定语从句</b>修饰 tariff payments，that 指代这些关税款项；从句内部：从主 the US Supreme Court，从谓 said，were illegally collected 是省略了 that/they 的宾语从句（被动语态 were + 过去分词），意为「最高法院称这些关税是被非法征收的」。<br><b>时态</b>：agreed、said、were collected 用一般过去时叙述已发生的事；to begin 不定式表示同意后将要开始的行动。refund 此处为名词「退款」，administration 指「政府、当局」。",
+   "parse": [
+    {
+     "t": "The Trump administration ",
+     "r": "s",
+     "g": 0,
+     "lbl": "主语"
+    },
+    {
+     "t": "agreed ",
+     "r": "v",
+     "g": 1,
+     "lbl": "谓语"
+    },
+    {
+     "t": "on Friday ",
+     "r": "m",
+     "g": 2,
+     "lbl": "时间状语"
+    },
+    {
+     "t": "to begin processing ",
+     "r": "o",
+     "g": 3,
+     "lbl": "宾语（不定式）"
+    },
+    {
+     "t": "potentially billions of dollars ",
+     "r": "o",
+     "g": 4,
+     "lbl": "宾语"
+    },
+    {
+     "t": "in refunds ",
+     "r": "o",
+     "g": 4
+    },
+    {
+     "t": "for smaller importers ",
+     "r": "o",
+     "g": 4
+    },
+    {
+     "t": "excluded ",
+     "r": "m",
+     "g": 5,
+     "lbl": "后置定语"
+    },
+    {
+     "t": "from earlier reimbursements ",
+     "r": "m",
+     "g": 5
+    },
+    {
+     "t": "for tariff payments ",
+     "r": "m",
+     "g": 5
+    },
+    {
+     "t": "that ",
+     "r": "c",
+     "g": 6,
+     "lbl": "定语从句"
+    },
+    {
+     "t": "the US Supreme Court ",
+     "r": "cs",
+     "g": 7,
+     "lbl": "从主"
+    },
+    {
+     "t": "said ",
+     "r": "cv",
+     "g": 8,
+     "lbl": "从谓"
+    },
+    {
+     "t": "were illegally collected.",
+     "r": "co",
+     "g": 9,
+     "lbl": "从宾（省略 that 的宾语从句）"
+    }
+   ]
+  },
+  {
+   "en": "Judge Richard Eaton in Manhattan ordered the government to update its electronic refund system and allow access to more importers within 60 days.",
+   "zh": "曼哈顿的法官理查德·伊顿下令政府更新其电子退款系统，并在 60 天内向更多进口商开放。",
+   "grammar": "<b>主干</b>：Judge Richard Eaton（主语，in Manhattan 说明其所在法院所在地）+ ordered（谓语）+ the government（宾语）+ to update … and allow …（不定式短语作<b>宾语补足语</b>）。order sb to do sth 意为「命令某人做某事」。<br><b>and / allow</b>：and 连接两个并列的不定式，单独成块标 <b>cc</b>；allow 前省略了 to，与 update 并列，故同样处理为宾补。update 的宾语是 its electronic refund system；allow 的宾语是 access，to more importers 作 access 的后置定语（allow access to sb 让某人获得准入/使用权限）。<br><b>within 60 days</b>：within + 时间段表示「在……之内」，作时间状语，是法院给政府设定的期限。<br><b>时态</b>：ordered 用一般过去时叙述法官的裁定；to update / allow 不定式表示命令所要求去做的动作，不体现时态。refund 此处为名词「退款」。",
+   "parse": [
+    {
+     "t": "Judge Richard Eaton ",
+     "r": "s",
+     "g": 0,
+     "lbl": "主语"
+    },
+    {
+     "t": "in Manhattan ",
+     "r": "s",
+     "g": 0
+    },
+    {
+     "t": "ordered ",
+     "r": "v",
+     "g": 1,
+     "lbl": "谓语"
+    },
+    {
+     "t": "the government ",
+     "r": "o",
+     "g": 2,
+     "lbl": "宾语"
+    },
+    {
+     "t": "to update ",
+     "r": "m",
+     "g": 3,
+     "lbl": "宾补"
+    },
+    {
+     "t": "its electronic refund system ",
+     "r": "o",
+     "g": 4,
+     "lbl": "宾语"
+    },
+    {
+     "t": "and ",
+     "r": "cc",
+     "g": 5,
+     "lbl": "连词"
+    },
+    {
+     "t": "allow ",
+     "r": "m",
+     "g": 6,
+     "lbl": "宾补（并列）"
+    },
+    {
+     "t": "access ",
+     "r": "o",
+     "g": 7,
+     "lbl": "宾语"
+    },
+    {
+     "t": "to more importers ",
+     "r": "o",
+     "g": 7
+    },
+    {
+     "t": "within 60 days.",
+     "r": "m",
+     "g": 8,
+     "lbl": "时间状语"
+    }
+   ]
+  },
+  {
+   "en": "The ruling could allow smaller importers to recover as much as $30 billion in illegally collected tariffs that were imposed under the International Emergency Economic Powers Act (IEEPA).",
+   "zh": "这项裁决可能让小型进口商追回依据《国际紧急经济权力法》（IEEPA）征收的非法关税，金额最多可达 300 亿美元。",
+   "grammar": "<b>主干</b>：The ruling（主语）+ could allow（谓语，情态动词 + 动词原形）+ smaller importers（宾语）+ to recover …（不定式短语作<b>宾语补足语</b>）。allow sb to do sth 表示「允许/使某人能够做某事」；could 在此表示可能性「可能」，语气比 can 委婉。<br><b>recover 的宾语</b>：核心是 $30 billion，as much as 作程度状语表示「多达、高达」（金额上限的估计），in illegally collected tariffs 说明这些钱是「以非法征收的关税形式」存在的。<br><b>that were imposed under … Act (IEEPA)</b>：that 引导<b>定语从句</b>修饰 tariffs，that 指代 tariffs 在从句中作主语；从谓 were imposed 是被动语态（一般过去时），under the International Emergency Economic Powers Act 是状语表示法律依据，即「依据《国际紧急经济权力法》征收的」。IEEPA 为该法名称的首字母缩写。<br><b>时态语态</b>：could allow 表示现在的可能性判断；were imposed 用一般过去时被动语态，说明关税过去被征收这一事实。",
+   "parse": [
+    {
+     "t": "The ruling ",
+     "r": "s",
+     "g": 0,
+     "lbl": "主语"
+    },
+    {
+     "t": "could allow ",
+     "r": "v",
+     "g": 1,
+     "lbl": "谓语"
+    },
+    {
+     "t": "smaller importers ",
+     "r": "o",
+     "g": 2,
+     "lbl": "宾语"
+    },
+    {
+     "t": "to recover ",
+     "r": "m",
+     "g": 3,
+     "lbl": "宾补"
+    },
+    {
+     "t": "as much as ",
+     "r": "m",
+     "g": 4,
+     "lbl": "程度状语"
+    },
+    {
+     "t": "$30 billion ",
+     "r": "o",
+     "g": 5,
+     "lbl": "宾语"
+    },
+    {
+     "t": "in illegally collected tariffs ",
+     "r": "o",
+     "g": 5
+    },
+    {
+     "t": "that ",
+     "r": "c",
+     "g": 6,
+     "lbl": "定语从句"
+    },
+    {
+     "t": "were imposed ",
+     "r": "cv",
+     "g": 7,
+     "lbl": "从谓"
+    },
+    {
+     "t": "under the International ",
+     "r": "m",
+     "g": 8,
+     "lbl": "状语（法律依据）"
+    },
+    {
+     "t": "Emergency Economic Powers Act ",
+     "r": "m",
+     "g": 8
+    },
+    {
+     "t": "(IEEPA).",
+     "r": "m",
+     "g": 8
+    }
+   ]
+  },
+  {
+   "en": "Eaton's order said that he is not inclined to delay implementation of the additional refund if the government appeals.",
+   "zh": "伊顿的裁定表示，如果政府提出上诉，他也不打算推迟发放这笔额外的退款。",
+   "grammar": "<b>主干</b>：Eaton's order（主语，Eaton 的所有格）+ said（谓语）+ that he is not inclined to delay …（that 引导的<b>宾语从句</b>）。<br><b>宾语从句</b>：从主 he（指伊顿法官），从谓 is（系动词），从表 not inclined（形容词作表语；be inclined to do sth 意为「倾向于做某事」，not inclined 即「不打算、无意」）；to delay implementation of the additional refund 中，delay 是及物动词「推迟」，宾语为 implementation，of the additional refund 作 implementation 的后置定语，说明是「额外退款的实施/发放」。<br><b>if the government appeals</b>：if 引导<b>条件状语从句</b>，从主 the government，从谓 appeals；从句用一般现在时表示将来可能发生的动作（主将从现/主现从现的新闻惯用）。<br><b>词义</b>：order 此处是名词「裁定、命令」，不是「订单」；appeal 此处是动词「上诉」；additional 意为「额外的」。",
+   "parse": [
+    {
+     "t": "Eaton's order ",
+     "r": "s",
+     "g": 0,
+     "lbl": "主语"
+    },
+    {
+     "t": "said ",
+     "r": "v",
+     "g": 1,
+     "lbl": "谓语"
+    },
+    {
+     "t": "that ",
+     "r": "c",
+     "g": 2,
+     "lbl": "宾语从句"
+    },
+    {
+     "t": "he ",
+     "r": "cs",
+     "g": 3,
+     "lbl": "从主"
+    },
+    {
+     "t": "is ",
+     "r": "cv",
+     "g": 4,
+     "lbl": "从谓（系动词）"
+    },
+    {
+     "t": "not inclined ",
+     "r": "cp",
+     "g": 5,
+     "lbl": "从表"
+    },
+    {
+     "t": "to delay ",
+     "r": "m",
+     "g": 6,
+     "lbl": "不定式补充"
+    },
+    {
+     "t": "implementation ",
+     "r": "o",
+     "g": 7,
+     "lbl": "宾语"
+    },
+    {
+     "t": "of the additional refund ",
+     "r": "o",
+     "g": 7
+    },
+    {
+     "t": "if ",
+     "r": "c",
+     "g": 8,
+     "lbl": "条件状语从句"
+    },
+    {
+     "t": "the government ",
+     "r": "cs",
+     "g": 9,
+     "lbl": "从主"
+    },
+    {
+     "t": "appeals.",
+     "r": "cv",
+     "g": 10,
+     "lbl": "从谓"
+    }
+   ]
+  }
+ ]
+}
