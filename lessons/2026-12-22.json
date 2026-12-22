@@ -1,0 +1,755 @@
+{
+ "title": "欧盟与英国同意暂停互征电动车关税：10% 关税推迟两年至 2028 年底",
+ "date": "2026-12-22",
+ "topic": "经济 Economy",
+ "source": "The Guardian · 2026-12-21",
+ "keywords": [
+  "suspend",
+  "tariffs",
+  "exports",
+  "brexit",
+  "desperately",
+  "prevent",
+  "rivals",
+  "blanket"
+ ],
+ "phrases": [
+  {
+   "t": "each other’s",
+   "phone": "iːtʃ ˈʌðəz",
+   "senses": [
+    "彼此的（each other 的所有格，表示相互之间；each other’s electric vehicle exports 彼此出口的电动汽车）"
+   ],
+   "audio": {
+    "us": "audio/2026-12-22/d79cf2680ae2.mp3",
+    "uk": "audio/2026-12-22/7da57afe2618.mp3"
+   }
+  },
+  {
+   "t": "come into force",
+   "phone": "kʌm ˈɪntuː fɔːs",
+   "senses": [
+    "生效、开始实施（法律、条约或关税规定开始起作用；此处指这项关税原定 1 月 1 日生效）"
+   ],
+   "audio": {
+    "us": "audio/2026-12-22/ac80b3619358.mp3",
+    "uk": "audio/2026-12-22/df36b16c623e.mp3"
+   }
+  },
+  {
+   "t": "eating into",
+   "phone": "ˈiːtɪŋ ˈɪntuː",
+   "senses": [
+    "蚕食、侵占（eat into 表示逐步夺走份额或市场；此处指中国竞争对手进一步抢占欧洲市场）"
+   ],
+   "audio": {
+    "us": "audio/2026-12-22/a62826226ab9.mp3",
+    "uk": "audio/2026-12-22/5c172bc398ba.mp3"
+   }
+  },
+  {
+   "t": "as part of",
+   "phone": "æz pɑːt ɒv",
+   "senses": [
+    "作为……的一部分（说明这项关税原本属于 2020 年脱欧贸易与合作协定的内容）"
+   ],
+   "audio": {
+    "us": "audio/2026-12-22/e916a867c9ba.mp3",
+    "uk": "audio/2026-12-22/d7e0373d4552.mp3"
+   }
+  }
+ ],
+ "glosses": {
+  "the": {
+   "phone": "ðə; ði",
+   "senses": [
+    "art. 这；那（定冠词，特指双方已知的人或事物）"
+   ],
+   "lemma": ""
+  },
+  "eu": {
+   "phone": "ˌiː ˈjuː",
+   "senses": [
+    "abbr. 欧盟（European Union 的缩写）"
+   ],
+   "lemma": ""
+  },
+  "and": {
+   "phone": "ænd; ənd",
+   "senses": [
+    "conj. 和、并且（连接并列成分，此处连接并列主语 the EU 与 the UK、并列名词 imports 与 exports、trade 与 cooperation）"
+   ],
+   "lemma": ""
+  },
+  "uk": {
+   "phone": "ˌjuː ˈkeɪ",
+   "senses": [
+    "abbr. 英国（United Kingdom 的缩写）"
+   ],
+   "lemma": ""
+  },
+  "have": {
+   "phone": "hæv; həv",
+   "senses": [
+    "aux. 已经（与过去分词连用构成现在完成时；have agreed 已经同意）"
+   ],
+   "lemma": ""
+  },
+  "agreed": {
+   "phone": "əˈɡriːd",
+   "senses": [
+    "v. 同意、达成一致（agree 的过去分词；agree to do sth 同意做某事）"
+   ],
+   "lemma": "agree"
+  },
+  "to": {
+   "phone": "tuː; tə",
+   "senses": [
+    "不定式符号（与动词原形连用；to suspend 暂停）；prep. 到、向"
+   ],
+   "lemma": ""
+  },
+  "suspend": {
+   "phone": "səˈspend",
+   "senses": [
+    "v. 暂停、中止（suspend tariffs 暂停征收关税；不是「悬挂」）"
+   ],
+   "lemma": ""
+  },
+  "tariffs": {
+   "phone": "ˈtærɪfs",
+   "senses": [
+    "n. 关税（tariff 的复数；对进出口商品征收的税）"
+   ],
+   "lemma": "tariff"
+  },
+  "on": {
+   "phone": "ɒn",
+   "senses": [
+    "prep. 对、针对（tariffs on exports 对出口商品征收的关税）；在（某一天；on Monday 在周一）"
+   ],
+   "lemma": ""
+  },
+  "each": {
+   "phone": "iːtʃ",
+   "senses": [
+    "det. 每个、各自（each other’s 彼此的）"
+   ],
+   "lemma": ""
+  },
+  "other's": {
+   "phone": "ˈʌðəz",
+   "senses": [
+    "pron. 其他人的（other 的所有格；each other’s 彼此的、相互的）"
+   ],
+   "lemma": ""
+  },
+  "electric": {
+   "phone": "ɪˈlektrɪk",
+   "senses": [
+    "adj. 电动的、用电的（electric vehicle 电动汽车）"
+   ],
+   "lemma": ""
+  },
+  "vehicle": {
+   "phone": "ˈviːəkl",
+   "senses": [
+    "n. 车辆、交通工具（electric vehicle 电动汽车，缩写为 EV）"
+   ],
+   "lemma": ""
+  },
+  "exports": {
+   "phone": "ˈekspɔːts",
+   "senses": [
+    "n. 出口、出口商品（export 的复数；此处作名词，重音在前）"
+   ],
+   "lemma": "export"
+  },
+  "in": {
+   "phone": "ɪn",
+   "senses": [
+    "prep. 在……方面（in a change to… 在……方面的一项变化）；在……里面"
+   ],
+   "lemma": ""
+  },
+  "a": {
+   "phone": "ə; eɪ",
+   "senses": [
+    "art. 一（个）（不定冠词）"
+   ],
+   "lemma": ""
+  },
+  "change": {
+   "phone": "tʃeɪndʒ",
+   "senses": [
+    "n. 变化、改变（a change to sth 对某事的改变）"
+   ],
+   "lemma": ""
+  },
+  "brexit": {
+   "phone": "ˈbreksɪt",
+   "senses": [
+    "n. 英国脱欧（Britain 与 exit 合成的专有名词，指英国退出欧盟）"
+   ],
+   "lemma": ""
+  },
+  "trading": {
+   "phone": "ˈtreɪdɪŋ",
+   "senses": [
+    "adj. 贸易的（trading conditions 贸易条件；trade 的现在分词作定语）"
+   ],
+   "lemma": "trade"
+  },
+  "conditions": {
+   "phone": "kənˈdɪʃnz",
+   "senses": [
+    "n. 条件、环境（condition 的复数；trading conditions 贸易条件）"
+   ],
+   "lemma": "condition"
+  },
+  "industry": {
+   "phone": "ˈɪndəstri",
+   "senses": [
+    "n. 行业、业界（the industry 此处指欧洲汽车产业）"
+   ],
+   "lemma": ""
+  },
+  "said": {
+   "phone": "sed",
+   "senses": [
+    "v. 说、表示（say 的过去式；the industry said 业界表示，作插入语）"
+   ],
+   "lemma": "say"
+  },
+  "was": {
+   "phone": "wɒz; wəz",
+   "senses": [
+    "v. 是（be 的单数过去式；与过去分词连用构成被动语态）"
+   ],
+   "lemma": "be"
+  },
+  "desperately": {
+   "phone": "ˈdespərətli",
+   "senses": [
+    "adv. 极度地、迫切地（表示非常需要；desperately needed 迫切需要的）"
+   ],
+   "lemma": ""
+  },
+  "needed": {
+   "phone": "ˈniːdɪd",
+   "senses": [
+    "v. 需要（need 的过去分词；was needed 被需要）"
+   ],
+   "lemma": "need"
+  },
+  "prevent": {
+   "phone": "prɪˈvent",
+   "senses": [
+    "v. 阻止、防止（prevent sb/sth doing sth 阻止……做某事）"
+   ],
+   "lemma": ""
+  },
+  "chinese": {
+   "phone": "ˌtʃaɪˈniːz",
+   "senses": [
+    "adj. 中国的、中国产的（Chinese rivals 中国竞争对手）"
+   ],
+   "lemma": ""
+  },
+  "rivals": {
+   "phone": "ˈraɪvlz",
+   "senses": [
+    "n. 竞争对手（rival 的复数；business rivals 商业对手）"
+   ],
+   "lemma": "rival"
+  },
+  "further": {
+   "phone": "ˈfɜːðə(r)",
+   "senses": [
+    "adv. 进一步地、更多地（further eating into 进一步蚕食）"
+   ],
+   "lemma": ""
+  },
+  "eating": {
+   "phone": "ˈiːtɪŋ",
+   "senses": [
+    "v. 侵蚀、蚕食（eat 的现在分词；eat into 逐步侵占市场份额）"
+   ],
+   "lemma": "eat"
+  },
+  "into": {
+   "phone": "ˈɪntuː; ˈɪntə",
+   "senses": [
+    "prep. 进入、到……里面（eat into 侵蚀、蚕食）"
+   ],
+   "lemma": ""
+  },
+  "european": {
+   "phone": "ˌjʊərəˈpiːən",
+   "senses": [
+    "adj. 欧洲的（European markets 欧洲市场）"
+   ],
+   "lemma": ""
+  },
+  "markets": {
+   "phone": "ˈmɑːkɪts",
+   "senses": [
+    "n. 市场（market 的复数）"
+   ],
+   "lemma": "market"
+  },
+  "blanket": {
+   "phone": "ˈblæŋkɪt",
+   "senses": [
+    "adj. 全面的、一刀切的（a blanket 10% tariff 统一征收 10% 的关税；本义「毯子」，此处作定语形容词）"
+   ],
+   "lemma": ""
+  },
+  "tariff": {
+   "phone": "ˈtærɪf",
+   "senses": [
+    "n. 关税（单数形式；that tariff 指前文提到的 10% 关税）"
+   ],
+   "lemma": ""
+  },
+  "ev": {
+   "phone": "ˌiː ˈviː",
+   "senses": [
+    "abbr. 电动汽车（electric vehicle 的缩写）"
+   ],
+   "lemma": ""
+  },
+  "imports": {
+   "phone": "ˈɪmpɔːts",
+   "senses": [
+    "n. 进口、进口商品（import 的复数；此处作名词，重音在前）"
+   ],
+   "lemma": "import"
+  },
+  "territories": {
+   "phone": "ˈterətriz",
+   "senses": [
+    "n. 领土、地区（territory 的复数；in each other’s territories 在彼此境内）"
+   ],
+   "lemma": "territory"
+  },
+  "due": {
+   "phone": "djuː",
+   "senses": [
+    "adj. 预定的、到期的（be due to do sth 定于做某事；was due to come into force 原定生效）"
+   ],
+   "lemma": ""
+  },
+  "come": {
+   "phone": "kʌm",
+   "senses": [
+    "v. 来（come into force 生效、开始实施）"
+   ],
+   "lemma": ""
+  },
+  "force": {
+   "phone": "fɔːs",
+   "senses": [
+    "n. 效力、生效（come into force 开始生效；此处不是「武力、力量」）"
+   ],
+   "lemma": ""
+  },
+  "january": {
+   "phone": "ˈdʒænjuəri",
+   "senses": [
+    "n. 一月（on 1 January 在 1 月 1 日）"
+   ],
+   "lemma": ""
+  },
+  "as": {
+   "phone": "æz; əz",
+   "senses": [
+    "prep. 作为（as part of 作为……的一部分）"
+   ],
+   "lemma": ""
+  },
+  "part": {
+   "phone": "pɑːt",
+   "senses": [
+    "n. 部分（part of ……的一部分）"
+   ],
+   "lemma": ""
+  },
+  "of": {
+   "phone": "ɒv; əv",
+   "senses": [
+    "prep. ……的（表示所属或构成关系）"
+   ],
+   "lemma": ""
+  },
+  "original": {
+   "phone": "əˈrɪdʒənl",
+   "senses": [
+    "adj. 最初的、原先的（the original … agreement 最初的……协定）"
+   ],
+   "lemma": ""
+  },
+  "trade": {
+   "phone": "treɪd",
+   "senses": [
+    "n. 贸易（trade and cooperation agreement 贸易与合作协定）"
+   ],
+   "lemma": ""
+  },
+  "cooperation": {
+   "phone": "kəʊˌɒpəˈreɪʃn",
+   "senses": [
+    "n. 合作、协作（trade and cooperation agreement 贸易与合作协定）"
+   ],
+   "lemma": ""
+  },
+  "agreement": {
+   "phone": "əˈɡriːmənt",
+   "senses": [
+    "n. 协议、协定（the original Brexit trade and cooperation agreement 最初的脱欧贸易与合作协定）"
+   ],
+   "lemma": ""
+  },
+  "commission": {
+   "phone": "kəˈmɪʃn",
+   "senses": [
+    "n. 委员会（the European Commission 欧盟委员会，欧盟的行政机构）"
+   ],
+   "lemma": ""
+  },
+  "announced": {
+   "phone": "əˈnaʊnst",
+   "senses": [
+    "v. 宣布、公布（announce 的过去式）"
+   ],
+   "lemma": "announce"
+  },
+  "monday": {
+   "phone": "ˈmʌndeɪ",
+   "senses": [
+    "n. 星期一（on Monday 在周一）"
+   ],
+   "lemma": ""
+  },
+  "that": {
+   "phone": "ðæt; ðət",
+   "senses": [
+    "conj. 引导宾语从句，无实义（announced that… 宣布……）；det. 那、那个（that tariff 那项关税）"
+   ],
+   "lemma": ""
+  },
+  "it": {
+   "phone": "ɪt",
+   "senses": [
+    "pron. 它（指代 the European Commission 欧盟委员会）"
+   ],
+   "lemma": ""
+  },
+  "would": {
+   "phone": "wʊd; wəd",
+   "senses": [
+    "modal v. 将会（will 的过去式，用于转述宣布时的将来安排；would delay 将推迟）"
+   ],
+   "lemma": ""
+  },
+  "delay": {
+   "phone": "dɪˈleɪ",
+   "senses": [
+    "v. 推迟、延迟（delay that tariff 推迟那项关税）"
+   ],
+   "lemma": ""
+  },
+  "for": {
+   "phone": "fɔː(r); fə(r)",
+   "senses": [
+    "prep. 持续（for two years 为期两年，for + 时间段表示持续多久）"
+   ],
+   "lemma": ""
+  },
+  "two": {
+   "phone": "tuː",
+   "senses": [
+    "num. 二、两（two years 两年）"
+   ],
+   "lemma": ""
+  },
+  "years": {
+   "phone": "jɪəz",
+   "senses": [
+    "n. 年（year 的复数）"
+   ],
+   "lemma": "year"
+  },
+  "until": {
+   "phone": "ənˈtɪl",
+   "senses": [
+    "prep. 直到（until 31 December 2028 直到 2028 年 12 月 31 日）"
+   ],
+   "lemma": ""
+  },
+  "december": {
+   "phone": "dɪˈsembə(r)",
+   "senses": [
+    "n. 十二月（31 December 2028 2028 年 12 月 31 日）"
+   ],
+   "lemma": ""
+  }
+ },
+ "sentences": [
+  {
+   "en": "The EU and the UK have agreed to suspend tariffs on each other’s electric vehicle exports in a change to Brexit trading conditions the industry said was desperately needed to prevent Chinese rivals further eating into European markets.",
+   "zh": "欧盟与英国已同意暂停对彼此出口的电动汽车征收关税。这是脱欧贸易条件的一项改变，业界表示，此举迫切必要，以防中国竞争对手进一步蚕食欧洲市场。",
+   "grammar": "<b>主干</b>：The EU and the UK（并列主语，and 单独成块标 cc）+ have agreed（谓语，现在完成时）+ to suspend …（不定式短语作宾语，agree to do sth 同意做某事）。<br><b>宾语部分</b>：suspend 的宾语是 tariffs，on each other’s electric vehicle exports 是介词短语作后置定语，说明是对「彼此出口的电动汽车」征收的关税；in a change to Brexit trading conditions 作状语，说明这一决定是对脱欧贸易条件的一项修改（a change to sth 对某事的改变）。<br><b>定语从句</b>：the industry said was desperately needed … 修饰 conditions，关系代词 that/which 被省略，the industry said 是插入语。从句里 the industry 看作从主、said 为从谓，was desperately needed 是被动语态作从句谓语（主语即省略的关系代词，指 conditions），be needed to do sth 表示「被需要用来做某事」。<br><b>不定式与动名词</b>：to prevent 作目的状语（为了防止……）；prevent sb (from) doing sth 阻止某人做某事，Chinese rivals 是 prevent 的宾语，further eating into European markets 是动名词短语作宾语补足语；eat into 意为「蚕食、侵占」，further 作程度状语「进一步」。<br><b>时态</b>：have agreed 用现在完成时强调协议已经达成且对现在有影响；said、was needed 用一般过去时叙述业界此前的表态与评估。",
+   "parse": [
+    {
+     "t": "The EU ",
+     "r": "s",
+     "g": 0,
+     "lbl": "主语"
+    },
+    {
+     "t": "and ",
+     "r": "cc",
+     "g": 1,
+     "lbl": "连词"
+    },
+    {
+     "t": "the UK ",
+     "r": "s",
+     "g": 2,
+     "lbl": "主语（并列）"
+    },
+    {
+     "t": "have agreed ",
+     "r": "v",
+     "g": 3,
+     "lbl": "谓语"
+    },
+    {
+     "t": "to suspend ",
+     "r": "o",
+     "g": 4,
+     "lbl": "宾语（不定式）"
+    },
+    {
+     "t": "tariffs ",
+     "r": "o",
+     "g": 5,
+     "lbl": "宾语"
+    },
+    {
+     "t": "on each other’s ",
+     "r": "m",
+     "g": 6,
+     "lbl": "后置定语"
+    },
+    {
+     "t": "electric vehicle exports ",
+     "r": "m",
+     "g": 6
+    },
+    {
+     "t": "in a change ",
+     "r": "m",
+     "g": 7,
+     "lbl": "状语（说明背景）"
+    },
+    {
+     "t": "to Brexit trading conditions ",
+     "r": "m",
+     "g": 7
+    },
+    {
+     "t": "the industry ",
+     "r": "cs",
+     "g": 8,
+     "lbl": "定语从句（省略 that）"
+    },
+    {
+     "t": "said ",
+     "r": "cv",
+     "g": 9,
+     "lbl": "从谓"
+    },
+    {
+     "t": "was desperately needed ",
+     "r": "cv",
+     "g": 10,
+     "lbl": "从谓（被动）"
+    },
+    {
+     "t": "to prevent ",
+     "r": "m",
+     "g": 11,
+     "lbl": "目的状语"
+    },
+    {
+     "t": "Chinese rivals ",
+     "r": "o",
+     "g": 12,
+     "lbl": "宾语"
+    },
+    {
+     "t": "further eating into European markets.",
+     "r": "m",
+     "g": 13,
+     "lbl": "宾补（动名词短语）"
+    }
+   ],
+   "audio": {
+    "us": "audio/2026-12-22/a4e3ff9b8831.mp3"
+   }
+  },
+  {
+   "en": "A blanket 10% tariff on EV imports and exports in each other’s territories was due to come into force on 1 January as part of the original Brexit trade and cooperation agreement in 2020.",
+   "zh": "根据 2020 年脱欧贸易与合作协定，一项对彼此境内进出口电动汽车统一征收 10% 的关税原定于 1 月 1 日生效。",
+   "grammar": "<b>主干</b>：A blanket 10% tariff（主语）+ was due（谓语，be due to do sth 表示「定于、预定做某事」）+ to come into force（不定式短语作补足语，come into force 意为「生效」）。<br><b>主语的修饰</b>：on EV imports and exports 是介词短语作后置定语修饰 tariff；and 连接两个并列名词 imports 与 exports，单独成块标 cc；in each other’s territories 说明进出口发生的范围（在彼此领土/境内）。blanket 此处是形容词「一刀切的、全面的」，不是「毯子」。<br><b>时间与状语</b>：on 1 January 是时间状语；as part of the original Brexit trade and cooperation agreement 是方式/背景状语，说明这项关税是 2020 年脱欧贸易与合作协定的一部分，trade and cooperation 中的 and 连接两个并列名词，同样单独标 cc；in 2020 指协定签订的年份。<br><b>时态</b>：was due 用一般过去时表示当时看来是「原定」，与后文被推迟形成对比；to come into force 用不定式表示尚未发生的将来动作。",
+   "parse": [
+    {
+     "t": "A blanket 10% tariff ",
+     "r": "s",
+     "g": 0,
+     "lbl": "主语"
+    },
+    {
+     "t": "on EV imports ",
+     "r": "m",
+     "g": 1,
+     "lbl": "后置定语"
+    },
+    {
+     "t": "and ",
+     "r": "cc",
+     "g": 2,
+     "lbl": "连词"
+    },
+    {
+     "t": "exports ",
+     "r": "m",
+     "g": 3,
+     "lbl": "后置定语（并列）"
+    },
+    {
+     "t": "in each other’s territories ",
+     "r": "m",
+     "g": 4,
+     "lbl": "后置定语"
+    },
+    {
+     "t": "was due ",
+     "r": "v",
+     "g": 5,
+     "lbl": "谓语"
+    },
+    {
+     "t": "to come into force ",
+     "r": "m",
+     "g": 6,
+     "lbl": "补足语（不定式）"
+    },
+    {
+     "t": "on 1 January ",
+     "r": "m",
+     "g": 7,
+     "lbl": "时间状语"
+    },
+    {
+     "t": "as part of ",
+     "r": "m",
+     "g": 8,
+     "lbl": "状语（说明性质）"
+    },
+    {
+     "t": "the original Brexit trade ",
+     "r": "m",
+     "g": 8
+    },
+    {
+     "t": "and ",
+     "r": "cc",
+     "g": 9,
+     "lbl": "连词"
+    },
+    {
+     "t": "cooperation agreement ",
+     "r": "m",
+     "g": 10,
+     "lbl": "并列名词"
+    },
+    {
+     "t": "in 2020.",
+     "r": "m",
+     "g": 11,
+     "lbl": "时间状语"
+    }
+   ],
+   "audio": {
+    "us": "audio/2026-12-22/eae5da2390f2.mp3"
+   }
+  },
+  {
+   "en": "The European Commission announced on Monday that it would delay that tariff for two years until 31 December 2028.",
+   "zh": "欧盟委员会周一宣布，将该关税推迟两年，直到 2028 年 12 月 31 日。",
+   "grammar": "<b>主干</b>：The European Commission（主语）+ announced（谓语）+ that it would delay that tariff …（that 引导宾语从句）。<br><b>宾语从句</b>：that 只作引导词、无实义；从主 it 指代欧盟委员会，从谓 would delay（would 是 will 的过去式，用于转述宣布时的将来安排，表示「将会推迟」），从宾 that tariff 指前文提到的 10% 关税。on Monday 是时间状语。<br><b>其他状语</b>：for two years 表示推迟的时长（for + 时间段）；until 31 December 2028 表示推迟后的期限「直到 2028 年 12 月 31 日」。<br><b>词义辨析</b>：本句出现两个 that，第一个是引导宾语从句的连词（读弱音 /ðət/），第二个是限定名词 tariff 的指示代词「那项」（读强音 /ðæt/）；delay 是及物动词「推迟」，直接接宾语 that tariff。",
+   "parse": [
+    {
+     "t": "The European Commission ",
+     "r": "s",
+     "g": 0,
+     "lbl": "主语"
+    },
+    {
+     "t": "announced ",
+     "r": "v",
+     "g": 1,
+     "lbl": "谓语"
+    },
+    {
+     "t": "on Monday ",
+     "r": "m",
+     "g": 2,
+     "lbl": "时间状语"
+    },
+    {
+     "t": "that ",
+     "r": "c",
+     "g": 3,
+     "lbl": "宾语从句"
+    },
+    {
+     "t": "it ",
+     "r": "cs",
+     "g": 4,
+     "lbl": "从主"
+    },
+    {
+     "t": "would delay ",
+     "r": "cv",
+     "g": 5,
+     "lbl": "从谓"
+    },
+    {
+     "t": "that tariff ",
+     "r": "co",
+     "g": 6,
+     "lbl": "从宾"
+    },
+    {
+     "t": "for two years ",
+     "r": "m",
+     "g": 7,
+     "lbl": "时间状语"
+    },
+    {
+     "t": "until 31 December 2028.",
+     "r": "m",
+     "g": 8,
+     "lbl": "时间状语"
+    }
+   ],
+   "audio": {
+    "us": "audio/2026-12-22/8da9074444b4.mp3"
+   }
+  }
+ ]
+}

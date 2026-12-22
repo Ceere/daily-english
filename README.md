@@ -132,8 +132,19 @@ python scripts/build_all.py
 
 <!-- WORDS:BEGIN -->
 
-共 **115** 个词，按课程日期倒序。这一节由 `scripts/export_words.py` 自动生成，不需要手动维护。
+共 **121** 个词，按课程日期倒序。这一节由 `scripts/export_words.py` 自动生成，不需要手动维护。
 
+
+**2026-12-21**（6 词）
+
+| 词 | 音标 | 释义 |
+|---|---|---|
+| appeals | /əˈpiːlz/ | 上诉 |
+| inclined | /ɪnˈklaɪnd/ | 倾向于……的、愿意的 |
+| act | /ækt/ | 法案、法令（此处在法律名称中 |
+| imposed | /ɪmˈpəʊzd/ | 征收、强加 |
+| refunds | /ˈriːfʌndz/ | 退款 |
+| reimbursements | /ˌriːɪmˈbɜːsmənts/ | 退还、报销 |
 
 **2026-12-17**（7 词）
 
