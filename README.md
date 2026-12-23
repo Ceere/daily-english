@@ -132,8 +132,20 @@ python scripts/build_all.py
 
 <!-- WORDS:BEGIN -->
 
-共 **121** 个词，按课程日期倒序。这一节由 `scripts/export_words.py` 自动生成，不需要手动维护。
+共 **128** 个词，按课程日期倒序。这一节由 `scripts/export_words.py` 自动生成，不需要手动维护。
 
+
+**2026-12-22**（7 词）
+
+| 词 | 音标 | 释义 |
+|---|---|---|
+| come into force | /kʌm ˈɪntuː fɔːs/ | 生效、开始实施 |
+| commission | /kəˈmɪʃn/ | 委员会 |
+| territories | /ˈterətriz/ | 领土、地区 |
+| desperately | /ˈdespərətli/ | 极度地、迫切地 |
+| blanket | /ˈblæŋkɪt/ | 全面的、一刀切的 |
+| rivals | /ˈraɪvlz/ | 竞争对手 |
+| brexit | /ˈbreksɪt/ | 英国脱欧 |
 
 **2026-12-21**（6 词）
 

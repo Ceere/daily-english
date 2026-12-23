@@ -1,0 +1,859 @@
+{
+ "title": "英国 12 月零售销售转冷：CBI 月度销售差额由 +9 跌至 -16，明年 1 月预计进一步下滑",
+ "date": "2026-12-23",
+ "topic": "经济 Economy",
+ "source": "Reuters · 2026-12-21",
+ "keywords": [
+  "cooled",
+  "households",
+  "inflation",
+  "balance",
+  "compares",
+  "decline",
+  "forecast",
+  "squeezes"
+ ],
+ "phrases": [
+  {
+   "t": "cutting back on",
+   "phone": "ˈkʌtɪŋ bæk ɒn",
+   "senses": [
+    "削减、缩减（cut back on sth，常指削减开支或消费；cutting back on spending 削减开支）"
+   ],
+   "audio": {
+    "us": "audio/2026-12-23/bffcec0281a7.mp3",
+    "uk": "audio/2026-12-23/c403b1cb3679.mp3"
+   }
+  },
+  {
+   "t": "linked to",
+   "phone": "lɪŋkt tuː",
+   "senses": [
+    "与……有关联、由……引起（be linked to sth；possibly linked to 可能与……有关）"
+   ],
+   "audio": {
+    "us": "audio/2026-12-23/112cd5cfc334.mp3",
+    "uk": "audio/2026-12-23/1f8afe26ee51.mp3"
+   }
+  },
+  {
+   "t": "against a year ago",
+   "phone": "əˈɡenst ə jɪə(r) əˈɡəʊ",
+   "senses": [
+    "与一年前相比（compare … against a year ago 把……与一年前作比较）"
+   ],
+   "audio": {
+    "us": "audio/2026-12-23/4e6ef45ab33d.mp3",
+    "uk": "audio/2026-12-23/1552f08db9cf.mp3"
+   }
+  },
+  {
+   "t": "Looking ahead",
+   "phone": "ˈlʊkɪŋ əˈhed",
+   "senses": [
+    "展望未来、往后看（现在分词短语作状语，引出对未来的预测）"
+   ],
+   "audio": {
+    "us": "audio/2026-12-23/99c090b23be7.mp3",
+    "uk": "audio/2026-12-23/6067f6c2619c.mp3"
+   }
+  }
+ ],
+ "glosses": {
+  "british": {
+   "phone": "ˈbrɪtɪʃ",
+   "senses": [
+    "adj. 英国的（British retail sales 英国零售销售）"
+   ],
+   "lemma": ""
+  },
+  "retail": {
+   "phone": "ˈriːteɪl",
+   "senses": [
+    "adj. 零售的（retail sales 零售额、零售销售；此处作定语修饰 sales）"
+   ],
+   "lemma": ""
+  },
+  "sales": {
+   "phone": "seɪlz",
+   "senses": [
+    "n. 销售、销售额（sale 的复数；retail sales 零售额，sales volume 销售量）"
+   ],
+   "lemma": "sale"
+  },
+  "cooled": {
+   "phone": "kuːld",
+   "senses": [
+    "v. 降温、放缓（cool 的过去式；此处指销售势头冷却、放缓，不是「变凉」）"
+   ],
+   "lemma": "cool"
+  },
+  "in": {
+   "phone": "ɪn",
+   "senses": [
+    "prep. 在……（时间，in December 在 12 月）；在……方面（in sales 在销售方面）"
+   ],
+   "lemma": ""
+  },
+  "december": {
+   "phone": "dɪˈsembə(r)",
+   "senses": [
+    "n. 十二月（in December 在 12 月）"
+   ],
+   "lemma": ""
+  },
+  "after": {
+   "phone": "ˈɑːftə(r)",
+   "senses": [
+    "prep. 在……之后（after a strong November 在强劲的 11 月之后）"
+   ],
+   "lemma": ""
+  },
+  "a": {
+   "phone": "ə; eɪ",
+   "senses": [
+    "art. 一（个）（不定冠词）"
+   ],
+   "lemma": ""
+  },
+  "strong": {
+   "phone": "strɒŋ",
+   "senses": [
+    "adj. 强劲的、表现好的（a strong November 表现强劲的 11 月）"
+   ],
+   "lemma": ""
+  },
+  "november": {
+   "phone": "nəʊˈvembə(r)",
+   "senses": [
+    "n. 十一月（in November 在 11 月）"
+   ],
+   "lemma": ""
+  },
+  "possibly": {
+   "phone": "ˈpɒsəbli",
+   "senses": [
+    "adv. 可能、也许（表示推测，语气较委婉）"
+   ],
+   "lemma": ""
+  },
+  "linked": {
+   "phone": "lɪŋkt",
+   "senses": [
+    "v. 有关联（link 的过去分词；be linked to 与……有关、由……引起）"
+   ],
+   "lemma": "link"
+  },
+  "to": {
+   "phone": "tuː; tə",
+   "senses": [
+    "prep. 与、到（linked to 与……有关；pointing to 指向、表明）；不定式符号"
+   ],
+   "lemma": ""
+  },
+  "households": {
+   "phone": "ˈhaʊshəʊldz",
+   "senses": [
+    "n. 家庭、住户（household 的复数；此处指消费者家庭）"
+   ],
+   "lemma": "household"
+  },
+  "cutting": {
+   "phone": "ˈkʌtɪŋ",
+   "senses": [
+    "v. 削减、缩减（cut 的现在分词；cut back on sth 削减某方面的开支）"
+   ],
+   "lemma": "cut"
+  },
+  "back": {
+   "phone": "bæk",
+   "senses": [
+    "adv. 回、向后（cut back 缩减、削减；cut back on spending 削减开支）"
+   ],
+   "lemma": ""
+  },
+  "on": {
+   "phone": "ɒn",
+   "senses": [
+    "prep. 在……方面（cut back on spending 削减开支；pressure on household spending 对家庭开支的压力）"
+   ],
+   "lemma": ""
+  },
+  "spending": {
+   "phone": "ˈspendɪŋ",
+   "senses": [
+    "n. 支出、开销（household spending 家庭开支）"
+   ],
+   "lemma": ""
+  },
+  "as": {
+   "phone": "æz; əz",
+   "senses": [
+    "conj. 随着（as inflation rises 随着通胀上升）；此处引导原因/时间状语从句"
+   ],
+   "lemma": ""
+  },
+  "inflation": {
+   "phone": "ɪnˈfleɪʃ(ə)n",
+   "senses": [
+    "n. 通货膨胀（inflation rises 通胀上升；higher inflation 更高的通胀）"
+   ],
+   "lemma": ""
+  },
+  "rises": {
+   "phone": "ˈraɪzɪz",
+   "senses": [
+    "v. 上升、上涨（rise 的第三人称单数）"
+   ],
+   "lemma": "rise"
+  },
+  "survey": {
+   "phone": "ˈsɜːveɪ",
+   "senses": [
+    "n. 调查、调研（a survey showed 一项调查显示）"
+   ],
+   "lemma": ""
+  },
+  "showed": {
+   "phone": "ʃəʊd",
+   "senses": [
+    "v. 显示、表明（show 的过去式）"
+   ],
+   "lemma": "show"
+  },
+  "monday": {
+   "phone": "ˈmʌndeɪ",
+   "senses": [
+    "n. 星期一（on Monday 在周一）"
+   ],
+   "lemma": ""
+  },
+  "the": {
+   "phone": "ðə; ði",
+   "senses": [
+    "art. 这；那（定冠词，特指双方已知的人或事物）"
+   ],
+   "lemma": ""
+  },
+  "confederation": {
+   "phone": "kənˌfedəˈreɪʃn",
+   "senses": [
+    "n. 联合会、联盟（the Confederation of British Industry 英国工业联合会）"
+   ],
+   "lemma": ""
+  },
+  "of": {
+   "phone": "ɒv; əv",
+   "senses": [
+    "prep. ……的（表示所属或构成关系）"
+   ],
+   "lemma": ""
+  },
+  "industry": {
+   "phone": "ˈɪndəstri",
+   "senses": [
+    "n. 工业、行业（Confederation of British Industry 英国工业联合会）"
+   ],
+   "lemma": ""
+  },
+  "cbi": {
+   "phone": "ˌsiː biː ˈaɪ",
+   "senses": [
+    "abbr. 英国工业联合会（Confederation of British Industry 的缩写，英国雇主与行业协会组织）"
+   ],
+   "lemma": ""
+  },
+  "said": {
+   "phone": "sed",
+   "senses": [
+    "v. 说、表示（say 的过去式；CBI said 英国工业联合会表示）"
+   ],
+   "lemma": "say"
+  },
+  "its": {
+   "phone": "ɪts",
+   "senses": [
+    "pron. 它的（it 的所有格，指代 CBI）"
+   ],
+   "lemma": ""
+  },
+  "monthly": {
+   "phone": "ˈmʌnθli",
+   "senses": [
+    "adj. 每月的、月度的（monthly sales volume balance 月度销售差额）"
+   ],
+   "lemma": ""
+  },
+  "volume": {
+   "phone": "ˈvɒljuːm",
+   "senses": [
+    "n. 总量、数量（sales volume 销售量；此处不是「音量、体积」）"
+   ],
+   "lemma": ""
+  },
+  "balance": {
+   "phone": "ˈbæləns",
+   "senses": [
+    "n. 差额、平衡（sales volume balance 销售差额指数，以正负值表示销售同比增减）"
+   ],
+   "lemma": ""
+  },
+  "which": {
+   "phone": "wɪtʃ",
+   "senses": [
+    "pron. 关系代词，引导非限制定语从句，指代前面的 balance 或前面整件事，在从句中作主语"
+   ],
+   "lemma": ""
+  },
+  "compares": {
+   "phone": "kəmˈpeəz",
+   "senses": [
+    "v. 比较、对比（compare A against B 把 A 与 B 相比；此处指把本月销售与一年前相比）"
+   ],
+   "lemma": "compare"
+  },
+  "against": {
+   "phone": "əˈɡenst",
+   "senses": [
+    "prep. 与……相比（compare sales against a year ago 将销售与一年前相比）；反对"
+   ],
+   "lemma": ""
+  },
+  "year": {
+   "phone": "jɪə(r)",
+   "senses": [
+    "n. 年（a year ago 一年前）"
+   ],
+   "lemma": ""
+  },
+  "ago": {
+   "phone": "əˈɡəʊ",
+   "senses": [
+    "adv. 以前（a year ago 一年前）"
+   ],
+   "lemma": ""
+  },
+  "fell": {
+   "phone": "fel",
+   "senses": [
+    "v. 下跌、下降（fall 的过去式；从 +9 降至 -16）"
+   ],
+   "lemma": "fall"
+  },
+  "from": {
+   "phone": "frɒm; frəm",
+   "senses": [
+    "prep. 从、由（from +9 从 +9 的水平；from A to B 从 A 到 B）"
+   ],
+   "lemma": ""
+  },
+  "had": {
+   "phone": "hæd; həd",
+   "senses": [
+    "aux. 已经（与过去分词连用构成过去完成时；had been 曾是）"
+   ],
+   "lemma": ""
+  },
+  "been": {
+   "phone": "biːn; bɪn",
+   "senses": [
+    "v. 是（be 的过去分词；had been the highest reading 曾是最高读数）"
+   ],
+   "lemma": "be"
+  },
+  "highest": {
+   "phone": "ˈhaɪɪst",
+   "senses": [
+    "adj. 最高的（high 的最高级）"
+   ],
+   "lemma": "high"
+  },
+  "reading": {
+   "phone": "ˈriːdɪŋ",
+   "senses": [
+    "n. 读数、数据（a reading 一项读数、一个统计数据；此处不是「阅读」）"
+   ],
+   "lemma": ""
+  },
+  "since": {
+   "phone": "sɪns",
+   "senses": [
+    "prep. 自……以来（since December 2022 自 2022 年 12 月以来）"
+   ],
+   "lemma": ""
+  },
+  "looking": {
+   "phone": "ˈlʊkɪŋ",
+   "senses": [
+    "v. 看、展望（look 的现在分词；Looking ahead 展望未来）"
+   ],
+   "lemma": "look"
+  },
+  "ahead": {
+   "phone": "əˈhed",
+   "senses": [
+    "adv. 向前、未来（Looking ahead 展望未来、往后看）"
+   ],
+   "lemma": ""
+  },
+  "retailers": {
+   "phone": "ˈriːteɪləz",
+   "senses": [
+    "n. 零售商（retailer 的复数）"
+   ],
+   "lemma": "retailer"
+  },
+  "expect": {
+   "phone": "ɪkˈspekt",
+   "senses": [
+    "v. 预计、预期（retailers expect 零售商预计）"
+   ],
+   "lemma": ""
+  },
+  "faster": {
+   "phone": "ˈfɑːstə(r)",
+   "senses": [
+    "adj. 更快的（fast 的比较级；a faster decline 更快的下滑）"
+   ],
+   "lemma": "fast"
+  },
+  "decline": {
+   "phone": "dɪˈklaɪn",
+   "senses": [
+    "n. 下降、下滑（a decline in sales 销售下滑；此处作名词）"
+   ],
+   "lemma": ""
+  },
+  "january": {
+   "phone": "ˈdʒænjuəri",
+   "senses": [
+    "n. 一月（in January 在 1 月）"
+   ],
+   "lemma": ""
+  },
+  "with": {
+   "phone": "wɪð",
+   "senses": [
+    "prep. 伴随、随着（with our latest forecast pointing to… 伴随/独立主格结构，表示伴随情况）"
+   ],
+   "lemma": ""
+  },
+  "our": {
+   "phone": "ˈaʊə(r)",
+   "senses": [
+    "pron. 我们的（our latest forecast 我们最新的预测，引语中 CBI 的自称）"
+   ],
+   "lemma": ""
+  },
+  "latest": {
+   "phone": "ˈleɪtɪst",
+   "senses": [
+    "adj. 最新的（latest forecast 最新预测）"
+   ],
+   "lemma": ""
+  },
+  "forecast": {
+   "phone": "ˈfɔːkɑːst",
+   "senses": [
+    "n. 预测、预报（our latest forecast 我们最新的预测）"
+   ],
+   "lemma": ""
+  },
+  "pointing": {
+   "phone": "ˈpɔɪntɪŋ",
+   "senses": [
+    "v. 指向、表明（point 的现在分词；point to sth 指向、表明某事）"
+   ],
+   "lemma": "point"
+  },
+  "further": {
+   "phone": "ˈfɜːðə(r)",
+   "senses": [
+    "adj. 进一步的、更多的（further pressure 进一步的压力）"
+   ],
+   "lemma": ""
+  },
+  "pressure": {
+   "phone": "ˈpreʃə(r)",
+   "senses": [
+    "n. 压力（further pressure on household spending 对家庭开支的进一步压力）"
+   ],
+   "lemma": ""
+  },
+  "household": {
+   "phone": "ˈhaʊshəʊld",
+   "senses": [
+    "n. 家庭（household spending 家庭开支；此处作定语修饰 spending）"
+   ],
+   "lemma": ""
+  },
+  "higher": {
+   "phone": "ˈhaɪə(r)",
+   "senses": [
+    "adj. 更高的（high 的比较级；higher inflation 更高的通胀）"
+   ],
+   "lemma": "high"
+  },
+  "squeezes": {
+   "phone": "ˈskwiːzɪz",
+   "senses": [
+    "v. 挤压、压缩（squeeze 的第三人称单数；squeeze incomes 挤压收入）"
+   ],
+   "lemma": "squeeze"
+  },
+  "real": {
+   "phone": "rɪəl",
+   "senses": [
+    "adj. 实际的（real disposable incomes 实际可支配收入，即扣除通胀后的购买力）"
+   ],
+   "lemma": ""
+  },
+  "disposable": {
+   "phone": "dɪˈspəʊzəbl",
+   "senses": [
+    "adj. 可自由支配的（disposable income 可支配收入）；一次性的"
+   ],
+   "lemma": ""
+  },
+  "incomes": {
+   "phone": "ˈɪnkʌmz",
+   "senses": [
+    "n. 收入（income 的复数；disposable incomes 可支配收入）"
+   ],
+   "lemma": "income"
+  },
+  "lead": {
+   "phone": "liːd",
+   "senses": [
+    "adj. 首席的、主要的（lead economist 首席经济学家；此处作定语，不是动词「领导」）"
+   ],
+   "lemma": ""
+  },
+  "economist": {
+   "phone": "ɪˈkɒnəmɪst",
+   "senses": [
+    "n. 经济学家（CBI Lead Economist 英国工业联合会首席经济学家）"
+   ],
+   "lemma": ""
+  },
+  "martin": {
+   "phone": "ˈmɑːtɪn",
+   "senses": [
+    "n. 马丁（人名，Martin Sartorius 的名）"
+   ],
+   "lemma": ""
+  },
+  "sartorius": {
+   "phone": "sɑːˈtɔːriəs",
+   "senses": [
+    "n. 萨托里乌斯（人名，英国工业联合会首席经济学家 Martin Sartorius 的姓）"
+   ],
+   "lemma": ""
+  }
+ },
+ "sentences": [
+  {
+   "en": "British retail sales cooled in December after a strong November, possibly linked to households cutting back on spending as inflation rises, a survey showed on Monday.",
+   "zh": "一项调查显示，英国 12 月零售销售在经历强劲的 11 月后有所降温，这可能与通胀上升之际家庭削减开支有关。",
+   "grammar": "<b>主干</b>：British retail sales（主语）+ cooled（谓语，不及物动词，意为「降温、放缓」）+ a survey showed on Monday（插入语，说明消息来源，a survey 另作主语、showed 为谓语）。<br><b>状语</b>：in December 是时间状语；after a strong November 是时间状语，after 为介词，表示在强劲的 11 月之后；possibly linked to households cutting back on spending 是过去分词短语作原因状语（be linked to「与……有关」，possibly 表推测），其中 cutting back on spending 是现在分词短语修饰 households，说明家庭正在削减开支。<br><b>从句</b>：as inflation rises 是原因/时间状语从句，as 单独成块标 c，从句内部 inflation 为从主、rises 为从谓，意为「随着通胀上升」。<br><b>时态</b>：cooled、rises、showed 均用一般现在/过去时陈述调查结果，rises 用一般现在时表示当前通胀仍在上升。",
+   "parse": [
+    {
+     "t": "British retail sales ",
+     "r": "s",
+     "g": 0,
+     "lbl": "主语"
+    },
+    {
+     "t": "cooled ",
+     "r": "v",
+     "g": 1,
+     "lbl": "谓语"
+    },
+    {
+     "t": "in December ",
+     "r": "m",
+     "g": 2,
+     "lbl": "时间状语"
+    },
+    {
+     "t": "after a strong November, ",
+     "r": "m",
+     "g": 3,
+     "lbl": "时间状语"
+    },
+    {
+     "t": "possibly linked to households ",
+     "r": "m",
+     "g": 4,
+     "lbl": "原因状语（过去分词短语）"
+    },
+    {
+     "t": "cutting back on spending ",
+     "r": "m",
+     "g": 5,
+     "lbl": "后置定语（现在分词短语）"
+    },
+    {
+     "t": "as ",
+     "r": "c",
+     "g": 6,
+     "lbl": "原因状语从句"
+    },
+    {
+     "t": "inflation ",
+     "r": "cs",
+     "g": 7,
+     "lbl": "从主"
+    },
+    {
+     "t": "rises, ",
+     "r": "cv",
+     "g": 8,
+     "lbl": "从谓"
+    },
+    {
+     "t": "a survey ",
+     "r": "s",
+     "g": 9,
+     "lbl": "主语（引述来源）"
+    },
+    {
+     "t": "showed ",
+     "r": "v",
+     "g": 10,
+     "lbl": "谓语"
+    },
+    {
+     "t": "on Monday.",
+     "r": "m",
+     "g": 11,
+     "lbl": "时间状语"
+    }
+   ],
+   "audio": {
+    "us": "audio/2026-12-23/53d1d23ab709.mp3"
+   }
+  },
+  {
+   "en": "The Confederation of British Industry (CBI) said its monthly sales volume balance, which compares sales against a year ago, fell to -16 in December from +9 in November, which had been the highest reading since December 2022.",
+   "zh": "英国工业联合会（CBI）表示，其月度销售差额（即与一年前相比的销售表现）从 11 月的 +9 降至 12 月的 -16，而 11 月的 +9 是 2022 年 12 月以来的最高读数。",
+   "grammar": "<b>主干</b>：The Confederation of British Industry (CBI)（主语，机构全称 + 括号缩写）+ said（谓语）+ its monthly sales volume balance … fell to -16 …（宾语从句，省略了引导词 that）。<br><b>宾语从句内部</b>：its monthly sales volume balance 是从主；fell 是从谓（一般过去时），to -16 表示降到 -16 的程度，in December 是时间状语，from +9 表示从 +9 的水平下降（from A to B 从 A 到 B），in November 是时间状语。<br><b>定语从句</b>：which compares sales against a year ago 是非限制性定语从句，which 指代 balance 作从句主语，compares 为从谓，sales 为从宾，against a year ago 是比较状语；句末 which had been the highest reading since December 2022 也是非限制性定语从句，which 指代前面「11 月的 +9」这一读数，had been 用过去完成时表示在过去某一时点之前已创下的最高水平，the highest reading 作表语，since December 2022 是时间状语。<br><b>词义点</b>：balance 此处是「差额、指数」，reading 是「读数、统计数据」，都不是常见义。",
+   "parse": [
+    {
+     "t": "The Confederation of British Industry ",
+     "r": "s",
+     "g": 0,
+     "lbl": "主语（机构名称）"
+    },
+    {
+     "t": "(CBI) ",
+     "r": "s",
+     "g": 0
+    },
+    {
+     "t": "said ",
+     "r": "v",
+     "g": 1,
+     "lbl": "谓语"
+    },
+    {
+     "t": "its monthly sales volume balance, ",
+     "r": "cs",
+     "g": 2,
+     "lbl": "从主（宾语从句，省略 that）"
+    },
+    {
+     "t": "which ",
+     "r": "c",
+     "g": 3,
+     "lbl": "定语从句"
+    },
+    {
+     "t": "compares ",
+     "r": "cv",
+     "g": 4,
+     "lbl": "从谓"
+    },
+    {
+     "t": "sales ",
+     "r": "co",
+     "g": 5,
+     "lbl": "从宾"
+    },
+    {
+     "t": "against a year ago, ",
+     "r": "m",
+     "g": 6,
+     "lbl": "比较状语"
+    },
+    {
+     "t": "fell ",
+     "r": "cv",
+     "g": 7,
+     "lbl": "从谓（宾语从句）"
+    },
+    {
+     "t": "to -16 ",
+     "r": "m",
+     "g": 8,
+     "lbl": "程度状语"
+    },
+    {
+     "t": "in December ",
+     "r": "m",
+     "g": 9,
+     "lbl": "时间状语"
+    },
+    {
+     "t": "from +9 ",
+     "r": "m",
+     "g": 10,
+     "lbl": "比较状语（来源）"
+    },
+    {
+     "t": "in November, ",
+     "r": "m",
+     "g": 11,
+     "lbl": "时间状语"
+    },
+    {
+     "t": "which ",
+     "r": "c",
+     "g": 12,
+     "lbl": "定语从句"
+    },
+    {
+     "t": "had been ",
+     "r": "cv",
+     "g": 13,
+     "lbl": "从谓"
+    },
+    {
+     "t": "the highest reading ",
+     "r": "cp",
+     "g": 14,
+     "lbl": "从表"
+    },
+    {
+     "t": "since December 2022.",
+     "r": "m",
+     "g": 15,
+     "lbl": "时间状语"
+    }
+   ],
+   "audio": {
+    "us": "audio/2026-12-23/83f61cd42b19.mp3"
+   }
+  },
+  {
+   "en": "\"Looking ahead, retailers expect a faster decline in sales in January, with our latest forecast pointing to further pressure on household spending as higher inflation squeezes real disposable incomes,\" CBI Lead Economist Martin Sartorius said.",
+   "zh": "“展望未来，零售商预计 1 月销售将更快下滑，我们最新的预测表明，随着通胀上升挤压实际可支配收入，家庭开支将面临进一步压力，”英国工业联合会首席经济学家马丁·萨托里乌斯说。",
+   "grammar": "<b>主干</b>：retailers（主语）+ expect（谓语）+ a faster decline（宾语）+ in sales（后置定语）+ in January（时间状语），整句是直接引语，CBI Lead Economist Martin Sartorius 为引语出处作主语、said 为谓语。<br><b>状语</b>：\"Looking ahead 是现在分词短语作状语，意为「展望未来」；with our latest forecast pointing to further pressure on household spending 是 with 复合结构（独立主格）作伴随状语：with + 名词 our latest forecast + 现在分词 pointing（to further pressure 为介词宾语，on household spending 是 pressure 的后置定语），表示「伴随我们最新预测指向进一步压力」。<br><b>从句</b>：as higher inflation squeezes real disposable incomes 是原因/时间状语从句，as 单独成块标 c，higher inflation 为从主，squeezes 为从谓，real disposable incomes 为从宾，意为「随着更高通胀挤压实际可支配收入」。<br><b>时态</b>：expect 用一般现在时表示零售商当前的预期，squeezes 用一般现在时陈述正在发生的情况，said 用一般过去时转述。",
+   "parse": [
+    {
+     "t": "\"Looking ahead, ",
+     "r": "m",
+     "g": 0,
+     "lbl": "状语（现在分词短语）"
+    },
+    {
+     "t": "retailers ",
+     "r": "s",
+     "g": 1,
+     "lbl": "主语"
+    },
+    {
+     "t": "expect ",
+     "r": "v",
+     "g": 2,
+     "lbl": "谓语"
+    },
+    {
+     "t": "a faster decline ",
+     "r": "o",
+     "g": 3,
+     "lbl": "宾语"
+    },
+    {
+     "t": "in sales ",
+     "r": "m",
+     "g": 4,
+     "lbl": "后置定语"
+    },
+    {
+     "t": "in January, ",
+     "r": "m",
+     "g": 5,
+     "lbl": "时间状语"
+    },
+    {
+     "t": "with ",
+     "r": "m",
+     "g": 6,
+     "lbl": "伴随状语（独立主格）"
+    },
+    {
+     "t": "our latest forecast ",
+     "r": "m",
+     "g": 6
+    },
+    {
+     "t": "pointing ",
+     "r": "m",
+     "g": 7,
+     "lbl": "后置定语（现在分词）"
+    },
+    {
+     "t": "to further pressure ",
+     "r": "m",
+     "g": 7
+    },
+    {
+     "t": "on household spending ",
+     "r": "m",
+     "g": 8,
+     "lbl": "后置定语"
+    },
+    {
+     "t": "as ",
+     "r": "c",
+     "g": 9,
+     "lbl": "原因状语从句"
+    },
+    {
+     "t": "higher inflation ",
+     "r": "cs",
+     "g": 10,
+     "lbl": "从主"
+    },
+    {
+     "t": "squeezes ",
+     "r": "cv",
+     "g": 11,
+     "lbl": "从谓"
+    },
+    {
+     "t": "real disposable incomes,\" ",
+     "r": "co",
+     "g": 12,
+     "lbl": "从宾"
+    },
+    {
+     "t": "CBI Lead Economist Martin Sartorius ",
+     "r": "s",
+     "g": 13,
+     "lbl": "主语（引语出处）"
+    },
+    {
+     "t": "said.",
+     "r": "v",
+     "g": 14,
+     "lbl": "谓语"
+    }
+   ],
+   "audio": {
+    "us": "audio/2026-12-23/4127faf7f485.mp3"
+   }
+  }
+ ]
+}
