@@ -132,8 +132,19 @@ python scripts/build_all.py
 
 <!-- WORDS:BEGIN -->
 
-共 **128** 个词，按课程日期倒序。这一节由 `scripts/export_words.py` 自动生成，不需要手动维护。
+共 **134** 个词，按课程日期倒序。这一节由 `scripts/export_words.py` 自动生成，不需要手动维护。
 
+
+**2026-12-23**（6 词）
+
+| 词 | 音标 | 释义 |
+|---|---|---|
+| expect | /ɪkˈspekt/ | 预计、预期（retailers expect 零售商预计） |
+| disposable | /dɪˈspəʊzəbl/ | 可自由支配的（disposable income 可支配收入） |
+| decline | /dɪˈklaɪn/ | 下降、下滑 |
+| volume | /ˈvɒljuːm/ | 总量、数量 |
+| confederation | /kənˌfedəˈreɪʃn/ | 联合会、联盟 |
+| linked to | /lɪŋkt tuː/ | 与……有关联、由……引起 |
 
 **2026-12-22**（7 词）
 

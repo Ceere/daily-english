@@ -1,0 +1,953 @@
+{
+ "title": "美国 11 月通胀仍然顽固：核心 PCE 升至 3.4% 创三年新高，交易员押注 2027 年初再加息两次",
+ "date": "2026-12-25",
+ "topic": "经济 Economy",
+ "source": "Reuters · 2026-12-23",
+ "keywords": [
+  "stubbornly",
+  "interest-rate",
+  "traders",
+  "expenditures",
+  "eased",
+  "volatile",
+  "worsened"
+ ],
+ "phrases": [
+  {
+   "t": "interest-rate hike",
+   "phone": "ˈɪntrəst reɪt haɪk",
+   "senses": [
+    "加息、利率上调（央行提高政策利率；hike 此处作名词，原意「远足、徒步」）"
+   ],
+   "audio": {
+    "us": "audio/2026-12-25/aa261a9e4950.mp3",
+    "uk": "audio/2026-12-25/a9b54ae5b1b4.mp3"
+   }
+  },
+  {
+   "t": "stubbornly high",
+   "phone": "ˈstʌbənli haɪ",
+   "senses": [
+    "居高不下、顽固地维持高位（stubbornly 意为「顽固地」，常形容通胀等难以回落）"
+   ],
+   "audio": {
+    "us": "audio/2026-12-25/32aeb0b2847a.mp3",
+    "uk": "audio/2026-12-25/47ddd515e4f6.mp3"
+   }
+  },
+  {
+   "t": "a tick down",
+   "phone": "ə tɪk daʊn",
+   "senses": [
+    "小幅回落、微降（tick 指很小的变动幅度；a tick down from 3.9% 较 3.9% 小幅下降）"
+   ],
+   "audio": {
+    "us": "audio/2026-12-25/ecf2c384a3e5.mp3",
+    "uk": "audio/2026-12-25/099efcc1315a.mp3"
+   }
+  },
+  {
+   "t": "is seen as",
+   "phone": "ɪz siːn æz",
+   "senses": [
+    "被视为、被看作（see A as B「把 A 看作 B」的被动形式）"
+   ],
+   "audio": {
+    "us": "audio/2026-12-25/3b162cbf4512.mp3",
+    "uk": "audio/2026-12-25/797fe7e33d5e.mp3"
+   }
+  }
+ ],
+ "glosses": {
+  "a": {
+   "phone": "ə; eɪ",
+   "senses": [
+    "art. 一（个）（不定冠词）"
+   ],
+   "lemma": ""
+  },
+  "after": {
+   "phone": "ˈɑːftə(r)",
+   "senses": [
+    "conj. 在……之后（引导时间状语从句）"
+   ],
+   "lemma": ""
+  },
+  "analysis": {
+   "phone": "əˈnæləsɪs",
+   "senses": [
+    "n. 分析（Bureau of Economic Analysis 美国经济分析局）"
+   ],
+   "lemma": ""
+  },
+  "and": {
+   "phone": "ænd; ənd",
+   "senses": [
+    "conj. 和、与（并列连词，连接并列的名词或谓语）"
+   ],
+   "lemma": ""
+  },
+  "as": {
+   "phone": "æz; əz",
+   "senses": [
+    "conj. 随着（as gasoline prices eased 随着汽油价格回落）；prep. 作为（is seen as 被视为）"
+   ],
+   "lemma": ""
+  },
+  "bet": {
+   "phone": "bet",
+   "senses": [
+    "v. 押注、预计（bet on Wednesday 周三押注；过去式与原形同形）"
+   ],
+   "lemma": "bet"
+  },
+  "better": {
+   "phone": "ˈbetə(r)",
+   "senses": [
+    "adj. 更好的（good 的比较级）"
+   ],
+   "lemma": "good"
+  },
+  "bureau": {
+   "phone": "ˈbjʊərəʊ",
+   "senses": [
+    "n. 局、处（Bureau of Economic Analysis 美国经济分析局）"
+   ],
+   "lemma": ""
+  },
+  "consumption": {
+   "phone": "kənˈsʌmpʃn",
+   "senses": [
+    "n. 消费（personal consumption expenditures 个人消费支出）"
+   ],
+   "lemma": ""
+  },
+  "core": {
+   "phone": "kɔː(r)",
+   "senses": [
+    "adj. 核心的（core PCE 核心 PCE 物价指数，剔除波动较大的食品和能源）"
+   ],
+   "lemma": ""
+  },
+  "data": {
+   "phone": "ˈdeɪtə",
+   "senses": [
+    "n. 数据（government data 政府数据）"
+   ],
+   "lemma": ""
+  },
+  "down": {
+   "phone": "daʊn",
+   "senses": [
+    "adv. 向下、下降（a tick down 小幅回落）"
+   ],
+   "lemma": ""
+  },
+  "eased": {
+   "phone": "iːzd",
+   "senses": [
+    "v. 回落、缓和（ease 的过去式；gasoline prices eased 汽油价格回落）"
+   ],
+   "lemma": "ease"
+  },
+  "economic": {
+   "phone": "ˌiːkəˈnɒmɪk",
+   "senses": [
+    "adj. 经济的"
+   ],
+   "lemma": ""
+  },
+  "excludes": {
+   "phone": "ɪkˈskluːdz",
+   "senses": [
+    "v. 不包括、剔除（exclude 的第三人称单数）"
+   ],
+   "lemma": "exclude"
+  },
+  "expenditures": {
+   "phone": "ɪkˈspendɪtʃəz",
+   "senses": [
+    "n. 支出、开支（expenditure 的复数；personal consumption expenditures 个人消费支出）"
+   ],
+   "lemma": "expenditure"
+  },
+  "fed": {
+   "phone": "fed",
+   "senses": [
+    "n. 美联储（美国联邦储备系统 Federal Reserve 的简称）"
+   ],
+   "lemma": ""
+  },
+  "federal": {
+   "phone": "ˈfedərəl",
+   "senses": [
+    "adj. 联邦的（Federal Reserve 美国联邦储备系统、美联储）"
+   ],
+   "lemma": ""
+  },
+  "first": {
+   "phone": "fɜːst",
+   "senses": [
+    "adj. 最初的、头几个（in the first months of 2027 2027 年头几个月）"
+   ],
+   "lemma": ""
+  },
+  "follow": {
+   "phone": "ˈfɒləʊ",
+   "senses": [
+    "v. 跟随（follow A with B 在 A 之后紧接着做 B）"
+   ],
+   "lemma": ""
+  },
+  "food": {
+   "phone": "fuːd",
+   "senses": [
+    "n. 食品、食物（food prices 食品价格）"
+   ],
+   "lemma": ""
+  },
+  "for": {
+   "phone": "fɔː(r); fə(r)",
+   "senses": [
+    "prep. 对于、用来（a better signal for … 表明……的更好信号）"
+   ],
+   "lemma": ""
+  },
+  "from": {
+   "phone": "frɒm; frəm",
+   "senses": [
+    "prep. 从、比（a tick down from October's 3.9% 较 10 月的 3.9% 小幅回落）"
+   ],
+   "lemma": ""
+  },
+  "fuel": {
+   "phone": "ˈfjuːəl",
+   "senses": [
+    "n. 燃料（volatile fuel and food prices 波动较大的燃料和食品价格）"
+   ],
+   "lemma": ""
+  },
+  "gasoline": {
+   "phone": "ˈɡæsəliːn",
+   "senses": [
+    "n. 汽油（美式英语，英式英语常用 petrol）"
+   ],
+   "lemma": ""
+  },
+  "government": {
+   "phone": "ˈɡʌvənmənt",
+   "senses": [
+    "n. 政府（government data 政府数据）"
+   ],
+   "lemma": ""
+  },
+  "headed": {
+   "phone": "ˈhedɪd",
+   "senses": [
+    "v. 朝……方向走、走向（head 的过去分词；where inflation is headed 通胀将走向何方）"
+   ],
+   "lemma": "head"
+  },
+  "high": {
+   "phone": "haɪ",
+   "senses": [
+    "adj. 高的（stayed stubbornly high 居高不下）"
+   ],
+   "lemma": ""
+  },
+  "highest": {
+   "phone": "ˈhaɪɪst",
+   "senses": [
+    "n. 最高水平（the highest in three years 三年来最高水平）"
+   ],
+   "lemma": "high"
+  },
+  "hike": {
+   "phone": "haɪk",
+   "senses": [
+    "n. 加息、上调（interest-rate hike 加息；原意「远足、徒步」）"
+   ],
+   "lemma": ""
+  },
+  "in": {
+   "phone": "ɪn",
+   "senses": [
+    "prep. 在……里（in the 12 months 在 12 个月里；in October 在 10 月）"
+   ],
+   "lemma": ""
+  },
+  "index": {
+   "phone": "ˈɪndeks",
+   "senses": [
+    "n. 指数（price index 物价指数）"
+   ],
+   "lemma": ""
+  },
+  "inflation": {
+   "phone": "ɪnˈfleɪʃn",
+   "senses": [
+    "n. 通货膨胀、通胀"
+   ],
+   "lemma": ""
+  },
+  "interest-rate": {
+   "phone": "ˈɪntrəst reɪt",
+   "senses": [
+    "adj. 利率的（interest-rate hike 利率上调、加息）"
+   ],
+   "lemma": ""
+  },
+  "is": {
+   "phone": "ɪz",
+   "senses": [
+    "v. 是（be 的第三人称单数；此处与过去分词连用构成被动语态 is seen 被视为）"
+   ],
+   "lemma": "be"
+  },
+  "it": {
+   "phone": "ɪt",
+   "senses": [
+    "pron. 它（指代上句提到的核心 PCE 通胀率）"
+   ],
+   "lemma": ""
+  },
+  "last": {
+   "phone": "lɑːst",
+   "senses": [
+    "adj. 上一个的、过去的（last month 上个月）"
+   ],
+   "lemma": ""
+  },
+  "likely": {
+   "phone": "ˈlaɪkli",
+   "senses": [
+    "adv. 很可能（will likely follow 很可能接着……）"
+   ],
+   "lemma": ""
+  },
+  "month": {
+   "phone": "mʌnθ",
+   "senses": [
+    "n. 月、月份（last month 上个月）"
+   ],
+   "lemma": ""
+  },
+  "month's": {
+   "phone": "mʌnθs",
+   "senses": [
+    "n. 本月的（month 的所有格；this month's interest-rate hike 本月的加息）"
+   ],
+   "lemma": "month"
+  },
+  "months": {
+   "phone": "mʌnθz",
+   "senses": [
+    "n. 月份（month 的复数；in the first months of 2027 2027 年头几个月）"
+   ],
+   "lemma": "month"
+  },
+  "more": {
+   "phone": "mɔː(r)",
+   "senses": [
+    "pron. 更多、再（two more 再来两次）"
+   ],
+   "lemma": ""
+  },
+  "november": {
+   "phone": "nəʊˈvembə(r)",
+   "senses": [
+    "n. 十一月"
+   ],
+   "lemma": ""
+  },
+  "october": {
+   "phone": "ɒkˈtəʊbə(r)",
+   "senses": [
+    "n. 十月"
+   ],
+   "lemma": ""
+  },
+  "october's": {
+   "phone": "ɒkˈtəʊbəz",
+   "senses": [
+    "n. 十月的（October 的所有格；October's 3.9% 10 月的 3.9%）"
+   ],
+   "lemma": "october"
+  },
+  "of": {
+   "phone": "ɒv; əv",
+   "senses": [
+    "prep. ……的（表示所属或构成关系）"
+   ],
+   "lemma": ""
+  },
+  "on": {
+   "phone": "ɒn",
+   "senses": [
+    "prep. 在……（时间，on Wednesday 在周三）"
+   ],
+   "lemma": ""
+  },
+  "pce": {
+   "phone": "ˌpiː siː ˈiː",
+   "senses": [
+    "n. 个人消费支出物价指数（Personal Consumption Expenditures 的缩写，美联储看重的通胀指标）"
+   ],
+   "lemma": ""
+  },
+  "personal": {
+   "phone": "ˈpɜːsənl",
+   "senses": [
+    "adj. 个人的（personal consumption 个人消费）"
+   ],
+   "lemma": ""
+  },
+  "price": {
+   "phone": "praɪs",
+   "senses": [
+    "n. 价格（price index 物价指数）"
+   ],
+   "lemma": ""
+  },
+  "prices": {
+   "phone": "ˈpraɪsɪz",
+   "senses": [
+    "n. 价格（price 的复数）"
+   ],
+   "lemma": "price"
+  },
+  "reported": {
+   "phone": "rɪˈpɔːtɪd",
+   "senses": [
+    "v. 报告、公布（report 的过去式）"
+   ],
+   "lemma": "report"
+  },
+  "reserve": {
+   "phone": "rɪˈzɜːv",
+   "senses": [
+    "n. 储备（Federal Reserve 美国联邦储备系统、美联储）"
+   ],
+   "lemma": ""
+  },
+  "rose": {
+   "phone": "rəʊz",
+   "senses": [
+    "v. 上升、上涨（rise 的过去式；此处不是「玫瑰」）"
+   ],
+   "lemma": "rise"
+  },
+  "seen": {
+   "phone": "siːn",
+   "senses": [
+    "v. 被看作（see 的过去分词；is seen as 被视为）"
+   ],
+   "lemma": "see"
+  },
+  "showed": {
+   "phone": "ʃəʊd",
+   "senses": [
+    "v. 显示、表明（show 的过去式）"
+   ],
+   "lemma": "show"
+  },
+  "signal": {
+   "phone": "ˈsɪɡnəl",
+   "senses": [
+    "n. 信号、风向标（a better signal for … 判断……的更好信号）"
+   ],
+   "lemma": ""
+  },
+  "stayed": {
+   "phone": "steɪd",
+   "senses": [
+    "v. 保持、停留（stay 的过去式；stayed high 保持高位）"
+   ],
+   "lemma": "stay"
+  },
+  "stubbornly": {
+   "phone": "ˈstʌbənli",
+   "senses": [
+    "adv. 顽固地、居高不下地（stubbornly high 居高不下）"
+   ],
+   "lemma": ""
+  },
+  "targets": {
+   "phone": "ˈtɑːɡɪts",
+   "senses": [
+    "v. 以……为目标（target 的第三人称单数；The Fed targets 2% 美联储的目标是 2%）"
+   ],
+   "lemma": "target"
+  },
+  "the": {
+   "phone": "ðə; ði",
+   "senses": [
+    "art. 这；那（定冠词，特指双方已知的人或事物）"
+   ],
+   "lemma": ""
+  },
+  "this": {
+   "phone": "ðɪs",
+   "senses": [
+    "adj. 这个、本（this month 本月）"
+   ],
+   "lemma": ""
+  },
+  "three": {
+   "phone": "θriː",
+   "senses": [
+    "num. 三（in three years 三年来）"
+   ],
+   "lemma": ""
+  },
+  "through": {
+   "phone": "θruː",
+   "senses": [
+    "prep. 截至、一直到（in the 12 months through November 截至 11 月的 12 个月里）"
+   ],
+   "lemma": ""
+  },
+  "tick": {
+   "phone": "tɪk",
+   "senses": [
+    "n. 小幅变动（a tick down 小幅回落；原意「滴答声」）"
+   ],
+   "lemma": ""
+  },
+  "to": {
+   "phone": "tuː; tə",
+   "senses": [
+    "prep. 到、至（worsened to 3.4% 恶化至 3.4%）"
+   ],
+   "lemma": ""
+  },
+  "traders": {
+   "phone": "ˈtreɪdəz",
+   "senses": [
+    "n. 交易员（trader 的复数）"
+   ],
+   "lemma": "trader"
+  },
+  "two": {
+   "phone": "tuː",
+   "senses": [
+    "num. 两、二（two more 再来两次）"
+   ],
+   "lemma": ""
+  },
+  "us": {
+   "phone": "ˌjuː ˈes",
+   "senses": [
+    "adj. 美国的（美国 United States 的缩写；此处不是代词「我们」）"
+   ],
+   "lemma": ""
+  },
+  "volatile": {
+   "phone": "ˈvɒlətaɪl",
+   "senses": [
+    "adj. 波动大的、不稳定的（volatile fuel and food prices 波动较大的燃料和食品价格）"
+   ],
+   "lemma": ""
+  },
+  "was": {
+   "phone": "wɒz; wəz",
+   "senses": [
+    "v. 是（be 的过去式）"
+   ],
+   "lemma": "be"
+  },
+  "wednesday": {
+   "phone": "ˈwenzdeɪ",
+   "senses": [
+    "n. 星期三"
+   ],
+   "lemma": ""
+  },
+  "where": {
+   "phone": "weə(r)",
+   "senses": [
+    "adv. 哪里、何处（引导宾语从句；where inflation is headed 通胀将走向哪里）"
+   ],
+   "lemma": ""
+  },
+  "which": {
+   "phone": "wɪtʃ",
+   "senses": [
+    "pron. 关系代词（引导非限制性定语从句，指代 core PCE，在从句中作主语）"
+   ],
+   "lemma": ""
+  },
+  "will": {
+   "phone": "wɪl",
+   "senses": [
+    "aux. 将、会（与动词原形连用构成一般将来时）"
+   ],
+   "lemma": ""
+  },
+  "with": {
+   "phone": "wɪð",
+   "senses": [
+    "prep. 以、伴随（follow A with B 在 A 之后紧接着 B；with two more 再来两次）"
+   ],
+   "lemma": ""
+  },
+  "worsened": {
+   "phone": "ˈwɜːsnd",
+   "senses": [
+    "v. 恶化、变差（worsen 的过去式）"
+   ],
+   "lemma": "worsen"
+  },
+  "years": {
+   "phone": "jɪəz",
+   "senses": [
+    "n. 年（year 的复数；in three years 三年来）"
+   ],
+   "lemma": "year"
+  }
+ },
+ "sentences": [
+  {
+   "en": "The US Federal Reserve will likely follow this month's interest-rate hike with two more in the first months of 2027, traders bet on Wednesday, after government data showed inflation stayed stubbornly high last month.",
+   "zh": "交易员周三押注，美联储很可能在 12 月加息之后，于 2027 年头几个月再加息两次；此前政府数据显示，上月的通胀仍然居高不下。",
+   "grammar": "<b>主干</b>：The US Federal Reserve（主语）+ will likely follow（谓语，will 加副词 likely 加动词原形 follow）+ this month's interest-rate hike（宾语）。follow A with B 表示「在 A 之后紧接着做 B」，with two more 是伴随/补充状语，说明「再来两次（加息）」；in the first months of 2027 是时间状语。<br><b>插入语</b>：traders bet on Wednesday 是交代消息来源的独立分句：traders 主语，bet 谓语（过去式与原形同形，意为「押注、预计」），on Wednesday 时间状语。<br><b>从句</b>：after 引导时间状语从句，after 单独成块标 c；government data 为从主，showed 为从谓；其后 inflation stayed stubbornly high last month 是省略了 that 的宾语从句，inflation 作从句主语（标 cs）、stayed 为系动词、stubbornly high 为表语（合在从谓块中）、last month 为时间状语。<br><b>时态</b>：will follow 用一般将来时表示交易员对后续加息的预期；bet、showed、stayed 用一般过去时陈述周三的情况和已公布的数据。",
+   "parse": [
+    {
+     "t": "The US Federal Reserve ",
+     "r": "s",
+     "g": 0,
+     "lbl": "主语"
+    },
+    {
+     "t": "will likely follow ",
+     "r": "v",
+     "g": 1,
+     "lbl": "谓语（一般将来时）"
+    },
+    {
+     "t": "this month's interest-rate hike ",
+     "r": "o",
+     "g": 2,
+     "lbl": "宾语"
+    },
+    {
+     "t": "with two more ",
+     "r": "m",
+     "g": 3,
+     "lbl": "状语（补充说明加息次数）"
+    },
+    {
+     "t": "in the first months of 2027, ",
+     "r": "m",
+     "g": 4,
+     "lbl": "时间状语"
+    },
+    {
+     "t": "traders ",
+     "r": "s",
+     "g": 5,
+     "lbl": "主语（插入语，交代消息来源）"
+    },
+    {
+     "t": "bet ",
+     "r": "v",
+     "g": 6,
+     "lbl": "谓语"
+    },
+    {
+     "t": "on Wednesday, ",
+     "r": "m",
+     "g": 7,
+     "lbl": "时间状语"
+    },
+    {
+     "t": "after ",
+     "r": "c",
+     "g": 8,
+     "lbl": "时间状语从句"
+    },
+    {
+     "t": "government data ",
+     "r": "cs",
+     "g": 9,
+     "lbl": "从主"
+    },
+    {
+     "t": "showed ",
+     "r": "cv",
+     "g": 10,
+     "lbl": "从谓"
+    },
+    {
+     "t": "inflation ",
+     "r": "cs",
+     "g": 11,
+     "lbl": "从主（省略 that 的宾语从句）"
+    },
+    {
+     "t": "stayed stubbornly high ",
+     "r": "cv",
+     "g": 12,
+     "lbl": "从谓（系动词+表语）"
+    },
+    {
+     "t": "last month.",
+     "r": "m",
+     "g": 13,
+     "lbl": "时间状语"
+    }
+   ],
+   "audio": {
+    "us": "audio/2026-12-25/7419a478a3ec.mp3"
+   }
+  },
+  {
+   "en": "The personal consumption expenditures price index rose 3.8% in the 12 months through November, the Bureau of Economic Analysis reported, a tick down from October's 3.9% as gasoline prices eased.",
+   "zh": "美国经济分析局公布的数据显示，个人消费支出物价指数在截至 11 月的 12 个月里上涨 3.8%，较 10 月的 3.9% 小幅回落，原因是汽油价格走低。",
+   "grammar": "<b>主干</b>：The personal consumption expenditures price index（主语，个人消费支出物价指数，简称 PCE）+ rose（谓语，rise 的过去式，不及物动词）+ 3.8%（程度状语，表示涨幅）+ in the 12 months through November（时间状语，through 表示「截至」）。<br><b>插入语</b>：the Bureau of Economic Analysis reported 交代数据来源：the Bureau of Economic Analysis 为主语，reported 为谓语。<br><b>同位语与从句</b>：a tick down from October's 3.9% 是同位语，补充说明 3.8% 是较 10 月的 3.9% 小幅回落（tick 作名词指很小的变动幅度）；as 引导原因状语从句，as 单独成块标 c，gasoline prices 为从主，eased 为从谓，说明汽油价格回落是通胀放缓的原因。<br><b>时态</b>：rose、reported、eased 均为一般过去时，陈述已公布的 11 月数据。",
+   "parse": [
+    {
+     "t": "The personal consumption expenditures price index ",
+     "r": "s",
+     "g": 0,
+     "lbl": "主语（通胀指标全称）"
+    },
+    {
+     "t": "rose ",
+     "r": "v",
+     "g": 1,
+     "lbl": "谓语"
+    },
+    {
+     "t": "3.8% ",
+     "r": "m",
+     "g": 2,
+     "lbl": "程度状语（涨幅）"
+    },
+    {
+     "t": "in the 12 months ",
+     "r": "m",
+     "g": 3,
+     "lbl": "时间状语"
+    },
+    {
+     "t": "through November, ",
+     "r": "m",
+     "g": 3
+    },
+    {
+     "t": "the Bureau of Economic Analysis ",
+     "r": "s",
+     "g": 4,
+     "lbl": "主语（插入语，说明数据来源）"
+    },
+    {
+     "t": "reported, ",
+     "r": "v",
+     "g": 5,
+     "lbl": "谓语"
+    },
+    {
+     "t": "a tick down ",
+     "r": "m",
+     "g": 6,
+     "lbl": "同位语（补充说明涨幅）"
+    },
+    {
+     "t": "from October's 3.9% ",
+     "r": "m",
+     "g": 6
+    },
+    {
+     "t": "as ",
+     "r": "c",
+     "g": 7,
+     "lbl": "原因状语从句"
+    },
+    {
+     "t": "gasoline prices ",
+     "r": "cs",
+     "g": 8,
+     "lbl": "从主"
+    },
+    {
+     "t": "eased.",
+     "r": "cv",
+     "g": 9,
+     "lbl": "从谓"
+    }
+   ],
+   "audio": {
+    "us": "audio/2026-12-25/29f92266c7b6.mp3"
+   }
+  },
+  {
+   "en": "The Fed targets 2%.",
+   "zh": "美联储的通胀目标是 2%。",
+   "grammar": "<b>主干</b>：The Fed（主语，the Federal Reserve 的简称）+ targets（谓语，target 此处作动词，意为「以……为目标」）+ 2%（宾语）。<br><b>时态与作用</b>：用一般现在时陈述美联储长期坚持的通胀目标；句子短小，作用是在数据之后给出判断「通胀仍高」的参照标准（3.8% 和 3.4% 都远高于 2%）。",
+   "parse": [
+    {
+     "t": "The Fed ",
+     "r": "s",
+     "g": 0,
+     "lbl": "主语"
+    },
+    {
+     "t": "targets ",
+     "r": "v",
+     "g": 1,
+     "lbl": "谓语"
+    },
+    {
+     "t": "2%.",
+     "r": "o",
+     "g": 2,
+     "lbl": "宾语"
+    }
+   ],
+   "audio": {
+    "us": "audio/2026-12-25/cff89da834d2.mp3"
+   }
+  },
+  {
+   "en": "Core PCE, which excludes volatile fuel and food prices and is seen as a better signal for where inflation is headed, worsened to 3.4%, the highest in three years.",
+   "zh": "核心 PCE 剔除波动较大的燃料和食品价格，被视为判断通胀走向的更好信号，它升至 3.4%，为三年来最高水平。",
+   "grammar": "<b>主干</b>：Core PCE（主语）+ worsened（谓语，worsen 的过去式，不及物动词，意为「恶化、变差」）+ to 3.4%（程度状语）+ the highest in three years（同位语，补充说明 3.4% 是三年来最高水平）。<br><b>定语从句</b>：which 引导非限制性定语从句修饰 Core PCE，which 单独成块标 c 作从句主语；excludes 为从谓，volatile fuel and food prices 为从宾（并列名词逐项成块，and 单独标 cc）；and 连接第二个并列谓语 is seen（被动语态，从谓），as a better signal 为从表（be seen as「被视为」）；for 后面接 where 引导的宾语从句，where 标 c，inflation 为从主，is headed 为从谓（where inflation is headed「通胀将走向何方」，head 作动词「朝……方向走」）。<br><b>时态</b>：excludes、is seen、is headed 用一般现在时陈述普遍看法与当前趋势；worsened 用一般过去时陈述 11 月数据。",
+   "parse": [
+    {
+     "t": "Core PCE, ",
+     "r": "s",
+     "g": 0,
+     "lbl": "主语"
+    },
+    {
+     "t": "which ",
+     "r": "c",
+     "g": 1,
+     "lbl": "非限制性定语从句"
+    },
+    {
+     "t": "excludes ",
+     "r": "cv",
+     "g": 2,
+     "lbl": "从谓"
+    },
+    {
+     "t": "volatile fuel ",
+     "r": "co",
+     "g": 3,
+     "lbl": "从宾"
+    },
+    {
+     "t": "and ",
+     "r": "cc",
+     "g": 4,
+     "lbl": "并列连词"
+    },
+    {
+     "t": "food prices ",
+     "r": "co",
+     "g": 5,
+     "lbl": "从宾"
+    },
+    {
+     "t": "and ",
+     "r": "cc",
+     "g": 6,
+     "lbl": "并列连词"
+    },
+    {
+     "t": "is seen ",
+     "r": "cv",
+     "g": 7,
+     "lbl": "从谓（被动语态）"
+    },
+    {
+     "t": "as a better signal ",
+     "r": "cp",
+     "g": 8,
+     "lbl": "从表"
+    },
+    {
+     "t": "for ",
+     "r": "m",
+     "g": 9,
+     "lbl": "介词（引出宾语从句）"
+    },
+    {
+     "t": "where ",
+     "r": "c",
+     "g": 10,
+     "lbl": "宾语从句"
+    },
+    {
+     "t": "inflation ",
+     "r": "cs",
+     "g": 11,
+     "lbl": "从主"
+    },
+    {
+     "t": "is headed, ",
+     "r": "cv",
+     "g": 12,
+     "lbl": "从谓"
+    },
+    {
+     "t": "worsened ",
+     "r": "v",
+     "g": 13,
+     "lbl": "谓语（主句）"
+    },
+    {
+     "t": "to 3.4%, ",
+     "r": "m",
+     "g": 14,
+     "lbl": "程度状语"
+    },
+    {
+     "t": "the highest in three years.",
+     "r": "m",
+     "g": 15,
+     "lbl": "同位语（补充说明）"
+    }
+   ],
+   "audio": {
+    "us": "audio/2026-12-25/7d3bea136130.mp3"
+   }
+  },
+  {
+   "en": "It was 3.3% in October.",
+   "zh": "10 月该指标为 3.3%。",
+   "grammar": "<b>主干</b>：It（主语，指代上一句提到的核心 PCE 通胀率）+ was（系动词）+ 3.3%（表语）+ in October（时间状语）。<br><b>作用与时态</b>：用一般过去时补充 10 月的读数，与上一句的 3.4% 形成对比，说明核心通胀从 3.3% 升至 3.4%，进一步印证「三年最高」。",
+   "parse": [
+    {
+     "t": "It ",
+     "r": "s",
+     "g": 0,
+     "lbl": "主语（指代上句的核心 PCE）"
+    },
+    {
+     "t": "was ",
+     "r": "v",
+     "g": 1,
+     "lbl": "谓语（系动词）"
+    },
+    {
+     "t": "3.3% ",
+     "r": "p",
+     "g": 2,
+     "lbl": "表语"
+    },
+    {
+     "t": "in October.",
+     "r": "m",
+     "g": 3,
+     "lbl": "时间状语"
+    }
+   ],
+   "audio": {
+    "us": "audio/2026-12-25/d6110a34b4f7.mp3"
+   }
+  }
+ ]
+}
