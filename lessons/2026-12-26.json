@@ -1,0 +1,825 @@
+{
+ "title": "日本高市内阁批准创纪录 9370 亿美元预算：大举支出力推增长，长期财政可持续性引担忧",
+ "date": "2026-12-26",
+ "topic": "经济 Economy",
+ "source": "Reuters · 2026-12-25",
+ "keywords": [
+  "approved",
+  "aggressive",
+  "sustainability",
+  "underscores",
+  "spur",
+  "issuance",
+  "pledge",
+  "projected"
+ ],
+ "phrases": [
+  {
+   "t": "long-term fiscal sustainability",
+   "phone": "ˌlɒŋ ˈtɜːm ˈfɪskl səˌsteɪnəˈbɪləti",
+   "senses": [
+    "长期财政可持续性（long-term 长期的；fiscal 财政的；sustainability 可持续性，指政府长期维持收支平衡的能力）"
+   ],
+   "audio": {
+    "us": "audio/2026-12-26/667fb692662e.mp3",
+    "uk": "audio/2026-12-26/16eb36c0dd53.mp3"
+   }
+  },
+  {
+   "t": "spur growth",
+   "phone": "spɜː(r) ɡrəʊθ",
+   "senses": [
+    "刺激增长、推动经济增长（spur 作动词，意为「促进、激励」，原意是「马刺」）"
+   ],
+   "audio": {
+    "us": "audio/2026-12-26/3d005281a9b2.mp3",
+    "uk": "audio/2026-12-26/313b8d166629.mp3"
+   }
+  },
+  {
+   "t": "new bond issuance",
+   "phone": "njuː bɒnd ˈɪʃuəns",
+   "senses": [
+    "新债发行（issuance 是 issue 的名词形式，指债券的发行）"
+   ],
+   "audio": {
+    "us": "audio/2026-12-26/bdd3a1c5a47c.mp3",
+    "uk": "audio/2026-12-26/599f48434450.mp3"
+   }
+  },
+  {
+   "t": "tax revenue",
+   "phone": "tæks ˈrevənjuː",
+   "senses": [
+    "税收收入（revenue 指政府或企业的收入；tax revenue 即政府征收的税款总额）"
+   ],
+   "audio": {
+    "us": "audio/2026-12-26/e18de9ca4bcb.mp3",
+    "uk": "audio/2026-12-26/14b4e35959a1.mp3"
+   }
+  },
+  {
+   "t": "thanks to",
+   "phone": "θæŋks tuː",
+   "senses": [
+    "多亏、由于（介词短语，引出原因；此处与 largely 连用，表示「主要归功于」）"
+   ],
+   "audio": {
+    "us": "audio/2026-12-26/3b18434c5df9.mp3",
+    "uk": "audio/2026-12-26/e95588dc3993.mp3"
+   }
+  }
+ ],
+ "glosses": {
+  "a": {
+   "phone": "ə; eɪ",
+   "senses": [
+    "art. 一（个）（不定冠词）"
+   ],
+   "lemma": ""
+  },
+  "about": {
+   "phone": "əˈbaʊt",
+   "senses": [
+    "prep. 关于、对于（doubts about … 对……的疑虑）"
+   ],
+   "lemma": ""
+  },
+  "above": {
+   "phone": "əˈbʌv",
+   "senses": [
+    "prep. 高于、超出（nearly 30 trillion yen above … 比……高出近 30 万亿日元）"
+   ],
+   "lemma": ""
+  },
+  "action": {
+   "phone": "ˈækʃn",
+   "senses": [
+    "n. 行动、实施（put … into action 把……付诸行动）"
+   ],
+   "lemma": ""
+  },
+  "agenda": {
+   "phone": "əˈdʒendə",
+   "senses": [
+    "n. 议程、计划（spending agenda 大举支出的政策议程）"
+   ],
+   "lemma": ""
+  },
+  "aggressive": {
+   "phone": "əˈɡresɪv",
+   "senses": [
+    "adj. 大力扩张的、积极的（此处不含贬义，指支出议程力度大；本义「侵略性的、好斗的」）"
+   ],
+   "lemma": ""
+  },
+  "and": {
+   "phone": "ænd; ənd",
+   "senses": [
+    "conj. 和、与（并列连词，连接并列的名词短语）"
+   ],
+   "lemma": ""
+  },
+  "approved": {
+   "phone": "əˈpruːvd",
+   "senses": [
+    "v. 批准、通过（approve 的过去式；内阁批准预算）"
+   ],
+   "lemma": "approve"
+  },
+  "around": {
+   "phone": "əˈraʊnd",
+   "senses": [
+    "adv. 大约、左右（around 40 trillion yen 40 万亿日元左右）"
+   ],
+   "lemma": ""
+  },
+  "at": {
+   "phone": "æt",
+   "senses": [
+    "prep. 在、以（cap A at B 把 A 限制在 B 这个水平）"
+   ],
+   "lemma": ""
+  },
+  "billion": {
+   "phone": "ˈbɪljən",
+   "senses": [
+    "num. 十亿（$937 billion 9370 亿美元）"
+   ],
+   "lemma": ""
+  },
+  "bond": {
+   "phone": "bɒnd",
+   "senses": [
+    "n. 债券（government bond 国债，政府为筹资发行的债券）"
+   ],
+   "lemma": ""
+  },
+  "borrowing": {
+   "phone": "ˈbɒrəʊɪŋ",
+   "senses": [
+    "n. 借款、借贷（此处指政府借债规模；keep borrowing around … 把借款维持在……左右）"
+   ],
+   "lemma": ""
+  },
+  "budget": {
+   "phone": "ˈbʌdʒɪt",
+   "senses": [
+    "n. 预算（政府或机构的年度收支计划）"
+   ],
+   "lemma": ""
+  },
+  "cabinet": {
+   "phone": "ˈkæbɪnət",
+   "senses": [
+    "n. 内阁（首相领导的政府核心班子）"
+   ],
+   "lemma": ""
+  },
+  "cap": {
+   "phone": "kæp",
+   "senses": [
+    "v. 限制、给……设上限（cap A at B 把 A 限制在 B 以内；本义「帽子」）"
+   ],
+   "lemma": ""
+  },
+  "defence": {
+   "phone": "dɪˈfens",
+   "senses": [
+    "n. 国防、防御（defence spending 国防开支；美式拼写 defense）"
+   ],
+   "lemma": ""
+  },
+  "despite": {
+   "phone": "dɪˈspaɪt",
+   "senses": [
+    "prep. 尽管、虽然（后接名词短语，表让步）"
+   ],
+   "lemma": ""
+  },
+  "doubts": {
+   "phone": "daʊts",
+   "senses": [
+    "n. 疑虑、怀疑（doubt 的复数；raise doubts 引发质疑）"
+   ],
+   "lemma": "doubt"
+  },
+  "fiscal": {
+   "phone": "ˈfɪskl",
+   "senses": [
+    "adj. 财政的（fiscal year 财政年度、财年）"
+   ],
+   "lemma": ""
+  },
+  "for": {
+   "phone": "fɔː(r); fə(r)",
+   "senses": [
+    "prep. 用于、面向（budget for the next fiscal year 面向下一财年的预算）"
+   ],
+   "lemma": ""
+  },
+  "fresh": {
+   "phone": "freʃ",
+   "senses": [
+    "adj. 新的、另外的（fresh doubts 新的疑虑；本义「新鲜的」）"
+   ],
+   "lemma": ""
+  },
+  "friday": {
+   "phone": "ˈfraɪdeɪ",
+   "senses": [
+    "n. 星期五"
+   ],
+   "lemma": ""
+  },
+  "government": {
+   "phone": "ˈɡʌvənmənt",
+   "senses": [
+    "n. 政府"
+   ],
+   "lemma": ""
+  },
+  "growth": {
+   "phone": "ɡrəʊθ",
+   "senses": [
+    "n. 增长（经济增长 economic growth）"
+   ],
+   "lemma": ""
+  },
+  "her": {
+   "phone": "hɜː(r); hə(r)",
+   "senses": [
+    "pron. 她的（指日本首相高市早苗）"
+   ],
+   "lemma": ""
+  },
+  "honouring": {
+   "phone": "ˈɒnərɪŋ",
+   "senses": [
+    "v. 履行、兑现（honour 的现在分词，英式拼写；honour a pledge 兑现承诺）"
+   ],
+   "lemma": "honour"
+  },
+  "in": {
+   "phone": "ɪn",
+   "senses": [
+    "prep. 在……方面（a jump in tax revenue 税收收入的猛增）"
+   ],
+   "lemma": ""
+  },
+  "initial": {
+   "phone": "ɪˈnɪʃl",
+   "senses": [
+    "adj. 最初的、初始的（initial plan 年初的初始预算案）"
+   ],
+   "lemma": ""
+  },
+  "into": {
+   "phone": "ˈɪntə; ˈɪntuː",
+   "senses": [
+    "prep. 进入（put … into action 把……付诸行动）"
+   ],
+   "lemma": ""
+  },
+  "investment": {
+   "phone": "ɪnˈvestmənt",
+   "senses": [
+    "n. 投资（public investment 公共投资）"
+   ],
+   "lemma": ""
+  },
+  "issuance": {
+   "phone": "ˈɪʃuəns",
+   "senses": [
+    "n. 发行（new bond issuance 新债发行；issue 的名词形式）"
+   ],
+   "lemma": ""
+  },
+  "its": {
+   "phone": "ɪts",
+   "senses": [
+    "pron. 它的（it 的所有格，指这份预算所代表的日本财政）"
+   ],
+   "lemma": ""
+  },
+  "japanese": {
+   "phone": "ˌdʒæpəˈniːz",
+   "senses": [
+    "adj. 日本的；n. 日本人"
+   ],
+   "lemma": ""
+  },
+  "jump": {
+   "phone": "dʒʌmp",
+   "senses": [
+    "n. 猛增、跳升（a projected jump in tax revenue 预计税收将大幅增加）"
+   ],
+   "lemma": ""
+  },
+  "keep": {
+   "phone": "kiːp",
+   "senses": [
+    "v. 保持、使维持在（keep borrowing around 40 trillion yen 把借款维持在 40 万亿日元左右）"
+   ],
+   "lemma": ""
+  },
+  "largely": {
+   "phone": "ˈlɑːdʒli",
+   "senses": [
+    "adv. 主要地、很大程度上（largely thanks to 主要归功于）"
+   ],
+   "lemma": ""
+  },
+  "long-term": {
+   "phone": "ˌlɒŋ ˈtɜːm",
+   "senses": [
+    "adj. 长期的（long-term fiscal sustainability 长期财政可持续性）"
+   ],
+   "lemma": ""
+  },
+  "minister": {
+   "phone": "ˈmɪnɪstə(r)",
+   "senses": [
+    "n. 部长、大臣（Prime Minister 首相）"
+   ],
+   "lemma": ""
+  },
+  "nearly": {
+   "phone": "ˈnɪəli",
+   "senses": [
+    "adv. 将近、几乎（nearly 30 trillion yen 近 30 万亿日元）"
+   ],
+   "lemma": ""
+  },
+  "new": {
+   "phone": "njuː",
+   "senses": [
+    "adj. 新的（new bond issuance 新债发行）"
+   ],
+   "lemma": ""
+  },
+  "next": {
+   "phone": "nekst",
+   "senses": [
+    "adj. 下一个的、接下来的（the next fiscal year 下一财年）"
+   ],
+   "lemma": ""
+  },
+  "on": {
+   "phone": "ɒn",
+   "senses": [
+    "prep. 在……（时间，on Friday 在周五）"
+   ],
+   "lemma": ""
+  },
+  "plan": {
+   "phone": "plæn",
+   "senses": [
+    "n. 计划、方案（initial plan 年初的初始预算案）"
+   ],
+   "lemma": ""
+  },
+  "pledge": {
+   "phone": "pledʒ",
+   "senses": [
+    "n. 承诺、保证（honour Takaichi's pledge 兑现高市的承诺）"
+   ],
+   "lemma": ""
+  },
+  "prime": {
+   "phone": "praɪm",
+   "senses": [
+    "adj. 首要的、首席的（Prime Minister 首相、总理）"
+   ],
+   "lemma": ""
+  },
+  "projected": {
+   "phone": "prəˈdʒektɪd",
+   "senses": [
+    "adj. 预计的、预测的（project 的过去分词作形容词；projected jump 预计的猛增）"
+   ],
+   "lemma": "project"
+  },
+  "public": {
+   "phone": "ˈpʌblɪk",
+   "senses": [
+    "adj. 公共的、政府的（public investment 公共投资）"
+   ],
+   "lemma": ""
+  },
+  "push": {
+   "phone": "pʊʃ",
+   "senses": [
+    "n. 推动、努力（Takaichi's push to spur growth 高市推动增长的努力；本义「推」）"
+   ],
+   "lemma": ""
+  },
+  "putting": {
+   "phone": "ˈpʊtɪŋ",
+   "senses": [
+    "v. 把……付诸、使进入（put 的现在分词；put A into action 把 A 付诸行动）"
+   ],
+   "lemma": "put"
+  },
+  "raising": {
+   "phone": "ˈreɪzɪŋ",
+   "senses": [
+    "v. 引发、提出（raise 的现在分词；raise doubts 引发质疑；本义「举起、提高」）"
+   ],
+   "lemma": "raise"
+  },
+  "record": {
+   "phone": "ˈrekɔːd",
+   "senses": [
+    "adj. 创纪录的、破纪录的（作形容词时重音在第一音节；名词「纪录」读 ˈrekɔːd）"
+   ],
+   "lemma": ""
+  },
+  "relief": {
+   "phone": "rɪˈliːf",
+   "senses": [
+    "n. 减免、缓解（tax relief 税收减免；本义「宽慰、解脱」）"
+   ],
+   "lemma": ""
+  },
+  "revenue": {
+   "phone": "ˈrevənjuː",
+   "senses": [
+    "n. 收入、税收（tax revenue 税收收入）"
+   ],
+   "lemma": ""
+  },
+  "sanae": {
+   "phone": "sɑːˈnɑːeɪ",
+   "senses": [
+    "n. 早苗（Sanae Takaichi 高市早苗，日本首相，女性名字）"
+   ],
+   "lemma": ""
+  },
+  "spending": {
+   "phone": "ˈspendɪŋ",
+   "senses": [
+    "n. 支出、开支（spending surge 支出激增）"
+   ],
+   "lemma": ""
+  },
+  "spur": {
+   "phone": "spɜː(r)",
+   "senses": [
+    "v. 刺激、促进（spur growth 刺激增长；原意「马刺」）"
+   ],
+   "lemma": ""
+  },
+  "sustainability": {
+   "phone": "səˌsteɪnəˈbɪləti",
+   "senses": [
+    "n. 可持续性（fiscal sustainability 财政可持续性）"
+   ],
+   "lemma": ""
+  },
+  "surge": {
+   "phone": "sɜːdʒ",
+   "senses": [
+    "n. 激增、猛涨（spending surge 支出激增）"
+   ],
+   "lemma": ""
+  },
+  "takaichi's": {
+   "phone": "tɑːkɑːˈiːtʃiz",
+   "senses": [
+    "n. 高市的（日本首相高市早苗 Takaichi 的所有格）"
+   ],
+   "lemma": "takaichi"
+  },
+  "tax": {
+   "phone": "tæks",
+   "senses": [
+    "n. 税、税收（tax relief 税收减免）"
+   ],
+   "lemma": ""
+  },
+  "temporary": {
+   "phone": "ˈtemprəri",
+   "senses": [
+    "adj. 临时的、暂时的（temporary tax relief 临时减税）"
+   ],
+   "lemma": ""
+  },
+  "thanks": {
+   "phone": "θæŋks",
+   "senses": [
+    "n. 感谢（thanks to 多亏、由于，引出原因）"
+   ],
+   "lemma": ""
+  },
+  "the": {
+   "phone": "ðə; ði",
+   "senses": [
+    "art. 这；那（定冠词，特指双方已知的人或事物）"
+   ],
+   "lemma": ""
+  },
+  "this": {
+   "phone": "ðɪs",
+   "senses": [
+    "adj. 这个、本（this year 今年）"
+   ],
+   "lemma": ""
+  },
+  "through": {
+   "phone": "θruː",
+   "senses": [
+    "prep. 通过、凭借（through public investment 通过公共投资）"
+   ],
+   "lemma": ""
+  },
+  "to": {
+   "phone": "tuː; tə",
+   "senses": [
+    "（不定式符号，后接动词原形：to spur growth 刺激增长）"
+   ],
+   "lemma": ""
+  },
+  "trillion": {
+   "phone": "ˈtrɪljən",
+   "senses": [
+    "num. 万亿、兆（151.7 trillion yen 151.7 万亿日元）"
+   ],
+   "lemma": ""
+  },
+  "underscores": {
+   "phone": "ˌʌndəˈskɔːz",
+   "senses": [
+    "v. 突显、强调（underscore 的第三人称单数；本义「在……下面画线」）"
+   ],
+   "lemma": "underscore"
+  },
+  "while": {
+   "phone": "waɪl",
+   "senses": [
+    "conj. 同时、而（此处引出分词短语，表伴随/让步）"
+   ],
+   "lemma": ""
+  },
+  "will": {
+   "phone": "wɪl",
+   "senses": [
+    "aux. 将、会（与动词原形连用构成一般将来时）"
+   ],
+   "lemma": ""
+  },
+  "year": {
+   "phone": "jɪə(r)",
+   "senses": [
+    "n. 年（fiscal year 财政年度、财年）"
+   ],
+   "lemma": ""
+  },
+  "year's": {
+   "phone": "jɪəz",
+   "senses": [
+    "n. 今年的（year 的所有格；this year's initial plan 今年年初的初始预算案）"
+   ],
+   "lemma": "year"
+  },
+  "yen": {
+   "phone": "jen",
+   "senses": [
+    "n. 日元（日本货币单位，单复数同形）"
+   ],
+   "lemma": ""
+  }
+ },
+ "sentences": [
+  {
+   "en": "Japanese Prime Minister Sanae Takaichi's cabinet on Friday approved a record $937 billion budget for the next fiscal year, putting her aggressive spending agenda into action while raising fresh doubts about its long-term fiscal sustainability.",
+   "zh": "日本首相高市早苗的内阁周五批准了下一财年创纪录的 9370 亿美元预算，把她大力扩张的支出议程付诸行动，同时也让外界对这份预算的长期财政可持续性产生了新的疑虑。",
+   "grammar": "<b>主干</b>：Japanese Prime Minister Sanae Takaichi's cabinet（主语，高市早苗内阁）+ approved（谓语，一般过去时）+ a record $937 billion budget（宾语，创纪录的 9370 亿美元预算）。on Friday 是时间状语（新闻体常插在主语和谓语之间）；for the next fiscal year 是介词短语作后置定语，说明预算面向下一财年。<br><b>非谓语</b>：putting her aggressive spending agenda into action 是现在分词短语作结果状语，表示批准预算后把大举支出的议程付诸行动（put A into action「把 A 付诸行动」）；while raising fresh doubts about its long-term fiscal sustainability 是 while + 现在分词作伴随/让步状语，说明同一件事带来的另一面结果——引发对长期财政可持续性的新疑虑，about its long-term fiscal sustainability 为介词短语修饰 doubts。<br><b>时态选择</b>：approved 用一般过去时陈述周五已经完成的内阁决定；putting、raising 用现在分词，表示由此产生的伴随结果。",
+   "parse": [
+    {
+     "t": "Japanese Prime Minister Sanae Takaichi's cabinet ",
+     "r": "s",
+     "g": 0,
+     "lbl": "主语"
+    },
+    {
+     "t": "on Friday ",
+     "r": "m",
+     "g": 1,
+     "lbl": "时间状语"
+    },
+    {
+     "t": "approved ",
+     "r": "v",
+     "g": 2,
+     "lbl": "谓语（一般过去时）"
+    },
+    {
+     "t": "a record $937 billion budget ",
+     "r": "o",
+     "g": 3,
+     "lbl": "宾语"
+    },
+    {
+     "t": "for the next fiscal year, ",
+     "r": "m",
+     "g": 4,
+     "lbl": "后置定语（说明预算所属财年）"
+    },
+    {
+     "t": "putting ",
+     "r": "m",
+     "g": 5,
+     "lbl": "结果状语（现在分词）"
+    },
+    {
+     "t": "her aggressive spending agenda ",
+     "r": "m",
+     "g": 5
+    },
+    {
+     "t": "into action ",
+     "r": "m",
+     "g": 5
+    },
+    {
+     "t": "while raising ",
+     "r": "m",
+     "g": 6,
+     "lbl": "伴随/让步状语（分词短语）"
+    },
+    {
+     "t": "fresh doubts ",
+     "r": "m",
+     "g": 6
+    },
+    {
+     "t": "about its long-term fiscal sustainability.",
+     "r": "m",
+     "g": 6
+    }
+   ],
+   "audio": {
+    "us": "audio/2026-12-26/88c141fa62a9.mp3"
+   }
+  },
+  {
+   "en": "The 151.7 trillion yen budget, nearly 30 trillion yen above this year's initial plan, underscores Takaichi's push to spur growth through public investment, defence spending and temporary tax relief.",
+   "zh": "这份 151.7 万亿日元的预算比今年最初的计划高出近 30 万亿日元，凸显了高市通过公共投资、国防开支和临时减税来刺激增长的努力。",
+   "grammar": "<b>主干</b>：The 151.7 trillion yen budget（主语，这份 151.7 万亿日元的预算）+ underscores（谓语，第三人称单数一般现在时，意为「突显、强调」）+ Takaichi's push（宾语，高市推动增长的努力）。<br><b>插入语</b>：nearly 30 trillion yen above this year's initial plan 是插入语（补充说明），比较这份预算比今年年初的初始预算案高出近 30 万亿日元。<br><b>非谓语与并列</b>：to spur growth 是不定式作后置定语，修饰 push，说明努力的方向是刺激增长；through public investment, defence spending and temporary tax relief 是介词短语作方式状语，三个并列的名词短语逐项成块，and 单独标 cc。<br><b>时态选择</b>：underscores 用一般现在时，陈述这份预算本身所体现的政策取向。",
+   "parse": [
+    {
+     "t": "The 151.7 trillion yen budget, ",
+     "r": "s",
+     "g": 0,
+     "lbl": "主语"
+    },
+    {
+     "t": "nearly 30 trillion yen above this year's initial plan, ",
+     "r": "m",
+     "g": 1,
+     "lbl": "插入语（补充说明预算规模）"
+    },
+    {
+     "t": "underscores ",
+     "r": "v",
+     "g": 2,
+     "lbl": "谓语（第三人称单数）"
+    },
+    {
+     "t": "Takaichi's push ",
+     "r": "o",
+     "g": 3,
+     "lbl": "宾语"
+    },
+    {
+     "t": "to spur growth ",
+     "r": "m",
+     "g": 4,
+     "lbl": "后置定语（不定式，修饰 push）"
+    },
+    {
+     "t": "through ",
+     "r": "m",
+     "g": 5,
+     "lbl": "方式状语"
+    },
+    {
+     "t": "public investment, ",
+     "r": "m",
+     "g": 5
+    },
+    {
+     "t": "defence spending ",
+     "r": "m",
+     "g": 6,
+     "lbl": "方式状语（并列项）"
+    },
+    {
+     "t": "and ",
+     "r": "cc",
+     "g": 7,
+     "lbl": "并列连词"
+    },
+    {
+     "t": "temporary tax relief.",
+     "r": "m",
+     "g": 8,
+     "lbl": "方式状语（并列项）"
+    }
+   ],
+   "audio": {
+    "us": "audio/2026-12-26/c891ee4ff913.mp3"
+   }
+  },
+  {
+   "en": "Despite the spending surge, the government will cap new bond issuance at 39.5 trillion yen, honouring Takaichi's pledge to keep borrowing around 40 trillion yen, largely thanks to a projected jump in tax revenue.",
+   "zh": "尽管支出激增，政府仍将把新债发行量限制在 39.5 万亿日元，兑现了高市将借款维持在 40 万亿日元左右的承诺，这主要归功于预计税收将大幅增加。",
+   "grammar": "<b>主干</b>：the government（主语）+ will cap（谓语，一般将来时）+ new bond issuance（宾语，新债发行）+ at 39.5 trillion yen（补足语，cap A at B「把 A 限制在 B 以内」）。Despite the spending surge 是介词短语作让步状语，表示「尽管支出激增」。<br><b>非谓语</b>：honouring Takaichi's pledge 是现在分词短语作伴随状语，说明限制发债的同时兑现了承诺；to keep borrowing around 40 trillion yen 是不定式作后置定语修饰 pledge，其中 borrowing 是动名词作 keep 的宾语，around 40 trillion yen 说明借款规模；largely thanks to a projected jump in tax revenue 是原因状语，thanks to「由于、多亏」，largely 表示「主要地」。<br><b>时态选择</b>：will cap 用一般将来时陈述下一财年的预算安排；honouring 用现在分词表示与主句同时发生的伴随动作。",
+   "parse": [
+    {
+     "t": "Despite the spending surge, ",
+     "r": "m",
+     "g": 0,
+     "lbl": "让步状语（介词短语）"
+    },
+    {
+     "t": "the government ",
+     "r": "s",
+     "g": 1,
+     "lbl": "主语"
+    },
+    {
+     "t": "will cap ",
+     "r": "v",
+     "g": 2,
+     "lbl": "谓语（一般将来时）"
+    },
+    {
+     "t": "new bond issuance ",
+     "r": "o",
+     "g": 3,
+     "lbl": "宾语"
+    },
+    {
+     "t": "at 39.5 trillion yen, ",
+     "r": "m",
+     "g": 4,
+     "lbl": "补足语（cap A at B 把 A 限制在 B）"
+    },
+    {
+     "t": "honouring ",
+     "r": "m",
+     "g": 5,
+     "lbl": "伴随状语（现在分词）"
+    },
+    {
+     "t": "Takaichi's pledge ",
+     "r": "m",
+     "g": 5
+    },
+    {
+     "t": "to keep ",
+     "r": "m",
+     "g": 6,
+     "lbl": "后置定语（不定式，修饰 pledge）"
+    },
+    {
+     "t": "borrowing ",
+     "r": "m",
+     "g": 6
+    },
+    {
+     "t": "around 40 trillion yen, ",
+     "r": "m",
+     "g": 7,
+     "lbl": "程度状语（说明借款规模）"
+    },
+    {
+     "t": "largely ",
+     "r": "m",
+     "g": 8,
+     "lbl": "原因状语（largely thanks to 主要归功于）"
+    },
+    {
+     "t": "thanks to ",
+     "r": "m",
+     "g": 8
+    },
+    {
+     "t": "a projected jump ",
+     "r": "m",
+     "g": 8
+    },
+    {
+     "t": "in tax revenue.",
+     "r": "m",
+     "g": 8
+    }
+   ],
+   "audio": {
+    "us": "audio/2026-12-26/2bc1fa8b3211.mp3"
+   }
+  }
+ ]
+}
