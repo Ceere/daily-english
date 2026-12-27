@@ -1,0 +1,930 @@
+{
+ "title": "中国培育钻石大量扩产、买家冷落天然钻：全球钻石业从供需两头被挤压",
+ "date": "2026-12-27",
+ "topic": "经济 Economy",
+ "source": "Reuters · 2026-12-26",
+ "keywords": [
+  "upending",
+  "churning",
+  "scarcity",
+  "disrupted",
+  "reshaping",
+  "erode",
+  "exclusivity",
+  "discount"
+ ],
+ "phrases": [
+  {
+   "t": "from both ends",
+   "phone": "frɒm bəʊθ endz",
+   "senses": [
+    "从两头、从供需两端（此处指中国既大量生产廉价培育钻，国内买家又冷落天然钻，从供给和需求两端同时冲击钻石业）"
+   ],
+   "audio": {
+    "us": "audio/2026-12-27/53ceb31b333f.mp3",
+    "uk": "audio/2026-12-27/4ae37c343e6f.mp3"
+   }
+  },
+  {
+   "t": "churning out",
+   "phone": "ˈtʃɜːnɪŋ aʊt",
+   "senses": [
+    "大量生产、成批造出（churn out 指快速、大批量地制造某种东西）"
+   ],
+   "audio": {
+    "us": "audio/2026-12-27/7cf9102436b5.mp3",
+    "uk": "audio/2026-12-27/d4ad7880c22e.mp3"
+   }
+  },
+  {
+   "t": "turn away from",
+   "phone": "tɜːn əˈweɪ frɒm",
+   "senses": [
+    "不再青睐、背离、转而远离（turn away 本义「转身离开」，turn away from sth 对某物失去兴趣、转向别的选择）"
+   ],
+   "audio": {
+    "us": "audio/2026-12-27/534bcfc102bb.mp3",
+    "uk": "audio/2026-12-27/539c6414a7d3.mp3"
+   }
+  },
+  {
+   "t": "associated with",
+   "phone": "əˈsəʊʃieɪtɪd wɪð",
+   "senses": [
+    "与……联系在一起的、与……相关联的（be associated with 常用来描述某物的象征意义或关联）"
+   ],
+   "audio": {
+    "us": "audio/2026-12-27/d1accab210ad.mp3",
+    "uk": "audio/2026-12-27/a0aaefa7f0e7.mp3"
+   }
+  }
+ ],
+ "glosses": {
+  "analyst": {
+   "phone": "ˈænəlɪst",
+   "senses": [
+    "n. 分析师、分析人士（diamond industry analyst 钻石行业分析师）"
+   ],
+   "lemma": ""
+  },
+  "a": {
+   "phone": "ə; eɪ",
+   "senses": [
+    "art. 一（个）（不定冠词）"
+   ],
+   "lemma": ""
+  },
+  "about": {
+   "phone": "əˈbaʊt",
+   "senses": [
+    "adv. 大约、左右（about 10% 大约 10%）"
+   ],
+   "lemma": ""
+  },
+  "according": {
+   "phone": "əˈkɔːdɪŋ",
+   "senses": [
+    "prep. 按照、根据（according to 根据……所说，引出消息来源）"
+   ],
+   "lemma": ""
+  },
+  "ago": {
+   "phone": "əˈɡəʊ",
+   "senses": [
+    "adv. 以前（a decade ago 十年前）"
+   ],
+   "lemma": ""
+  },
+  "and": {
+   "phone": "ænd; ənd",
+   "senses": [
+    "conj. 和、并且（并列连词，连接两个并列成分）"
+   ],
+   "lemma": ""
+  },
+  "are": {
+   "phone": "ɑː(r); ə(r)",
+   "senses": [
+    "aux. 正在（be 的复数现在时，此处与现在分词构成现在进行时 are reshaping）"
+   ],
+   "lemma": ""
+  },
+  "associated": {
+   "phone": "əˈsəʊʃieɪtɪd",
+   "senses": [
+    "v. 与……相关联（associate 的过去分词；be associated with 与……联系在一起）"
+   ],
+   "lemma": "associate"
+  },
+  "at": {
+   "phone": "æt; ət",
+   "senses": [
+    "prep. 以（某种价格、比率）（sell at a discount 以折扣价出售）"
+   ],
+   "lemma": ""
+  },
+  "away": {
+   "phone": "əˈweɪ",
+   "senses": [
+    "adv. 离开、远离（turn away 转身离开，引申为「转而远离」）"
+   ],
+   "lemma": ""
+  },
+  "both": {
+   "phone": "bəʊθ",
+   "senses": [
+    "det. 两个、双方（both ends 两头、两端）"
+   ],
+   "lemma": ""
+  },
+  "built": {
+   "phone": "bɪlt",
+   "senses": [
+    "v. 建立、构建（build 的过去分词；built on 建立在……之上，此处作后置定语）"
+   ],
+   "lemma": "build"
+  },
+  "business": {
+   "phone": "ˈbɪznəs",
+   "senses": [
+    "n. 生意、行业、商业（a luxury business 一门奢侈品生意）"
+   ],
+   "lemma": ""
+  },
+  "buyers": {
+   "phone": "ˈbaɪəz",
+   "senses": [
+    "n. 买家、购买者（buyer 的复数）"
+   ],
+   "lemma": "buyer"
+  },
+  "capacity": {
+   "phone": "kəˈpæsəti",
+   "senses": [
+    "n. 产能、生产能力；容量（manufacturing capacity 制造业产能）"
+   ],
+   "lemma": ""
+  },
+  "cheap": {
+   "phone": "tʃiːp",
+   "senses": [
+    "adj. 便宜的、廉价的"
+   ],
+   "lemma": ""
+  },
+  "china": {
+   "phone": "ˈtʃaɪnə",
+   "senses": [
+    "n. 中国（此处是国名，不是「瓷器」）"
+   ],
+   "lemma": ""
+  },
+  "china's": {
+   "phone": "ˈtʃaɪnəz",
+   "senses": [
+    "n. 中国的（China 的所有格）"
+   ],
+   "lemma": "china"
+  },
+  "chinese": {
+   "phone": "ˌtʃaɪˈniːz",
+   "senses": [
+    "adj. 中国的；n. 中国人"
+   ],
+   "lemma": ""
+  },
+  "churning": {
+   "phone": "ˈtʃɜːnɪŋ",
+   "senses": [
+    "v. 大量生产、成批造出（churn out 的现在分词；churn 原意「搅拌」）"
+   ],
+   "lemma": "churn"
+  },
+  "compared": {
+   "phone": "kəmˈpeəd",
+   "senses": [
+    "v. 比较、对照（compare 的过去分词；compared with 与……相比）"
+   ],
+   "lemma": "compare"
+  },
+  "decade": {
+   "phone": "ˈdekeɪd",
+   "senses": [
+    "n. 十年（a decade ago 十年前）"
+   ],
+   "lemma": ""
+  },
+  "diamond": {
+   "phone": "ˈdaɪəmənd",
+   "senses": [
+    "n. 钻石、金刚石"
+   ],
+   "lemma": ""
+  },
+  "diamonds": {
+   "phone": "ˈdaɪəməndz",
+   "senses": [
+    "n. 钻石（diamond 的复数）"
+   ],
+   "lemma": "diamond"
+  },
+  "discount": {
+   "phone": "ˈdɪskaʊnt",
+   "senses": [
+    "n. 折扣、减价（a 90% to 95% discount 指售价比天然钻石低 90% 至 95%，只卖到天然钻石价的一折上下）"
+   ],
+   "lemma": ""
+  },
+  "disrupted": {
+   "phone": "dɪsˈrʌptɪd",
+   "senses": [
+    "v. 扰乱、冲击（disrupt 的过去分词，与 has 构成现在完成时；此处指打乱原有格局）"
+   ],
+   "lemma": "disrupt"
+  },
+  "down": {
+   "phone": "daʊn",
+   "senses": [
+    "adv. 向下、降下（drive down 压低、拉低）"
+   ],
+   "lemma": ""
+  },
+  "driven": {
+   "phone": "ˈdrɪvn",
+   "senses": [
+    "v. 驱使、推动（drive 的过去分词；drive down 压低）"
+   ],
+   "lemma": "drive"
+  },
+  "electric": {
+   "phone": "ɪˈlektrɪk",
+   "senses": [
+    "adj. 电动的、用电的（electric vehicles 电动汽车）"
+   ],
+   "lemma": ""
+  },
+  "ends": {
+   "phone": "endz",
+   "senses": [
+    "n. 端、两头（end 的复数；from both ends 从两头、从供需两端）"
+   ],
+   "lemma": "end"
+  },
+  "erode": {
+   "phone": "ɪˈrəʊd",
+   "senses": [
+    "v. 侵蚀、削弱、逐渐破坏（erode the value 侵蚀价值）"
+   ],
+   "lemma": ""
+  },
+  "exclusivity": {
+   "phone": "ˌekskluːˈsɪvəti",
+   "senses": [
+    "n. 独有性、专属感（指只有少数人才能拥有、象征尊贵的属性）"
+   ],
+   "lemma": ""
+  },
+  "forces": {
+   "phone": "fɔːsɪz",
+   "senses": [
+    "n. 力量、推动力（force 的复数；the same forces 同样的力量）"
+   ],
+   "lemma": "force"
+  },
+  "from": {
+   "phone": "frɒm; frəm",
+   "senses": [
+    "prep. 从、来自（from both ends 从两头；from … to … 从……到……）"
+   ],
+   "lemma": ""
+  },
+  "gemstone": {
+   "phone": "ˈdʒemstəʊn",
+   "senses": [
+    "n. 宝石（经切割打磨、可用作首饰的矿物晶体）"
+   ],
+   "lemma": ""
+  },
+  "global": {
+   "phone": "ˈɡləʊbl",
+   "senses": [
+    "adj. 全球的、全世界的"
+   ],
+   "lemma": ""
+  },
+  "has": {
+   "phone": "hæz; həz",
+   "senses": [
+    "aux. 已经（have 的第三人称单数，与过去分词构成现在完成时）"
+   ],
+   "lemma": "have"
+  },
+  "industries": {
+   "phone": "ˈɪndəstriz",
+   "senses": [
+    "n. 行业、产业（industry 的复数）"
+   ],
+   "lemma": "industry"
+  },
+  "industry": {
+   "phone": "ˈɪndəstri",
+   "senses": [
+    "n. 行业、产业"
+   ],
+   "lemma": ""
+  },
+  "is": {
+   "phone": "ɪz",
+   "senses": [
+    "aux. 正在（be 的第三人称单数，此处与现在分词构成现在进行时 is upending）"
+   ],
+   "lemma": "be"
+  },
+  "lab-grown": {
+   "phone": "ˈlæb ɡrəʊn",
+   "senses": [
+    "adj. 实验室培育的（lab 实验室 + grown 生长；lab-grown diamonds 培育钻石）"
+   ],
+   "lemma": ""
+  },
+  "long": {
+   "phone": "lɒŋ",
+   "senses": [
+    "adv. 长久地、长期以来（long associated with 长期与……联系在一起）"
+   ],
+   "lemma": ""
+  },
+  "luxury": {
+   "phone": "ˈlʌkʃəri",
+   "senses": [
+    "adj. 奢侈的、高端的（luxury business 奢侈品生意）；n. 奢华"
+   ],
+   "lemma": ""
+  },
+  "manufacturing": {
+   "phone": "ˌmænjuˈfæktʃərɪŋ",
+   "senses": [
+    "n. 制造业（此处作定语，manufacturing capacity 制造业产能）"
+   ],
+   "lemma": ""
+  },
+  "natural": {
+   "phone": "ˈnætʃrəl",
+   "senses": [
+    "adj. 天然的、自然的（natural diamonds 天然钻石）"
+   ],
+   "lemma": ""
+  },
+  "now": {
+   "phone": "naʊ",
+   "senses": [
+    "adv. 现在、如今"
+   ],
+   "lemma": ""
+  },
+  "of": {
+   "phone": "ɒv; əv",
+   "senses": [
+    "prep. ……的（vast quantities of 大量的；the value of a gemstone 宝石的价值）"
+   ],
+   "lemma": ""
+  },
+  "on": {
+   "phone": "ɒn",
+   "senses": [
+    "prep. 在……之上、以……为基础（built on 建立在……之上）"
+   ],
+   "lemma": ""
+  },
+  "out": {
+   "phone": "aʊt",
+   "senses": [
+    "adv. 出来、向外（与 churn 构成短语 churn out 大量产出）"
+   ],
+   "lemma": ""
+  },
+  "panels": {
+   "phone": "ˈpænlz",
+   "senses": [
+    "n. 面板、电池板（panel 的复数；solar panels 太阳能电池板）"
+   ],
+   "lemma": "panel"
+  },
+  "paul": {
+   "phone": "pɔːl",
+   "senses": [
+    "n. 保罗（Paul Zimnisky 保罗·齐姆尼斯基，文中引述的钻石行业分析师）"
+   ],
+   "lemma": ""
+  },
+  "prices": {
+   "phone": "ˈpraɪsɪz",
+   "senses": [
+    "n. 价格（price 的复数）"
+   ],
+   "lemma": "price"
+  },
+  "producers": {
+   "phone": "prəˈdjuːsəz",
+   "senses": [
+    "n. 生产商、生产者（producer 的复数，此处指钻石生产商）"
+   ],
+   "lemma": "producer"
+  },
+  "quantities": {
+   "phone": "ˈkwɒntətiz",
+   "senses": [
+    "n. 数量、大量（quantity 的复数；vast quantities of 大量的）"
+   ],
+   "lemma": "quantity"
+  },
+  "rarity": {
+   "phone": "ˈreərəti",
+   "senses": [
+    "n. 稀有、罕见（由 rare 派生）"
+   ],
+   "lemma": ""
+  },
+  "reshaping": {
+   "phone": "ˌriːˈʃeɪpɪŋ",
+   "senses": [
+    "v. 重塑、重新塑造（reshape 的现在分词）"
+   ],
+   "lemma": "reshape"
+  },
+  "same": {
+   "phone": "seɪm",
+   "senses": [
+    "adj. 同样的、相同的（the same forces 同样的力量）"
+   ],
+   "lemma": ""
+  },
+  "scarcity": {
+   "phone": "ˈskeəsəti",
+   "senses": [
+    "n. 稀缺、稀少（指钻石长期靠「稀少」来支撑高价）"
+   ],
+   "lemma": ""
+  },
+  "sell": {
+   "phone": "sel",
+   "senses": [
+    "v. 出售、卖（sell at a discount 以折扣价出售）"
+   ],
+   "lemma": ""
+  },
+  "solar": {
+   "phone": "ˈsəʊlə(r)",
+   "senses": [
+    "adj. 太阳能的（solar panels 太阳能电池板）"
+   ],
+   "lemma": ""
+  },
+  "squeezing": {
+   "phone": "ˈskwiːzɪŋ",
+   "senses": [
+    "v. 挤压、使陷入困境（squeeze 的现在分词，此处作结果状语，指让生产商承压）"
+   ],
+   "lemma": "squeeze"
+  },
+  "stones": {
+   "phone": "stəʊnz",
+   "senses": [
+    "n. 宝石、石头（stone 的复数；此处指钻石原石/成品钻）"
+   ],
+   "lemma": "stone"
+  },
+  "the": {
+   "phone": "ðə; ði",
+   "senses": [
+    "art. 这；那（定冠词，特指双方已知的人或事物）"
+   ],
+   "lemma": ""
+  },
+  "threatening": {
+   "phone": "ˈθretnɪŋ",
+   "senses": [
+    "v. 威胁、可能造成（threaten 的现在分词；threaten to do 有可能造成……）"
+   ],
+   "lemma": "threaten"
+  },
+  "to": {
+   "phone": "tuː; tə",
+   "senses": [
+    "prep. 到、至（from … to … 从……到……）；不定式符号（to erode 去侵蚀）"
+   ],
+   "lemma": ""
+  },
+  "trade": {
+   "phone": "treɪd",
+   "senses": [
+    "n. 贸易、交易（the global diamond trade 全球钻石贸易）"
+   ],
+   "lemma": ""
+  },
+  "turn": {
+   "phone": "tɜːn",
+   "senses": [
+    "v. 转向、转变（turn away from 不再青睐、背离）"
+   ],
+   "lemma": ""
+  },
+  "undermining": {
+   "phone": "ˌʌndəˈmaɪnɪŋ",
+   "senses": [
+    "v. 削弱、动摇（undermine 的现在分词；原意「从下面挖空地基」）"
+   ],
+   "lemma": "undermine"
+  },
+  "upending": {
+   "phone": "ʌpˈendɪŋ",
+   "senses": [
+    "v. 颠覆、彻底改变（upend 的现在分词；原意「把……倒过来」）"
+   ],
+   "lemma": "upend"
+  },
+  "value": {
+   "phone": "ˈvæljuː",
+   "senses": [
+    "n. 价值"
+   ],
+   "lemma": ""
+  },
+  "vast": {
+   "phone": "vɑːst",
+   "senses": [
+    "adj. 巨大的、大量的（vast quantities 大量）"
+   ],
+   "lemma": ""
+  },
+  "vehicles": {
+   "phone": "ˈviːəklz",
+   "senses": [
+    "n. 车辆、交通工具（vehicle 的复数；electric vehicles 电动汽车）"
+   ],
+   "lemma": "vehicle"
+  },
+  "while": {
+   "phone": "waɪl",
+   "senses": [
+    "conj. 而、与此同时（引导对比/伴随状语从句，表示「而中国买家……」）"
+   ],
+   "lemma": ""
+  },
+  "with": {
+   "phone": "wɪð",
+   "senses": [
+    "prep. 与、和（associated with 与……相联系；compared with 与……相比）"
+   ],
+   "lemma": ""
+  },
+  "worldwide": {
+   "phone": "ˌwɜːldˈwaɪd",
+   "senses": [
+    "adv. 在全世界、全球范围内"
+   ],
+   "lemma": ""
+  },
+  "zimnisky": {
+   "phone": "zɪmˈnɪski",
+   "senses": [
+    "n. 齐姆尼斯基（Paul Zimnisky，文中引述的钻石行业分析师）"
+   ],
+   "lemma": ""
+  }
+ },
+ "sentences": [
+  {
+   "en": "China is upending the global diamond industry from both ends, churning out vast quantities of cheap lab-grown stones while Chinese buyers turn away from natural diamonds, squeezing producers and undermining a luxury business built on scarcity.",
+   "zh": "中国正从供需两端颠覆全球钻石行业：它大量生产廉价的实验室培育钻石，而中国买家又对天然钻石日益冷淡，令生产商倍感压力，也动摇了这门建立在稀缺性之上的奢侈品生意。",
+   "grammar": "<b>主干</b>：China（主语）+ is upending（谓语，现在进行时）+ the global diamond industry（宾语，全球钻石业）。from both ends 是方式状语，指「从供需两头」。<br><b>非谓语</b>：churning out vast quantities of cheap lab-grown stones 是现在分词短语作伴随状语，说明「大量生产廉价培育钻」这一端（churn out 大量产出）；squeezing producers 与 undermining a luxury business 是两个并列的现在分词短语，作结果状语，and 单独成块标 cc；built on scarcity 是过去分词短语作后置定语，修饰 a luxury business，表示这门生意「建立在稀缺性之上」。<br><b>从句</b>：while Chinese buyers turn away from natural diamonds 是 while 引导的对比/伴随状语从句，内部拆成从主 Chinese buyers、从谓 turn away、从状 from natural diamonds；turn away from 意为「转而远离、不再青睐」。<br><b>时态</b>：is upending 用现在进行时，表示这一冲击正在发生并持续；其余分词都表示伴随或结果。",
+   "parse": [
+    {
+     "t": "China ",
+     "r": "s",
+     "g": 0,
+     "lbl": "主语"
+    },
+    {
+     "t": "is upending ",
+     "r": "v",
+     "g": 1,
+     "lbl": "谓语（现在进行时）"
+    },
+    {
+     "t": "the global diamond industry ",
+     "r": "o",
+     "g": 2,
+     "lbl": "宾语"
+    },
+    {
+     "t": "from both ends, ",
+     "r": "m",
+     "g": 3,
+     "lbl": "方式状语（从供需两头）"
+    },
+    {
+     "t": "churning out ",
+     "r": "m",
+     "g": 4,
+     "lbl": "伴随状语（现在分词）"
+    },
+    {
+     "t": "vast quantities ",
+     "r": "m",
+     "g": 4
+    },
+    {
+     "t": "of cheap lab-grown stones ",
+     "r": "m",
+     "g": 4
+    },
+    {
+     "t": "while ",
+     "r": "c",
+     "g": 5,
+     "lbl": "对比状语从句引导词"
+    },
+    {
+     "t": "Chinese buyers ",
+     "r": "cs",
+     "g": 6,
+     "lbl": "从主"
+    },
+    {
+     "t": "turn away ",
+     "r": "cv",
+     "g": 7,
+     "lbl": "从谓"
+    },
+    {
+     "t": "from natural diamonds, ",
+     "r": "m",
+     "g": 8,
+     "lbl": "从状（介词短语）"
+    },
+    {
+     "t": "squeezing ",
+     "r": "m",
+     "g": 9,
+     "lbl": "结果状语（现在分词）"
+    },
+    {
+     "t": "producers ",
+     "r": "m",
+     "g": 9
+    },
+    {
+     "t": "and ",
+     "r": "cc",
+     "g": 10,
+     "lbl": "并列连词"
+    },
+    {
+     "t": "undermining ",
+     "r": "m",
+     "g": 11,
+     "lbl": "结果状语（现在分词，并列）"
+    },
+    {
+     "t": "a luxury business ",
+     "r": "m",
+     "g": 11
+    },
+    {
+     "t": "built on scarcity.",
+     "r": "m",
+     "g": 12,
+     "lbl": "后置定语（过去分词短语）"
+    }
+   ],
+   "audio": {
+    "us": "audio/2026-12-27/8f5e8403602d.mp3"
+   }
+  },
+  {
+   "en": "From electric vehicles to solar panels, China's vast manufacturing capacity has driven down prices and disrupted industries worldwide.",
+   "zh": "从电动汽车到太阳能电池板，中国庞大的制造业产能一路压低价格，并冲击了世界各地的产业。",
+   "grammar": "<b>主干</b>：China's vast manufacturing capacity（主语，中国庞大的制造业产能）+ has driven down（谓语，现在完成时）+ prices（宾语）+ and disrupted industries（并列谓语，共用 has，and 单独成块标 cc）。<br><b>状语</b>：From electric vehicles to solar panels 是介词短语作状语，用 from … to … 列举两个代表性行业，说明中国制造涵盖的范围；worldwide 是地点状语，修饰 disrupted。<br><b>时态</b>：has driven down / has disrupted 用现在完成时，强调这种冲击已经发生、并且一直延续到现在。",
+   "parse": [
+    {
+     "t": "From ",
+     "r": "m",
+     "g": 0,
+     "lbl": "状语（范围 from … to …）"
+    },
+    {
+     "t": "electric vehicles ",
+     "r": "m",
+     "g": 0
+    },
+    {
+     "t": "to solar panels, ",
+     "r": "m",
+     "g": 0
+    },
+    {
+     "t": "China's vast manufacturing capacity ",
+     "r": "s",
+     "g": 1,
+     "lbl": "主语"
+    },
+    {
+     "t": "has driven down ",
+     "r": "v",
+     "g": 2,
+     "lbl": "谓语（现在完成时）"
+    },
+    {
+     "t": "prices ",
+     "r": "o",
+     "g": 3,
+     "lbl": "宾语"
+    },
+    {
+     "t": "and ",
+     "r": "cc",
+     "g": 4,
+     "lbl": "并列连词"
+    },
+    {
+     "t": "disrupted ",
+     "r": "v",
+     "g": 5,
+     "lbl": "谓语（并列，共用 has）"
+    },
+    {
+     "t": "industries ",
+     "r": "o",
+     "g": 6,
+     "lbl": "宾语"
+    },
+    {
+     "t": "worldwide.",
+     "r": "m",
+     "g": 7,
+     "lbl": "地点状语"
+    }
+   ],
+   "audio": {
+    "us": "audio/2026-12-27/e174b76a2951.mp3"
+   }
+  },
+  {
+   "en": "Now the same forces are reshaping the global diamond trade, threatening to erode the value of a gemstone long associated with rarity and exclusivity.",
+   "zh": "如今，同样的力量正在重塑全球钻石贸易，并可能侵蚀这种长期与稀有、尊贵联系在一起的宝石的价值。",
+   "grammar": "<b>主干</b>：the same forces（主语，同样的力量，回指上句「中国庞大的制造业产能」）+ are reshaping（谓语，现在进行时）+ the global diamond trade（宾语，全球钻石贸易）；Now 是时间状语。<br><b>非谓语</b>：threatening to erode the value of a gemstone 是现在分词短语作结果状语，threaten to do 表示「有可能造成……」，to erode 是不定式作 threatening 的宾语，of a gemstone 是介词短语修饰 value；long associated with rarity and exclusivity 是过去分词短语作后置定语，修饰 gemstone，其中 rarity 与 exclusivity 由 and 并列（and 单独标 cc）。<br><b>时态</b>：are reshaping 用现在进行时，与上句 has driven down 呼应，表示「同样的力量正在重塑」。",
+   "parse": [
+    {
+     "t": "Now ",
+     "r": "m",
+     "g": 0,
+     "lbl": "时间状语"
+    },
+    {
+     "t": "the same forces ",
+     "r": "s",
+     "g": 1,
+     "lbl": "主语"
+    },
+    {
+     "t": "are reshaping ",
+     "r": "v",
+     "g": 2,
+     "lbl": "谓语（现在进行时）"
+    },
+    {
+     "t": "the global diamond trade, ",
+     "r": "o",
+     "g": 3,
+     "lbl": "宾语"
+    },
+    {
+     "t": "threatening ",
+     "r": "m",
+     "g": 4,
+     "lbl": "结果状语（现在分词）"
+    },
+    {
+     "t": "to erode ",
+     "r": "m",
+     "g": 4,
+     "lbl": "宾语（不定式）"
+    },
+    {
+     "t": "the value ",
+     "r": "m",
+     "g": 4
+    },
+    {
+     "t": "of a gemstone ",
+     "r": "m",
+     "g": 4
+    },
+    {
+     "t": "long associated with ",
+     "r": "m",
+     "g": 5,
+     "lbl": "后置定语（过去分词短语）"
+    },
+    {
+     "t": "rarity ",
+     "r": "m",
+     "g": 5,
+     "lbl": "介词宾语（并列项）"
+    },
+    {
+     "t": "and ",
+     "r": "cc",
+     "g": 6,
+     "lbl": "并列连词"
+    },
+    {
+     "t": "exclusivity.",
+     "r": "m",
+     "g": 7,
+     "lbl": "介词宾语（并列项）"
+    }
+   ],
+   "audio": {
+    "us": "audio/2026-12-27/45fc3628231b.mp3"
+   }
+  },
+  {
+   "en": "Lab-grown diamonds now sell at a 90% to 95% discount to natural stones, compared with about 10% a decade ago, according to diamond industry analyst Paul Zimnisky.",
+   "zh": "据钻石行业分析师保罗·齐姆尼斯基介绍，实验室培育钻石现在的售价比天然钻石低 90% 至 95%，而十年前这一折价仅约为 10%。",
+   "grammar": "<b>主干</b>：Lab-grown diamonds（主语，培育钻石）+ sell（谓语，不及物动词，意为「出售、卖」）+ at a 90% to 95% discount to natural stones（方式状语，表示「以比天然钻石低 90%–95% 的折扣价出售」）。now 是时间状语。<br><b>状语</b>：compared with about 10% a decade ago 是过去分词短语作比较状语，把现在的折价与十年前约 10% 相比；according to diamond industry analyst Paul Zimnisky 是介词短语作来源状语，according to 引出消息来源。<br><b>时态</b>：sell 用一般现在时陈述当前行情，compared with 中的 a decade ago 用一般过去时间状语与现在对比。",
+   "parse": [
+    {
+     "t": "Lab-grown diamonds ",
+     "r": "s",
+     "g": 0,
+     "lbl": "主语"
+    },
+    {
+     "t": "now ",
+     "r": "m",
+     "g": 1,
+     "lbl": "时间状语"
+    },
+    {
+     "t": "sell ",
+     "r": "v",
+     "g": 2,
+     "lbl": "谓语（不及物）"
+    },
+    {
+     "t": "at ",
+     "r": "m",
+     "g": 3,
+     "lbl": "方式状语（以……折扣）"
+    },
+    {
+     "t": "a 90% to 95% discount ",
+     "r": "m",
+     "g": 3
+    },
+    {
+     "t": "to natural stones, ",
+     "r": "m",
+     "g": 3
+    },
+    {
+     "t": "compared with ",
+     "r": "m",
+     "g": 4,
+     "lbl": "比较状语（过去分词短语）"
+    },
+    {
+     "t": "about 10% ",
+     "r": "m",
+     "g": 4
+    },
+    {
+     "t": "a decade ago, ",
+     "r": "m",
+     "g": 4
+    },
+    {
+     "t": "according to ",
+     "r": "m",
+     "g": 5,
+     "lbl": "来源状语"
+    },
+    {
+     "t": "diamond industry analyst ",
+     "r": "m",
+     "g": 5
+    },
+    {
+     "t": "Paul Zimnisky.",
+     "r": "m",
+     "g": 5
+    }
+   ],
+   "audio": {
+    "us": "audio/2026-12-27/11f16adef3e2.mp3"
+   }
+  }
+ ]
+}

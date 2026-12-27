@@ -132,8 +132,15 @@ python scripts/build_all.py
 
 <!-- WORDS:BEGIN -->
 
-共 **134** 个词，按课程日期倒序。这一节由 `scripts/export_words.py` 自动生成，不需要手动维护。
+共 **136** 个词，按课程日期倒序。这一节由 `scripts/export_words.py` 自动生成，不需要手动维护。
 
+
+**2026-12-26**（2 词）
+
+| 词 | 音标 | 释义 |
+|---|---|---|
+| long-term fiscal sustainability | /ˌlɒŋ ˈtɜːm ˈfɪskl səˌsteɪnəˈbɪləti/ | 长期财政可持续性 |
+| cabinet | /ˈkæbɪnət/ | 内阁（首相领导的政府核心班子） |
 
 **2026-12-23**（6 词）
 
