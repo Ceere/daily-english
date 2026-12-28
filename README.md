@@ -132,8 +132,19 @@ python scripts/build_all.py
 
 <!-- WORDS:BEGIN -->
 
-共 **136** 个词，按课程日期倒序。这一节由 `scripts/export_words.py` 自动生成，不需要手动维护。
+共 **142** 个词，按课程日期倒序。这一节由 `scripts/export_words.py` 自动生成，不需要手动维护。
 
+
+**2026-12-27**（6 词）
+
+| 词 | 音标 | 释义 |
+|---|---|---|
+| scarcity | /ˈskeəsəti/ | 稀缺、稀少（指钻石长期靠「稀少」来支撑高价） |
+| undermining | /ˌʌndəˈmaɪnɪŋ/ | 削弱、动摇（undermine 的现在分词 |
+| quantities | /ˈkwɒntətiz/ | 数量、大量 |
+| vast | /vɑːst/ | 巨大的、大量的（vast quantities 大量） |
+| churning out | /ˈtʃɜːnɪŋ aʊt/ | 大量生产、成批造出（churn out 指快速、大批量地制造某种东西） |
+| upending | /ʌpˈendɪŋ/ | 颠覆、彻底改变（upend 的现在分词 |
 
 **2026-12-26**（2 词）
 

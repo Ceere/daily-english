@@ -1,0 +1,960 @@
+{
+ "title": "中国 11 月工业利润增速降至 4.9%：内需疲弱，AI 电子业独撑增长",
+ "date": "2026-12-28",
+ "topic": "经济 Economy",
+ "source": "Reuters · 2026-12-27",
+ "keywords": [
+  "slowed",
+  "persistent",
+  "outperformed",
+  "uneven",
+  "relies",
+  "highlighting",
+  "easing",
+  "recovery"
+ ],
+ "phrases": [
+  {
+   "t": "even as",
+   "phone": "ˈiːvən æz",
+   "senses": [
+    "正当……的同时；就在……之际（引导时间/对比状语从句，表示两件事同时发生，常带「一边是……一边却是……」的对照意味）"
+   ],
+   "audio": {
+    "us": "audio/2026-12-28/9091f0173f88.mp3",
+    "uk": "audio/2026-12-28/b6c8086f1a47.mp3"
+   }
+  },
+  {
+   "t": "parts of the economy",
+   "phone": "pɑːts ɒv ðə ɪˈkɒnəmi",
+   "senses": [
+    "经济的某些领域、部分经济部门（parts of 指整体中的一部分，此处不是地理区域，而是经济的不同板块）"
+   ],
+   "audio": {
+    "us": "audio/2026-12-28/f1a72211794a.mp3",
+    "uk": "audio/2026-12-28/f200a5846fb8.mp3"
+   }
+  },
+  {
+   "t": "relies heavily on",
+   "phone": "rɪˈlaɪz ˈhevɪli ɒn",
+   "senses": [
+    "严重依赖、高度依靠（rely on 依靠；heavily 表示程度很深）"
+   ],
+   "audio": {
+    "us": "audio/2026-12-28/b46700349b9f.mp3",
+    "uk": "audio/2026-12-28/c0e195cbedd6.mp3"
+   }
+  },
+  {
+   "t": "high-tech manufacturing",
+   "phone": "ˌhaɪ ˈtek ˌmænjuˈfæktʃərɪŋ",
+   "senses": [
+    "高技术制造业（high-tech 高科技的 + manufacturing 制造业）"
+   ],
+   "audio": {
+    "us": "audio/2026-12-28/3b6994b3b6a1.mp3",
+    "uk": "audio/2026-12-28/03e0ee824214.mp3"
+   }
+  },
+  {
+   "t": "from a year earlier",
+   "phone": "frɒm ə jɪə(r) ˈɜːliə(r)",
+   "senses": [
+    "与去年同期相比、同比（a year earlier 指一年前的同一时期）"
+   ],
+   "audio": {
+    "us": "audio/2026-12-28/bc1c6eac2254.mp3",
+    "uk": "audio/2026-12-28/deee5828d490.mp3"
+   }
+  }
+ ],
+ "glosses": {
+  "a": {
+   "phone": "ə; eɪ",
+   "senses": [
+    "art. 一（个）（不定冠词）"
+   ],
+   "lemma": ""
+  },
+  "ai": {
+   "phone": "ˌeɪ ˈaɪ",
+   "senses": [
+    "abbr. 人工智能（Artificial Intelligence 的缩写；the AI boom 人工智能热潮）"
+   ],
+   "lemma": ""
+  },
+  "and": {
+   "phone": "ænd; ənd",
+   "senses": [
+    "conj. 并且（并列连词，连接两个并列谓语或并列成分）"
+   ],
+   "lemma": ""
+  },
+  "as": {
+   "phone": "æz; əz",
+   "senses": [
+    "conj. 当……时、随着（even as 引导时间/对比状语从句）"
+   ],
+   "lemma": ""
+  },
+  "at": {
+   "phone": "æt; ət",
+   "senses": [
+    "prep. 在（at industrial firms 在工业企业）"
+   ],
+   "lemma": ""
+  },
+  "august": {
+   "phone": "ˈɔːɡəst",
+   "senses": [
+    "n. 八月（此处是月份，不是形容词「威严的」）"
+   ],
+   "lemma": ""
+  },
+  "boom": {
+   "phone": "buːm",
+   "senses": [
+    "n. 热潮、繁荣、激增（the AI boom 人工智能热潮）"
+   ],
+   "lemma": ""
+  },
+  "bureau": {
+   "phone": "ˈbjʊərəʊ",
+   "senses": [
+    "n. 局、司、处（the National Bureau of Statistics 国家统计局）"
+   ],
+   "lemma": ""
+  },
+  "but": {
+   "phone": "bʌt; bət",
+   "senses": [
+    "conj. 但是、然而（表转折，连接两个并列分句）"
+   ],
+   "lemma": ""
+  },
+  "china's": {
+   "phone": "ˈtʃaɪnəz",
+   "senses": [
+    "n. 中国的（China 的所有格；China's industrial profit growth 中国工业利润增长）"
+   ],
+   "lemma": "china"
+  },
+  "data": {
+   "phone": "ˈdeɪtə; ˈdɑːtə",
+   "senses": [
+    "n. 数据、统计资料（此处为复数概念，作主语时谓语可用复数或单数）"
+   ],
+   "lemma": ""
+  },
+  "demand": {
+   "phone": "dɪˈmɑːnd",
+   "senses": [
+    "n. 需求、需求量（weak demand 需求疲弱）"
+   ],
+   "lemma": ""
+  },
+  "earlier": {
+   "phone": "ˈɜːliə(r)",
+   "senses": [
+    "adv. 更早、以前（a year earlier 去年同期、一年前）"
+   ],
+   "lemma": ""
+  },
+  "easing": {
+   "phone": "ˈiːzɪŋ",
+   "senses": [
+    "v. 放缓、回落、缓和（ease 的现在分词，此处作伴随状语，表示增幅从 16% 回落）"
+   ],
+   "lemma": "ease"
+  },
+  "economic": {
+   "phone": "ˌiːkəˈnɒmɪk",
+   "senses": [
+    "adj. 经济的（economic indicators 经济指标）"
+   ],
+   "lemma": ""
+  },
+  "economy": {
+   "phone": "ɪˈkɒnəmi",
+   "senses": [
+    "n. 经济、经济体（parts of the economy 经济的某些领域）"
+   ],
+   "lemma": ""
+  },
+  "electronics": {
+   "phone": "ɪˌlekˈtrɒnɪks",
+   "senses": [
+    "n. 电子（产品、行业）；电子制造业（electronics makers 电子产品制造商）"
+   ],
+   "lemma": ""
+  },
+  "even": {
+   "phone": "ˈiːvən",
+   "senses": [
+    "adv. 即使、甚至（even as 正当……的同时，引导从句）"
+   ],
+   "lemma": ""
+  },
+  "exports": {
+   "phone": "ˈekspɔːts",
+   "senses": [
+    "n. 出口、出口额（export 的复数；此处作名词读 /ˈekspɔːts/）"
+   ],
+   "lemma": "export"
+  },
+  "firms": {
+   "phone": "fɜːmz",
+   "senses": [
+    "n. 公司、企业（firm 的复数；industrial firms 工业企业）"
+   ],
+   "lemma": "firm"
+  },
+  "first": {
+   "phone": "fɜːst",
+   "senses": [
+    "det. 最初的、第一个的（the first 11 months 前 11 个月）"
+   ],
+   "lemma": ""
+  },
+  "for": {
+   "phone": "fɔː(r); fə(r)",
+   "senses": [
+    "prep. 对于、在……期间（For the first 11 months 在前 11 个月里）"
+   ],
+   "lemma": ""
+  },
+  "from": {
+   "phone": "frɒm; frəm",
+   "senses": [
+    "prep. 从、与……（from a year earlier 比去年同期；from a 20.1% gain 从 20.1% 的增幅）"
+   ],
+   "lemma": ""
+  },
+  "gain": {
+   "phone": "ɡeɪn",
+   "senses": [
+    "n. 增长、增幅（a 20.1% gain 20.1% 的增幅）"
+   ],
+   "lemma": ""
+  },
+  "grew": {
+   "phone": "ɡruː",
+   "senses": [
+    "v. 增长、增长到（grow 的过去式；profits grew 14.8% 利润增长 14.8%）"
+   ],
+   "lemma": "grow"
+  },
+  "growth": {
+   "phone": "ɡrəʊθ",
+   "senses": [
+    "n. 增长、增长额（profit growth 利润增长）"
+   ],
+   "lemma": ""
+  },
+  "heavily": {
+   "phone": "ˈhevɪli",
+   "senses": [
+    "adv. 严重地、大量地、高度地（relies heavily on 严重依赖）"
+   ],
+   "lemma": ""
+  },
+  "high-tech": {
+   "phone": "ˌhaɪ ˈtek",
+   "senses": [
+    "adj. 高技术的、高科技的（high-tech manufacturing 高技术制造业）"
+   ],
+   "lemma": ""
+  },
+  "highlighting": {
+   "phone": "ˈhaɪlaɪtɪŋ",
+   "senses": [
+    "v. 凸显、强调、反映出（highlight 的现在分词，此处作结果状语，引出前面的数据说明了什么）"
+   ],
+   "lemma": "highlight"
+  },
+  "in": {
+   "phone": "ɪn",
+   "senses": [
+    "prep. 在……（表示时间）在 11 月；in parts of 在……的一些领域"
+   ],
+   "lemma": ""
+  },
+  "indicators": {
+   "phone": "ˈɪndɪkeɪtəz",
+   "senses": [
+    "n. 指标（indicator 的复数；economic indicators 经济指标）"
+   ],
+   "lemma": "indicator"
+  },
+  "industrial": {
+   "phone": "ɪnˈdʌstriəl",
+   "senses": [
+    "adj. 工业的、产业的（industrial firms 工业企业）"
+   ],
+   "lemma": ""
+  },
+  "its": {
+   "phone": "ɪts",
+   "senses": [
+    "pron. 它的（it 的所有格，此处回指 profit growth）"
+   ],
+   "lemma": ""
+  },
+  "january-october": {
+   "phone": "ˈdʒænjuəri əkˈtəʊbə(r)",
+   "senses": [
+    "adj. 1—10 月的（the January-October period 1 至 10 月期间）"
+   ],
+   "lemma": ""
+  },
+  "lifted": {
+   "phone": "ˈlɪftɪd",
+   "senses": [
+    "v. 提振、抬高、拉动（lift 的过去式；lifted electronics makers 提振了电子产品制造商）"
+   ],
+   "lemma": "lift"
+  },
+  "makers": {
+   "phone": "ˈmeɪkəz",
+   "senses": [
+    "n. 制造商、生产者（maker 的复数；electronics makers 电子产品制造商）"
+   ],
+   "lemma": "maker"
+  },
+  "many": {
+   "phone": "ˈmeni",
+   "senses": [
+    "det. 许多（many other … 许多其他的……）"
+   ],
+   "lemma": ""
+  },
+  "manufacturing": {
+   "phone": "ˌmænjuˈfæktʃərɪŋ",
+   "senses": [
+    "n. 制造业（high-tech manufacturing 高技术制造业）"
+   ],
+   "lemma": ""
+  },
+  "months": {
+   "phone": "mʌnθs",
+   "senses": [
+    "n. 月、月份（month 的复数）"
+   ],
+   "lemma": "month"
+  },
+  "national": {
+   "phone": "ˈnæʃnəl",
+   "senses": [
+    "adj. 国家的、国立的（the National Bureau of Statistics 国家统计局）"
+   ],
+   "lemma": ""
+  },
+  "november": {
+   "phone": "nəʊˈvembə(r)",
+   "senses": [
+    "n. 十一月"
+   ],
+   "lemma": ""
+  },
+  "october": {
+   "phone": "ɒkˈtəʊbə(r)",
+   "senses": [
+    "n. 十月"
+   ],
+   "lemma": ""
+  },
+  "of": {
+   "phone": "ɒv; əv",
+   "senses": [
+    "prep. ……的（parts of the economy 经济的某些领域）"
+   ],
+   "lemma": ""
+  },
+  "official": {
+   "phone": "əˈfɪʃl",
+   "senses": [
+    "adj. 官方的、公布的（official industrial profits data 官方工业利润数据）"
+   ],
+   "lemma": ""
+  },
+  "on": {
+   "phone": "ɒn",
+   "senses": [
+    "prep. 依靠、依赖（rely on 依靠，on 引出依靠的对象）"
+   ],
+   "lemma": ""
+  },
+  "other": {
+   "phone": "ˈʌðə(r)",
+   "senses": [
+    "adj. 其他的、别的（many other economic indicators 许多其他经济指标）"
+   ],
+   "lemma": ""
+  },
+  "outperformed": {
+   "phone": "ˌaʊtpəˈfɔːmd",
+   "senses": [
+    "v. 表现优于、跑赢（outperform 的过去式；outperformed many other economic indicators 表现好于许多其他经济指标）"
+   ],
+   "lemma": "outperform"
+  },
+  "parts": {
+   "phone": "pɑːts",
+   "senses": [
+    "n. 部分、领域（part 的复数；in parts of the economy 在经济的某些领域）"
+   ],
+   "lemma": "part"
+  },
+  "period": {
+   "phone": "ˈpɪəriəd",
+   "senses": [
+    "n. 时期、期间（the January-October period 1—10 月期间）"
+   ],
+   "lemma": ""
+  },
+  "persistent": {
+   "phone": "pəˈsɪstənt",
+   "senses": [
+    "adj. 持续的、顽固的（persistent weak demand 持续疲弱的需求）"
+   ],
+   "lemma": ""
+  },
+  "profit": {
+   "phone": "ˈprɒfɪt",
+   "senses": [
+    "n. 利润、盈利（profit growth 利润增长）"
+   ],
+   "lemma": ""
+  },
+  "profits": {
+   "phone": "ˈprɒfɪts",
+   "senses": [
+    "n. 利润（profit 的复数；industrial profits 工业利润）"
+   ],
+   "lemma": "profit"
+  },
+  "recovery": {
+   "phone": "rɪˈkʌvəri",
+   "senses": [
+    "n. 复苏、回升（the recovery 指工业利润的回升）"
+   ],
+   "lemma": ""
+  },
+  "relies": {
+   "phone": "rɪˈlaɪz",
+   "senses": [
+    "v. 依靠、依赖（rely 的第三人称单数；relies heavily on 严重依赖）"
+   ],
+   "lemma": "rely"
+  },
+  "remains": {
+   "phone": "rɪˈmeɪnz",
+   "senses": [
+    "v. 仍然是、保持（remain 的第三人称单数，作系动词，后接形容词 uneven）"
+   ],
+   "lemma": "remain"
+  },
+  "rise": {
+   "phone": "raɪz",
+   "senses": [
+    "n. 增长、上升（a 16% rise 16% 的增幅）"
+   ],
+   "lemma": ""
+  },
+  "rose": {
+   "phone": "rəʊz",
+   "senses": [
+    "v. 上升、增长（rise 的过去式；profits rose 利润增长）"
+   ],
+   "lemma": "rise"
+  },
+  "sharply": {
+   "phone": "ˈʃɑːpli",
+   "senses": [
+    "adv. 急剧地、大幅地（slowing sharply 大幅放缓）"
+   ],
+   "lemma": ""
+  },
+  "showed": {
+   "phone": "ʃəʊd",
+   "senses": [
+    "v. 显示、表明（show 的过去式；data … showed 数据显示）"
+   ],
+   "lemma": "show"
+  },
+  "since": {
+   "phone": "sɪns",
+   "senses": [
+    "prep. 自……以来（since August 自 8 月以来）"
+   ],
+   "lemma": ""
+  },
+  "slowed": {
+   "phone": "sləʊd",
+   "senses": [
+    "v. 放缓、减慢（slow 的过去式；growth slowed 增速放缓）"
+   ],
+   "lemma": "slow"
+  },
+  "slowing": {
+   "phone": "ˈsləʊɪŋ",
+   "senses": [
+    "v. 放缓、减慢（slow 的现在分词，此处作伴随/结果状语）"
+   ],
+   "lemma": "slow"
+  },
+  "statistics": {
+   "phone": "stəˈtɪstɪks",
+   "senses": [
+    "n. 统计、统计数据（the National Bureau of Statistics 国家统计局）"
+   ],
+   "lemma": ""
+  },
+  "sunday": {
+   "phone": "ˈsʌndeɪ",
+   "senses": [
+    "n. 星期日（on Sunday 在周日）"
+   ],
+   "lemma": ""
+  },
+  "the": {
+   "phone": "ðə; ði",
+   "senses": [
+    "art. 这；那（定冠词，特指双方已知的人或事物）"
+   ],
+   "lemma": ""
+  },
+  "this": {
+   "phone": "ðɪs",
+   "senses": [
+    "det. 这、本（this year 今年）"
+   ],
+   "lemma": ""
+  },
+  "to": {
+   "phone": "tuː; tə",
+   "senses": [
+    "prep. 到、降至（to its weakest 降至最弱水平；to 7.45 trillion yuan 增至 7.45 万亿元）"
+   ],
+   "lemma": ""
+  },
+  "trillion": {
+   "phone": "ˈtrɪljən",
+   "senses": [
+    "num. 万亿、兆（7.45 trillion yuan 7.45 万亿元）"
+   ],
+   "lemma": ""
+  },
+  "uneven": {
+   "phone": "ʌnˈiːvn",
+   "senses": [
+    "adj. 不均衡的、参差不齐的（the recovery remains uneven 复苏仍不均衡）"
+   ],
+   "lemma": ""
+  },
+  "weak": {
+   "phone": "wiːk",
+   "senses": [
+    "adj. 疲弱的、低迷的、不旺的（weak demand 需求疲弱）"
+   ],
+   "lemma": ""
+  },
+  "weakest": {
+   "phone": "ˈwiːkɪst",
+   "senses": [
+    "adj. 最弱的、最低的（weak 的最高级；its weakest since August 自 8 月以来最弱）"
+   ],
+   "lemma": "weak"
+  },
+  "year": {
+   "phone": "jɪə(r); jɜː(r)",
+   "senses": [
+    "n. 年（this year 今年；a year earlier 一年前）"
+   ],
+   "lemma": ""
+  },
+  "yuan": {
+   "phone": "juˈɑːn",
+   "senses": [
+    "n. 元（人民币单位）"
+   ],
+   "lemma": ""
+  }
+ },
+ "sentences": [
+  {
+   "en": "China's industrial profit growth slowed in November to its weakest since August, highlighting persistent weak demand in parts of the economy even as the AI boom lifted electronics makers.",
+   "zh": "中国工业利润增速 11 月放缓至 8 月以来最低水平，凸显出经济部分领域需求持续疲弱，尽管人工智能（AI）热潮提振了电子产品制造商。",
+   "grammar": "<b>主干</b>：China's industrial profit growth（主语）+ slowed（谓语，不及物动词）+ in November（时间状语）。to its weakest since August 是程度状语，表示「降至 8 月以来的最低水平」，形容词 weak 的最高级 weakest 在此作名词性成分，its 回指 growth。<br><b>非谓语</b>：highlighting persistent weak demand in parts of the economy 是现在分词短语作结果状语，说明这个数据回落反映出什么：persistent weak demand（持续疲弱的需求）+ in parts of the economy（在经济的一些领域）。<br><b>从句</b>：even as 引导时间/对比状语从句，意为「正当……的同时」。从句内部拆成从主 the AI boom、从谓 lifted、从宾 electronics makers；主句说需求疲弱，从句说 AI 热潮提振了电子产品制造商，两句形成对照。<br><b>时态</b>：slowed 与 lifted 都用一般过去时，陈述 11 月已公布的数据。",
+   "parse": [
+    {
+     "t": "China's industrial profit growth ",
+     "r": "s",
+     "g": 0,
+     "lbl": "主语"
+    },
+    {
+     "t": "slowed ",
+     "r": "v",
+     "g": 1,
+     "lbl": "谓语"
+    },
+    {
+     "t": "in November ",
+     "r": "m",
+     "g": 2,
+     "lbl": "时间状语"
+    },
+    {
+     "t": "to ",
+     "r": "m",
+     "g": 3,
+     "lbl": "程度状语（降至……）"
+    },
+    {
+     "t": "its weakest ",
+     "r": "m",
+     "g": 3
+    },
+    {
+     "t": "since August, ",
+     "r": "m",
+     "g": 4,
+     "lbl": "时间状语"
+    },
+    {
+     "t": "highlighting ",
+     "r": "m",
+     "g": 5,
+     "lbl": "结果状语（现在分词）"
+    },
+    {
+     "t": "persistent weak demand ",
+     "r": "m",
+     "g": 5
+    },
+    {
+     "t": "in parts of the economy ",
+     "r": "m",
+     "g": 5
+    },
+    {
+     "t": "even as ",
+     "r": "c",
+     "g": 6,
+     "lbl": "时间/对比状语从句引导词"
+    },
+    {
+     "t": "the AI boom ",
+     "r": "cs",
+     "g": 7,
+     "lbl": "从主"
+    },
+    {
+     "t": "lifted ",
+     "r": "cv",
+     "g": 8,
+     "lbl": "从谓"
+    },
+    {
+     "t": "electronics makers.",
+     "r": "co",
+     "g": 9,
+     "lbl": "从宾"
+    }
+   ],
+   "audio": {
+    "us": "audio/2026-12-28/7791bfd5afaa.mp3"
+   }
+  },
+  {
+   "en": "Official industrial profits data outperformed many other economic indicators this year, but the recovery remains uneven and relies heavily on exports and high-tech manufacturing.",
+   "zh": "今年官方工业利润数据的表现优于许多其他经济指标，但复苏仍不均衡，并且严重依赖出口和高技术制造业。",
+   "grammar": "<b>主干</b>：Official industrial profits data（主语，官方工业利润数据）+ outperformed（谓语，表现优于）+ many other economic indicators（宾语）+ this year（时间状语）。<br><b>并列分句</b>：but 连接转折分句，the recovery（主语，指工业利润的回升）+ remains（系动词）+ uneven（表语，不均衡的）。<br><b>并列谓语</b>：and 连接第二个谓语 relies，与 remains 共用主语 the recovery；副词 heavily 修饰 relies，on exports and high-tech manufacturing 是介词短语，引出依靠的对象，其中 exports 与 high-tech manufacturing 由 and 并列（and 单独成块标 cc）。<br><b>时态</b>：outperformed 用一般过去时，指今年以来的表现；remains 与 relies 用一般现在时，陈述当前状态。",
+   "parse": [
+    {
+     "t": "Official industrial profits data ",
+     "r": "s",
+     "g": 0,
+     "lbl": "主语"
+    },
+    {
+     "t": "outperformed ",
+     "r": "v",
+     "g": 1,
+     "lbl": "谓语"
+    },
+    {
+     "t": "many other economic indicators ",
+     "r": "o",
+     "g": 2,
+     "lbl": "宾语"
+    },
+    {
+     "t": "this year, ",
+     "r": "m",
+     "g": 3,
+     "lbl": "时间状语"
+    },
+    {
+     "t": "but ",
+     "r": "cc",
+     "g": 4,
+     "lbl": "并列连词（表转折）"
+    },
+    {
+     "t": "the recovery ",
+     "r": "s",
+     "g": 5,
+     "lbl": "主语"
+    },
+    {
+     "t": "remains ",
+     "r": "v",
+     "g": 6,
+     "lbl": "谓语（系动词）"
+    },
+    {
+     "t": "uneven ",
+     "r": "p",
+     "g": 7,
+     "lbl": "表语"
+    },
+    {
+     "t": "and ",
+     "r": "cc",
+     "g": 8,
+     "lbl": "并列连词"
+    },
+    {
+     "t": "relies ",
+     "r": "v",
+     "g": 9,
+     "lbl": "谓语（并列，共用主语）"
+    },
+    {
+     "t": "heavily ",
+     "r": "m",
+     "g": 10,
+     "lbl": "程度状语"
+    },
+    {
+     "t": "on ",
+     "r": "m",
+     "g": 11,
+     "lbl": "状语（介词短语，引出依靠对象）"
+    },
+    {
+     "t": "exports ",
+     "r": "m",
+     "g": 11,
+     "lbl": "介词宾语（并列项）"
+    },
+    {
+     "t": "and ",
+     "r": "cc",
+     "g": 12,
+     "lbl": "并列连词"
+    },
+    {
+     "t": "high-tech manufacturing.",
+     "r": "m",
+     "g": 13,
+     "lbl": "介词宾语（并列项）"
+    }
+   ],
+   "audio": {
+    "us": "audio/2026-12-28/87e63257cc3f.mp3"
+   }
+  },
+  {
+   "en": "Profits at industrial firms rose 4.9% in November from a year earlier, slowing sharply from a 20.1% gain in October, data from the National Bureau of Statistics showed on Sunday.",
+   "zh": "国家统计局周日公布的数据显示，11 月工业企业利润同比增长 4.9%，较 10 月 20.1% 的增幅大幅回落。",
+   "grammar": "<b>主干</b>：Profits（主语）+ rose（谓语，上升）+ 4.9%（程度状语，表示增长幅度）+ in November（时间状语）+ from a year earlier（比较状语，与去年同期相比）。at industrial firms 是介词短语作后置定语，修饰 Profits，说明是「工业企业的」利润。<br><b>非谓语</b>：slowing sharply from a 20.1% gain in October 是现在分词短语作伴随/结果状语，说明 11 月的增速较 10 月 20.1% 的增幅大幅回落；from 引出比较的起点，in October 是时间状语，修饰 a 20.1% gain。<br><b>插入分句</b>：data from the National Bureau of Statistics showed on Sunday 是插入的独立分句，交代数据来源：data 是主语，from the National Bureau of Statistics 是后置定语，showed 是谓语，on Sunday 是时间状语。<br><b>时态</b>：全句用一般过去时，报道已公布的数据。",
+   "parse": [
+    {
+     "t": "Profits ",
+     "r": "s",
+     "g": 0,
+     "lbl": "主语"
+    },
+    {
+     "t": "at industrial firms ",
+     "r": "m",
+     "g": 1,
+     "lbl": "后置定语（介词短语，修饰 Profits）"
+    },
+    {
+     "t": "rose ",
+     "r": "v",
+     "g": 2,
+     "lbl": "谓语"
+    },
+    {
+     "t": "4.9% ",
+     "r": "m",
+     "g": 3,
+     "lbl": "程度状语（增长 4.9%）"
+    },
+    {
+     "t": "in November ",
+     "r": "m",
+     "g": 4,
+     "lbl": "时间状语"
+    },
+    {
+     "t": "from ",
+     "r": "m",
+     "g": 5,
+     "lbl": "比较状语（与去年同期相比）"
+    },
+    {
+     "t": "a year earlier, ",
+     "r": "m",
+     "g": 5
+    },
+    {
+     "t": "slowing ",
+     "r": "m",
+     "g": 6,
+     "lbl": "伴随/结果状语（现在分词）"
+    },
+    {
+     "t": "sharply ",
+     "r": "m",
+     "g": 6
+    },
+    {
+     "t": "from ",
+     "r": "m",
+     "g": 7,
+     "lbl": "比较状语（从……回落）"
+    },
+    {
+     "t": "a 20.1% gain ",
+     "r": "m",
+     "g": 7
+    },
+    {
+     "t": "in October, ",
+     "r": "m",
+     "g": 8,
+     "lbl": "时间状语"
+    },
+    {
+     "t": "data ",
+     "r": "s",
+     "g": 9,
+     "lbl": "主语（插入分句）"
+    },
+    {
+     "t": "from ",
+     "r": "m",
+     "g": 10,
+     "lbl": "后置定语（修饰 data）"
+    },
+    {
+     "t": "the National Bureau of Statistics ",
+     "r": "m",
+     "g": 10
+    },
+    {
+     "t": "showed ",
+     "r": "v",
+     "g": 11,
+     "lbl": "谓语（插入分句）"
+    },
+    {
+     "t": "on Sunday.",
+     "r": "m",
+     "g": 12,
+     "lbl": "时间状语"
+    }
+   ],
+   "audio": {
+    "us": "audio/2026-12-28/0f91a6a36511.mp3"
+   }
+  },
+  {
+   "en": "For the first 11 months, profits grew 14.8% to 7.45 trillion yuan ($1.12 trillion), easing from a 16% rise in the January-October period.",
+   "zh": "前 11 个月，工业利润增长 14.8%，达到 7.45 万亿元（约 1.12 万亿美元），增幅较 1—10 月的 16% 有所回落。",
+   "grammar": "<b>主干</b>：profits（主语）+ grew（谓语，增长）+ 14.8%（程度状语，表示增长幅度）+ to 7.45 trillion yuan（程度状语，表示增至 7.45 万亿元）。For the first 11 months 是时间状语，for 在此表示「在……期间」；括号里的 ($1.12 trillion) 是折算成美元的同位语，补充说明金额。<br><b>非谓语</b>：easing from a 16% rise in the January-October period 是现在分词短语作伴随状语，ease 意为「放缓、回落」，from 引出比较的起点，即从 1—10 月 16% 的增幅回落；in the January-October period 是时间状语，修饰 a 16% rise。<br><b>时态</b>：grew 用一般过去时，陈述前 11 个月的累计数据。",
+   "parse": [
+    {
+     "t": "For ",
+     "r": "m",
+     "g": 0,
+     "lbl": "时间状语"
+    },
+    {
+     "t": "the first 11 months, ",
+     "r": "m",
+     "g": 0
+    },
+    {
+     "t": "profits ",
+     "r": "s",
+     "g": 1,
+     "lbl": "主语"
+    },
+    {
+     "t": "grew ",
+     "r": "v",
+     "g": 2,
+     "lbl": "谓语"
+    },
+    {
+     "t": "14.8% ",
+     "r": "m",
+     "g": 3,
+     "lbl": "程度状语（增长 14.8%）"
+    },
+    {
+     "t": "to ",
+     "r": "m",
+     "g": 4,
+     "lbl": "程度状语（增至……）"
+    },
+    {
+     "t": "7.45 trillion yuan ",
+     "r": "m",
+     "g": 4
+    },
+    {
+     "t": "($1.12 trillion), ",
+     "r": "m",
+     "g": 4,
+     "lbl": "同位语（折合美元）"
+    },
+    {
+     "t": "easing ",
+     "r": "m",
+     "g": 5,
+     "lbl": "伴随/结果状语（现在分词）"
+    },
+    {
+     "t": "from ",
+     "r": "m",
+     "g": 6,
+     "lbl": "比较状语（从……回落）"
+    },
+    {
+     "t": "a 16% rise ",
+     "r": "m",
+     "g": 6
+    },
+    {
+     "t": "in the January-October period.",
+     "r": "m",
+     "g": 7,
+     "lbl": "时间状语"
+    }
+   ],
+   "audio": {
+    "us": "audio/2026-12-28/b277155543be.mp3"
+   }
+  }
+ ]
+}
