@@ -1,0 +1,986 @@
+{
+ "title": "美国 11 月货物贸易逆差创纪录：AI 投资狂潮推高进口至 1627 亿美元",
+ "date": "2026-12-29",
+ "topic": "经济 Economy",
+ "source": "Reuters · 2026-12-28",
+ "keywords": [
+  "surged",
+  "frenetic",
+  "eclipsing",
+  "imposition",
+  "front-running",
+  "arose",
+  "widened",
+  "tariffs"
+ ],
+ "phrases": [
+  {
+   "t": "drove up",
+   "phone": "drəʊv ʌp",
+   "senses": [
+    "推高，抬高（drive up 的过去式，指把价格、需求、进口额等推升上去）"
+   ],
+   "audio": {
+    "us": "audio/2026-12-29/36aa47089e45.mp3",
+    "uk": "audio/2026-12-29/1e39f87e614f.mp3"
+   }
+  },
+  {
+   "t": "to a record",
+   "phone": "tuː ə ˈrekɔːd",
+   "senses": [
+    "升至创纪录的水平（to 表达到某水平，record 作名词「纪录」）"
+   ],
+   "audio": {
+    "us": "audio/2026-12-29/5779e8c1f927.mp3",
+    "uk": "audio/2026-12-29/875a40e2c61e.mp3"
+   }
+  },
+  {
+   "t": "ahead of",
+   "phone": "əˈhed ɒv",
+   "senses": [
+    "在……之前，早于……（此处指抢在关税生效之前抓紧进口囤货）"
+   ],
+   "audio": {
+    "us": "audio/2026-12-29/ae15c1adf708.mp3",
+    "uk": "audio/2026-12-29/54ac3c777f8f.mp3"
+   }
+  },
+  {
+   "t": "arose from",
+   "phone": "əˈrəʊz frɒm",
+   "senses": [
+    "源于，由……引起（arise from 的过去式，说明原因来自某处）"
+   ],
+   "audio": {
+    "us": "audio/2026-12-29/9d399369f0be.mp3",
+    "uk": "audio/2026-12-29/8c3fa3ce3c5f.mp3"
+   }
+  },
+  {
+   "t": "capital goods",
+   "phone": "ˈkæpɪtl ɡʊdz",
+   "senses": [
+    "资本货物，资本品（用于生产其他商品的机器、设备等，区别于消费品）"
+   ],
+   "audio": {
+    "us": "audio/2026-12-29/302efefb337b.mp3",
+    "uk": "audio/2026-12-29/a890389a0217.mp3"
+   }
+  }
+ ],
+ "glosses": {
+  "the": {
+   "phone": "ðə; ði",
+   "senses": [
+    "art. 这，那（定冠词，特指双方已知的人或事物）"
+   ],
+   "lemma": ""
+  },
+  "us": {
+   "phone": "ˌjuː ˈes",
+   "senses": [
+    "abbr. 美国（United States 的缩写；US trade deficit 美国贸易逆差，注意不是代词「我们」）"
+   ],
+   "lemma": ""
+  },
+  "trade": {
+   "phone": "treɪd",
+   "senses": [
+    "n. 贸易（trade deficit 贸易逆差；goods trade 货物贸易）"
+   ],
+   "lemma": ""
+  },
+  "deficit": {
+   "phone": "ˈdefɪsɪt",
+   "senses": [
+    "n. 逆差，赤字（贸易中进口额超过出口额的部分）"
+   ],
+   "lemma": ""
+  },
+  "in": {
+   "phone": "ɪn",
+   "senses": [
+    "prep. 在……方面；在……之中"
+   ],
+   "lemma": ""
+  },
+  "goods": {
+   "phone": "ɡʊdz",
+   "senses": [
+    "n. 商品，货物（goods trade 货物贸易；capital goods 资本货物）"
+   ],
+   "lemma": ""
+  },
+  "surged": {
+   "phone": "sɜːdʒd",
+   "senses": [
+    "v. 激增，猛涨（surge 的过去式）"
+   ],
+   "lemma": ""
+  },
+  "to": {
+   "phone": "tuː; tə",
+   "senses": [
+    "prep. 到，达到（表示升至某水平或结果）"
+   ],
+   "lemma": ""
+  },
+  "a": {
+   "phone": "ə; eɪ",
+   "senses": [
+    "art. 一（个）"
+   ],
+   "lemma": ""
+  },
+  "record": {
+   "phone": "ˈrekɔːd",
+   "senses": [
+    "n. 纪录，历史最高水平（a record 创纪录的水平；作名词重音在前）"
+   ],
+   "lemma": ""
+  },
+  "november": {
+   "phone": "nəʊˈvembə(r)",
+   "senses": [
+    "n. 十一月"
+   ],
+   "lemma": ""
+  },
+  "as": {
+   "phone": "æz; əz",
+   "senses": [
+    "conj. 随着；由于（引导时间/原因状语从句）"
+   ],
+   "lemma": ""
+  },
+  "frenetic": {
+   "phone": "frəˈnetɪk",
+   "senses": [
+    "adj. 狂热的，近乎疯狂的（frenetic investment 疯狂的投入）"
+   ],
+   "lemma": ""
+  },
+  "artificial": {
+   "phone": "ˌɑːtɪˈfɪʃl",
+   "senses": [
+    "adj. 人工的，人造的（artificial intelligence 人工智能）"
+   ],
+   "lemma": ""
+  },
+  "intelligence": {
+   "phone": "ɪnˈtelɪdʒəns",
+   "senses": [
+    "n. 智能；智力"
+   ],
+   "lemma": ""
+  },
+  "investment": {
+   "phone": "ɪnˈvestmənt",
+   "senses": [
+    "n. 投资"
+   ],
+   "lemma": ""
+  },
+  "again": {
+   "phone": "əˈɡen",
+   "senses": [
+    "adv. 再次，又一次"
+   ],
+   "lemma": ""
+  },
+  "drove": {
+   "phone": "drəʊv",
+   "senses": [
+    "v. 推动（drive 的过去式；drove up 推高、抬高）"
+   ],
+   "lemma": ""
+  },
+  "up": {
+   "phone": "ʌp",
+   "senses": [
+    "adv. 向上（与 drove 构成短语动词 drove up，意为「推高」）"
+   ],
+   "lemma": ""
+  },
+  "imports": {
+   "phone": "ˈɪmpɔːts",
+   "senses": [
+    "n. 进口，进口货物（复数）"
+   ],
+   "lemma": ""
+  },
+  "of": {
+   "phone": "ɒv; əv",
+   "senses": [
+    "prep. ……的（表示所属或修饰关系）"
+   ],
+   "lemma": ""
+  },
+  "high-tech": {
+   "phone": "ˌhaɪ ˈtek",
+   "senses": [
+    "adj. 高科技的"
+   ],
+   "lemma": ""
+  },
+  "materials": {
+   "phone": "məˈtɪəriəlz",
+   "senses": [
+    "n. 材料，原材料（复数）"
+   ],
+   "lemma": ""
+  },
+  "and": {
+   "phone": "ænd; ənd",
+   "senses": [
+    "conj. 和，并且（并列连词，此处连接两个并列名词）"
+   ],
+   "lemma": ""
+  },
+  "equipment": {
+   "phone": "ɪˈkwɪpmənt",
+   "senses": [
+    "n. 设备，装备（不可数名词）"
+   ],
+   "lemma": ""
+  },
+  "being": {
+   "phone": "ˈbiːɪŋ",
+   "senses": [
+    "aux. 正在被（be 的现在分词；being used 正在被使用，构成被动语态）"
+   ],
+   "lemma": ""
+  },
+  "used": {
+   "phone": "juːzd",
+   "senses": [
+    "v. 使用（use 的过去分词；being used 被使用）"
+   ],
+   "lemma": ""
+  },
+  "buildout": {
+   "phone": "ˈbɪldaʊt",
+   "senses": [
+    "n. 建设，扩建（指为 AI 基础设施进行的大规模建设）"
+   ],
+   "lemma": ""
+  },
+  "government": {
+   "phone": "ˈɡʌvənmənt",
+   "senses": [
+    "n. 政府"
+   ],
+   "lemma": ""
+  },
+  "data": {
+   "phone": "ˈdeɪtə",
+   "senses": [
+    "n. 数据（复数意义；government data 政府数据）"
+   ],
+   "lemma": ""
+  },
+  "published": {
+   "phone": "ˈpʌblɪʃt",
+   "senses": [
+    "v. 发布，公布（publish 的过去分词，后置修饰 data）"
+   ],
+   "lemma": ""
+  },
+  "monday": {
+   "phone": "ˈmʌndeɪ",
+   "senses": [
+    "n. 星期一"
+   ],
+   "lemma": ""
+  },
+  "showed": {
+   "phone": "ʃəʊd",
+   "senses": [
+    "v. 显示，表明（show 的过去式）"
+   ],
+   "lemma": ""
+  },
+  "census": {
+   "phone": "ˈsensəs",
+   "senses": [
+    "n. 人口普查（the Census Bureau 美国人口普查局）"
+   ],
+   "lemma": ""
+  },
+  "bureau": {
+   "phone": "ˈbjʊərəʊ",
+   "senses": [
+    "n. 局，署（the Census Bureau 美国人口普查局）"
+   ],
+   "lemma": ""
+  },
+  "said": {
+   "phone": "sed",
+   "senses": [
+    "v. 说（say 的过去式）"
+   ],
+   "lemma": ""
+  },
+  "gap": {
+   "phone": "ɡæp",
+   "senses": [
+    "n. 差距，差额（goods trade gap 货物贸易差额）"
+   ],
+   "lemma": ""
+  },
+  "widened": {
+   "phone": "ˈwaɪdnd",
+   "senses": [
+    "v. 扩大，拉大（widen 的过去式）"
+   ],
+   "lemma": ""
+  },
+  "last": {
+   "phone": "lɑːst",
+   "senses": [
+    "adj. 上一个的（last month 上个月）"
+   ],
+   "lemma": ""
+  },
+  "month": {
+   "phone": "mʌnθ",
+   "senses": [
+    "n. 月，月份"
+   ],
+   "lemma": ""
+  },
+  "by": {
+   "phone": "baɪ",
+   "senses": [
+    "prep. 以……之差（表示幅度；widened by 8.7% 扩大了 8.7%）"
+   ],
+   "lemma": ""
+  },
+  "billion": {
+   "phone": "ˈbɪljən",
+   "senses": [
+    "n. 十亿"
+   ],
+   "lemma": ""
+  },
+  "eclipsing": {
+   "phone": "ɪˈklɪpsɪŋ",
+   "senses": [
+    "v. 超过，盖过（eclipse 的现在分词；原义「遮住……的光」，此处指超过旧纪录）"
+   ],
+   "lemma": ""
+  },
+  "previous": {
+   "phone": "ˈpriːviəs",
+   "senses": [
+    "adj. 先前的，之前的"
+   ],
+   "lemma": ""
+  },
+  "set": {
+   "phone": "set",
+   "senses": [
+    "v. 创下，设定（set 的过去分词；set in March 2025 于 2025 年 3 月创下的）"
+   ],
+   "lemma": ""
+  },
+  "march": {
+   "phone": "mɑːtʃ",
+   "senses": [
+    "n. 三月（注意不是动词「行进」）"
+   ],
+   "lemma": ""
+  },
+  "when": {
+   "phone": "wen",
+   "senses": [
+    "conj. 当时（这里是关系副词，引导定语从句修饰 March 2025）"
+   ],
+   "lemma": ""
+  },
+  "importers": {
+   "phone": "ɪmˈpɔːtəz",
+   "senses": [
+    "n. 进口商（复数）"
+   ],
+   "lemma": ""
+  },
+  "were": {
+   "phone": "wɜː(r)",
+   "senses": [
+    "v. 是（be 的过去式复数；were rushing 正在抢着……）"
+   ],
+   "lemma": ""
+  },
+  "rushing": {
+   "phone": "ˈrʌʃɪŋ",
+   "senses": [
+    "v. 急忙，争抢（rush 的现在分词；were rushing to 争相去做……）"
+   ],
+   "lemma": ""
+  },
+  "bring": {
+   "phone": "brɪŋ",
+   "senses": [
+    "v. 带来，运进"
+   ],
+   "lemma": ""
+  },
+  "into": {
+   "phone": "ˈɪntuː; ˈɪntə",
+   "senses": [
+    "prep. 进入，到……里面"
+   ],
+   "lemma": ""
+  },
+  "ahead": {
+   "phone": "əˈhed",
+   "senses": [
+    "adv. 提前（ahead of 在……之前，早于……）"
+   ],
+   "lemma": ""
+  },
+  "president": {
+   "phone": "ˈprezɪdənt",
+   "senses": [
+    "n. 总统"
+   ],
+   "lemma": ""
+  },
+  "donald": {
+   "phone": "ˈdɒnəld",
+   "senses": [
+    "n. 唐纳德（Donald Trump 唐纳德·特朗普）"
+   ],
+   "lemma": ""
+  },
+  "trump's": {
+   "phone": "trʌmps",
+   "senses": [
+    "n. 特朗普的（Trump 的所有格）"
+   ],
+   "lemma": ""
+  },
+  "imposition": {
+   "phone": "ˌɪmpəˈzɪʃn",
+   "senses": [
+    "n. 征收，强加（imposition of tariffs 征收关税）"
+   ],
+   "lemma": ""
+  },
+  "steep": {
+   "phone": "stiːp",
+   "senses": [
+    "adj. 大幅的，高额的（steep tariffs 高额关税；原义「陡峭的」）"
+   ],
+   "lemma": ""
+  },
+  "tariffs": {
+   "phone": "ˈtærɪfs",
+   "senses": [
+    "n. 关税（复数）"
+   ],
+   "lemma": ""
+  },
+  "wider": {
+   "phone": "ˈwaɪdə(r)",
+   "senses": [
+    "adj. 更大的，更宽的（wide 的比较级）"
+   ],
+   "lemma": ""
+  },
+  "this": {
+   "phone": "ðɪs",
+   "senses": [
+    "det. 这个（this time 这一次）"
+   ],
+   "lemma": ""
+  },
+  "time": {
+   "phone": "taɪm",
+   "senses": [
+    "n. 次，回（this time 这一次）"
+   ],
+   "lemma": ""
+  },
+  "however": {
+   "phone": "haʊˈevə(r)",
+   "senses": [
+    "adv. 然而，不过（插在句中作插入语，表转折）"
+   ],
+   "lemma": ""
+  },
+  "was": {
+   "phone": "wɒz; wəz",
+   "senses": [
+    "v. 是（be 的过去式）"
+   ],
+   "lemma": ""
+  },
+  "not": {
+   "phone": "nɒt",
+   "senses": [
+    "adv. 不，并非"
+   ],
+   "lemma": ""
+  },
+  "about": {
+   "phone": "əˈbaʊt",
+   "senses": [
+    "prep. 关于；为了（be about sth 指原因在于某事）"
+   ],
+   "lemma": ""
+  },
+  "front-running": {
+   "phone": "ˈfrʌnt ˈrʌnɪŋ",
+   "senses": [
+    "n./adj. 抢跑，提前囤货（原为金融术语「抢先交易」，此处指抢在关税生效前提前进口囤货）"
+   ],
+   "lemma": ""
+  },
+  "but": {
+   "phone": "bʌt; bət",
+   "senses": [
+    "conj. 而是（not… but… 不是……而是……；此处连接两个并列谓语）"
+   ],
+   "lemma": ""
+  },
+  "arose": {
+   "phone": "əˈrəʊz",
+   "senses": [
+    "v. 产生，起源于（arise 的过去式；arose from 由……引起）"
+   ],
+   "lemma": ""
+  },
+  "from": {
+   "phone": "frɒm; frəm",
+   "senses": [
+    "prep. 从，来自（arose from 源于）"
+   ],
+   "lemma": ""
+  },
+  "increase": {
+   "phone": "ˈɪŋkriːs",
+   "senses": [
+    "n. 增长，增加（a 5.2% increase 5.2% 的增长）"
+   ],
+   "lemma": ""
+  },
+  "capital": {
+   "phone": "ˈkæpɪtl",
+   "senses": [
+    "n. 资本（capital goods 资本货物，指用于生产的机器、设备等）"
+   ],
+   "lemma": ""
+  },
+  "which": {
+   "phone": "wɪtʃ",
+   "senses": [
+    "pron. 这（引导非限制性定语从句，指前面「资本货物进口增长」这件事）"
+   ],
+   "lemma": ""
+  },
+  "helped": {
+   "phone": "helpt",
+   "senses": [
+    "v. 帮助，促成（help 的过去式；helped power 帮助推动）"
+   ],
+   "lemma": ""
+  },
+  "power": {
+   "phone": "ˈpaʊə(r)",
+   "senses": [
+    "v. 推动，驱动（此处作动词：为……提供动力、把……推高）"
+   ],
+   "lemma": ""
+  },
+  "overall": {
+   "phone": "ˌəʊvərˈɔːl",
+   "senses": [
+    "adj. 总体的，全部的"
+   ],
+   "lemma": ""
+  }
+ },
+ "sentences": [
+  {
+   "en": "The US trade deficit in goods surged to a record in November as frenetic artificial intelligence investment again drove up imports of the high-tech materials and equipment being used in the buildout, government data published Monday showed.",
+   "zh": "美国 11 月货物贸易逆差猛增至创纪录水平，原因是狂热的 AI（人工智能）投资再次推高了那批用于建设的尖端材料与设备的进口——这是周一公布的政府数据所显示的。",
+   "grammar": "<b>主干</b>：The US trade deficit（主语）+ surged（谓语，不及物动词）+ to a record（程度状语，升至历史最高纪录）。in goods 是介词短语作<b>后置定语</b>修饰 deficit（货物贸易逆差），in November 是时间状语。<br><b>状语从句</b>：as 引导时间/原因状语从句，意为「随着、由于」。从句拆成：从主 frenetic artificial intelligence investment、状语 again、从谓 drove up、从宾 imports；drove up 是「动词+副词」<b>短语动词</b>，宾语 imports 放在 up 之后。of the high-tech materials and equipment 是介词短语作后置定语修饰 imports，其中 and 并列两个名词；being used in the buildout 是现在分词短语的被动式，作后置定语修饰 equipment（正在被用于建设的设备），buildout 指 AI 基础设施的大规模建设。<br><b>插入分句</b>：句末 government data published Monday showed 是插入的引述分句，published Monday 是过去分词短语后置修饰 data。<br><b>时态</b>：surged、drove、showed 均为一般过去时，报道已公布的 11 月数据。",
+   "parse": [
+    {
+     "t": "The US trade deficit ",
+     "r": "s",
+     "g": 0,
+     "lbl": "主语"
+    },
+    {
+     "t": "in goods ",
+     "r": "m",
+     "g": 1,
+     "lbl": "后置定语（介词短语，修饰 deficit）"
+    },
+    {
+     "t": "surged ",
+     "r": "v",
+     "g": 2,
+     "lbl": "谓语"
+    },
+    {
+     "t": "to ",
+     "r": "m",
+     "g": 3,
+     "lbl": "程度状语（升至……）"
+    },
+    {
+     "t": "a record ",
+     "r": "m",
+     "g": 3
+    },
+    {
+     "t": "in November ",
+     "r": "m",
+     "g": 4,
+     "lbl": "时间状语"
+    },
+    {
+     "t": "as ",
+     "r": "c",
+     "g": 5,
+     "lbl": "原因/时间状语从句引导词（随着）"
+    },
+    {
+     "t": "frenetic artificial intelligence investment ",
+     "r": "cs",
+     "g": 6,
+     "lbl": "从主"
+    },
+    {
+     "t": "again ",
+     "r": "m",
+     "g": 7,
+     "lbl": "频率状语（从句内）"
+    },
+    {
+     "t": "drove up ",
+     "r": "cv",
+     "g": 8,
+     "lbl": "从谓（短语动词）"
+    },
+    {
+     "t": "imports ",
+     "r": "co",
+     "g": 9,
+     "lbl": "从宾"
+    },
+    {
+     "t": "of ",
+     "r": "m",
+     "g": 10,
+     "lbl": "后置定语（介词短语，修饰 imports）"
+    },
+    {
+     "t": "the high-tech materials ",
+     "r": "m",
+     "g": 10
+    },
+    {
+     "t": "and ",
+     "r": "cc",
+     "g": 11,
+     "lbl": "并列连词"
+    },
+    {
+     "t": "equipment ",
+     "r": "m",
+     "g": 12,
+     "lbl": "并列项（与 materials 并列）"
+    },
+    {
+     "t": "being used ",
+     "r": "m",
+     "g": 13,
+     "lbl": "后置定语（现在分词被动式，修饰 equipment）"
+    },
+    {
+     "t": "in the buildout, ",
+     "r": "m",
+     "g": 13
+    },
+    {
+     "t": "government data ",
+     "r": "s",
+     "g": 14,
+     "lbl": "主语（插入分句）"
+    },
+    {
+     "t": "published Monday ",
+     "r": "m",
+     "g": 15,
+     "lbl": "后置定语（过去分词，修饰 data）"
+    },
+    {
+     "t": "showed.",
+     "r": "v",
+     "g": 16,
+     "lbl": "谓语（插入分句）"
+    }
+   ]
+  },
+  {
+   "en": "The Census Bureau said the goods trade gap widened last month by 8.7% to $162.7 billion, eclipsing the previous record deficit of $161.5 billion set in March 2025 when importers were rushing to bring goods into the US ahead of President Donald Trump's imposition of steep tariffs.",
+   "zh": "美国人口普查局表示，上月货物贸易逆差扩大了 8.7%，达到 1627 亿美元，超过了此前在 2025 年 3 月创下的 1615 亿美元纪录——当时进口商正抢在唐纳德·特朗普总统征收高额关税之前把货物运进美国。",
+   "grammar": "<b>主干</b>：The Census Bureau（主语）+ said（谓语）+ 后面整个是宾语从句，省略了引导词 that。从句主干：the goods trade gap（从主）+ widened（从谓，不及物）+ by 8.7%（程度状语，扩大幅度）+ to $162.7 billion（结果状语，扩大后的规模）；last month 是从句里的时间状语。<br><b>非谓语</b>：eclipsing the previous record deficit of $161.5 billion 是现在分词短语作结果/伴随状语；eclipse 原义「遮蔽（天体）的光」，此处转义为「超过、盖过（旧纪录）」。of $161.5 billion 修饰 deficit；set in March 2025 是过去分词短语作后置定语修饰 deficit（于 2025 年 3 月创下的）。<br><b>定语从句</b>：when importers were rushing to bring goods into the US ahead of President Donald Trump's imposition of steep tariffs 修饰时间 March 2025，when 是关系副词在从句中作时间状语。从句内部：从主 importers + 从谓 were rushing（过去进行时，表示当时正在抢着做的事）+ 目的状语 to bring goods into the US（不定式短语）；ahead of 意为「在……之前」，后接名词短语 imposition of steep tariffs（征收高额关税）。<br><b>数字读法</b>：by 8.7% 说扩大幅度，to $162.7 billion 说扩大之后的总规模。",
+   "parse": [
+    {
+     "t": "The Census Bureau ",
+     "r": "s",
+     "g": 0,
+     "lbl": "主语"
+    },
+    {
+     "t": "said ",
+     "r": "v",
+     "g": 1,
+     "lbl": "谓语"
+    },
+    {
+     "t": "the goods trade gap ",
+     "r": "cs",
+     "g": 2,
+     "lbl": "从主（省略 that 的宾语从句）"
+    },
+    {
+     "t": "widened ",
+     "r": "cv",
+     "g": 3,
+     "lbl": "从谓"
+    },
+    {
+     "t": "last month ",
+     "r": "m",
+     "g": 4,
+     "lbl": "时间状语"
+    },
+    {
+     "t": "by ",
+     "r": "m",
+     "g": 5,
+     "lbl": "程度状语（扩大了……）"
+    },
+    {
+     "t": "8.7% ",
+     "r": "m",
+     "g": 5
+    },
+    {
+     "t": "to ",
+     "r": "m",
+     "g": 6,
+     "lbl": "程度状语（增至……）"
+    },
+    {
+     "t": "$162.7 billion, ",
+     "r": "m",
+     "g": 6
+    },
+    {
+     "t": "eclipsing ",
+     "r": "m",
+     "g": 7,
+     "lbl": "结果/伴随状语（现在分词）"
+    },
+    {
+     "t": "the previous record deficit ",
+     "r": "m",
+     "g": 7
+    },
+    {
+     "t": "of ",
+     "r": "m",
+     "g": 8,
+     "lbl": "后置定语（修饰 deficit）"
+    },
+    {
+     "t": "$161.5 billion ",
+     "r": "m",
+     "g": 8
+    },
+    {
+     "t": "set ",
+     "r": "m",
+     "g": 9,
+     "lbl": "后置定语（过去分词，修饰 deficit）"
+    },
+    {
+     "t": "in March 2025 ",
+     "r": "m",
+     "g": 10,
+     "lbl": "时间状语"
+    },
+    {
+     "t": "when ",
+     "r": "c",
+     "g": 11,
+     "lbl": "定语从句引导词（修饰时间 March 2025）"
+    },
+    {
+     "t": "importers ",
+     "r": "cs",
+     "g": 12,
+     "lbl": "从主"
+    },
+    {
+     "t": "were rushing ",
+     "r": "cv",
+     "g": 13,
+     "lbl": "从谓（过去进行时）"
+    },
+    {
+     "t": "to bring ",
+     "r": "m",
+     "g": 14,
+     "lbl": "目的状语（不定式）"
+    },
+    {
+     "t": "goods ",
+     "r": "m",
+     "g": 14
+    },
+    {
+     "t": "into the US ",
+     "r": "m",
+     "g": 14
+    },
+    {
+     "t": "ahead of ",
+     "r": "m",
+     "g": 15,
+     "lbl": "时间状语（在……之前）"
+    },
+    {
+     "t": "President Donald Trump's imposition ",
+     "r": "m",
+     "g": 15
+    },
+    {
+     "t": "of ",
+     "r": "m",
+     "g": 15
+    },
+    {
+     "t": "steep tariffs.",
+     "r": "m",
+     "g": 15
+    }
+   ]
+  },
+  {
+   "en": "The wider gap this time, however, was not about front-running tariffs but arose from a 5.2% increase in capital goods imports, which helped power overall goods imports to a record $373.6 billion.",
+   "zh": "不过，这一次更大的逆差并不是因为抢在关税前囤货，而是源于资本货物进口增长 5.2%，这推动货物进口总额达到创纪录的 3736 亿美元。",
+   "grammar": "<b>主干</b>：The wider gap（主语）+ was（系动词）+ not about front-running tariffs（表语，介词短语，被 not 否定）。but 后接第二个并列谓语 arose（一般过去时，不及物），构成 not… but…「不是……而是……」的对照结构，两个谓语共用主语 The wider gap。<br><b>状语</b>：this time 时间状语，however 是插入语表转折；from a 5.2% increase in capital goods imports 是介词短语作状语说明 arose 的原因，其中 in capital goods imports 修饰 increase（资本货物进口增长 5.2%）。<br><b>定语从句</b>：which 引导非限制性定语从句，指前面「资本货物进口增长」整件事。从句里 helped power 是「helped + 省略 to 的不定式 power」，power 此处作动词「推动」；overall goods imports 是从宾；to a record $373.6 billion 作结果状语，表示推高到创纪录的水平。<br><b>语气</b>：was not… but arose… 把「这次不是抢关税」和「这次是 AI 投资拉动」对比清楚，是读懂本句的关键。",
+   "parse": [
+    {
+     "t": "The wider gap ",
+     "r": "s",
+     "g": 0,
+     "lbl": "主语"
+    },
+    {
+     "t": "this time, ",
+     "r": "m",
+     "g": 1,
+     "lbl": "时间状语"
+    },
+    {
+     "t": "however, ",
+     "r": "m",
+     "g": 2,
+     "lbl": "插入语（转折副词）"
+    },
+    {
+     "t": "was not ",
+     "r": "v",
+     "g": 3,
+     "lbl": "谓语（系动词，否定式）"
+    },
+    {
+     "t": "about ",
+     "r": "p",
+     "g": 4,
+     "lbl": "表语（介词短语）"
+    },
+    {
+     "t": "front-running tariffs ",
+     "r": "p",
+     "g": 4
+    },
+    {
+     "t": "but ",
+     "r": "cc",
+     "g": 5,
+     "lbl": "并列连词（表转折）"
+    },
+    {
+     "t": "arose ",
+     "r": "v",
+     "g": 6,
+     "lbl": "谓语（并列，共用主语）"
+    },
+    {
+     "t": "from ",
+     "r": "m",
+     "g": 7,
+     "lbl": "原因状语（介词短语）"
+    },
+    {
+     "t": "a 5.2% increase ",
+     "r": "m",
+     "g": 7
+    },
+    {
+     "t": "in capital goods imports, ",
+     "r": "m",
+     "g": 8,
+     "lbl": "后置定语（修饰 increase）"
+    },
+    {
+     "t": "which ",
+     "r": "c",
+     "g": 9,
+     "lbl": "定语从句引导词（指前面进口增长一事）"
+    },
+    {
+     "t": "helped power ",
+     "r": "cv",
+     "g": 10,
+     "lbl": "从谓（helped + 省略 to 的不定式）"
+    },
+    {
+     "t": "overall goods imports ",
+     "r": "co",
+     "g": 11,
+     "lbl": "从宾"
+    },
+    {
+     "t": "to ",
+     "r": "m",
+     "g": 12,
+     "lbl": "结果状语（升至……）"
+    },
+    {
+     "t": "a record ",
+     "r": "m",
+     "g": 12
+    },
+    {
+     "t": "$373.6 billion.",
+     "r": "m",
+     "g": 12
+    }
+   ]
+  }
+ ]
+}

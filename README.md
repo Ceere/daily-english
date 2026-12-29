@@ -132,13 +132,18 @@ python scripts/build_all.py
 
 <!-- WORDS:BEGIN -->
 
-共 **142** 个词，按课程日期倒序。这一节由 `scripts/export_words.py` 自动生成，不需要手动维护。
+共 **147** 个词，按课程日期倒序。这一节由 `scripts/export_words.py` 自动生成，不需要手动维护。
 
 
-**2026-12-27**（6 词）
+**2026-12-27**（11 词）
 
 | 词 | 音标 | 释义 |
 |---|---|---|
+| decade | /ˈdekeɪd/ | 十年（a decade ago 十年前） |
+| exclusivity | /ˌekskluːˈsɪvəti/ | 独有性、专属感（指只有少数人才能拥有、象征尊贵的属性） |
+| rarity | /ˈreərəti/ | 稀有、罕见（由 rare 派生） |
+| gemstone | /ˈdʒemstəʊn/ | 宝石（经切割打磨、可用作首饰的矿物晶体） |
+| erode | /ɪˈrəʊd/ | 侵蚀、削弱、逐渐破坏（erode the value 侵蚀价值） |
 | scarcity | /ˈskeəsəti/ | 稀缺、稀少（指钻石长期靠「稀少」来支撑高价） |
 | undermining | /ˌʌndəˈmaɪnɪŋ/ | 削弱、动摇（undermine 的现在分词 |
 | quantities | /ˈkwɒntətiz/ | 数量、大量 |
