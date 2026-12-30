@@ -1,0 +1,878 @@
+{
+ "title": "美元兑欧元升至 22 个月新高：美联储会议纪要公布前，市场预计还将继续加息",
+ "date": "2026-12-30",
+ "topic": "经济 Economy",
+ "source": "Reuters · 2026-12-29",
+ "keywords": [
+  "reached",
+  "against",
+  "minutes",
+  "elevated",
+  "battles",
+  "lifted",
+  "projections",
+  "officials"
+ ],
+ "phrases": [
+  {
+   "t": "ahead of",
+   "phone": "əˈhed ɒv",
+   "senses": [
+    "在……之前（时间上早于某事；此处指在美联储会议纪要公布之前）"
+   ],
+   "audio": {
+    "us": "audio/2026-12-30/ae15c1adf708.mp3",
+    "uk": "audio/2026-12-30/54ac3c777f8f.mp3"
+   }
+  },
+  {
+   "t": "the Federal Reserve",
+   "phone": "ðə ˈfedərəl rɪˈzɜːv",
+   "senses": [
+    "美联储，美国联邦储备系统（美国的中央银行，简称 the Fed）"
+   ],
+   "audio": {
+    "us": "audio/2026-12-30/10602f374338.mp3",
+    "uk": "audio/2026-12-30/94b8fc24b22f.mp3"
+   }
+  },
+  {
+   "t": "central bank",
+   "phone": "ˈsentrəl bæŋk",
+   "senses": [
+    "中央银行（此处指美联储；负责制定利率等货币政策）"
+   ],
+   "audio": {
+    "us": "audio/2026-12-30/64bbb5551995.mp3",
+    "uk": "audio/2026-12-30/7315a133bc57.mp3"
+   }
+  },
+  {
+   "t": "raise rates",
+   "phone": "reɪz reɪts",
+   "senses": [
+    "加息，提高利率（rates 常用复数指利率水平）"
+   ],
+   "audio": {
+    "us": "audio/2026-12-30/fd9031ed1b82.mp3",
+    "uk": "audio/2026-12-30/cd4fe07d8688.mp3"
+   }
+  },
+  {
+   "t": "at least",
+   "phone": "æt liːst",
+   "senses": [
+    "至少，不少于（表示数量或程度的下限）"
+   ],
+   "audio": {
+    "us": "audio/2026-12-30/445426c558c2.mp3",
+    "uk": "audio/2026-12-30/e6914e94af42.mp3"
+   }
+  }
+ ],
+ "glosses": {
+  "the": {
+   "phone": "ðə; ði",
+   "senses": [
+    "art. 这，那（定冠词，特指双方已知的人或事物）"
+   ],
+   "lemma": ""
+  },
+  "us": {
+   "phone": "ˌjuː ˈes",
+   "senses": [
+    "abbr. 美国（United States 的缩写；the US dollar 美元，注意不是代词「我们」）"
+   ],
+   "lemma": ""
+  },
+  "dollar": {
+   "phone": "ˈdɒlə(r)",
+   "senses": [
+    "n. 美元（the US dollar 美元）"
+   ],
+   "lemma": ""
+  },
+  "reached": {
+   "phone": "riːtʃt",
+   "senses": [
+    "v. 达到，升至（reach 的过去式；reached a 22-month high 升至 22 个月新高）"
+   ],
+   "lemma": ""
+  },
+  "a": {
+   "phone": "ə; eɪ",
+   "senses": [
+    "art. 一（个）"
+   ],
+   "lemma": ""
+  },
+  "month": {
+   "phone": "mʌnθ",
+   "senses": [
+    "n. 月（22-month high 22 个月来的最高水平；复合词中 month 用单数）"
+   ],
+   "lemma": ""
+  },
+  "high": {
+   "phone": "haɪ",
+   "senses": [
+    "n. 高点，新高（a 22-month high 22 个月新高；此处作名词）"
+   ],
+   "lemma": ""
+  },
+  "against": {
+   "phone": "əˈɡenst",
+   "senses": [
+    "prep. 兑，相对（against the euro 兑欧元，表示汇率比较的对象）"
+   ],
+   "lemma": ""
+  },
+  "euro": {
+   "phone": "ˈjʊərəʊ",
+   "senses": [
+    "n. 欧元（欧盟统一货币）"
+   ],
+   "lemma": ""
+  },
+  "on": {
+   "phone": "ɒn",
+   "senses": [
+    "prep. 在（某一天；on Tuesday 在周二）"
+   ],
+   "lemma": ""
+  },
+  "tuesday": {
+   "phone": "ˈtjuːzdeɪ",
+   "senses": [
+    "n. 星期二"
+   ],
+   "lemma": ""
+  },
+  "ahead": {
+   "phone": "əˈhed",
+   "senses": [
+    "adv. 提前，在前（ahead of 在……之前，早于……）"
+   ],
+   "lemma": ""
+  },
+  "of": {
+   "phone": "ɒv; əv",
+   "senses": [
+    "prep. ……的；在……之前（ahead of 在……之前）"
+   ],
+   "lemma": ""
+  },
+  "wednesday's": {
+   "phone": "ˈwenzdeɪz",
+   "senses": [
+    "n. 星期三的（Wednesday 的所有格；表示周三将发布的纪要）"
+   ],
+   "lemma": ""
+  },
+  "release": {
+   "phone": "rɪˈliːs",
+   "senses": [
+    "n. 发布，公布（the release of minutes 会议纪要的发布）"
+   ],
+   "lemma": ""
+  },
+  "minutes": {
+   "phone": "ˈmɪnɪts",
+   "senses": [
+    "n. 会议纪要（复数名词；注意不是「分钟」）"
+   ],
+   "lemma": ""
+  },
+  "from": {
+   "phone": "frɒm; frəm",
+   "senses": [
+    "prep. 来自，出自（此处指来自美联储最新一次会议）"
+   ],
+   "lemma": ""
+  },
+  "federal": {
+   "phone": "ˈfedərəl",
+   "senses": [
+    "adj. 联邦的（the Federal Reserve 美联储，美国中央银行）"
+   ],
+   "lemma": ""
+  },
+  "reserve's": {
+   "phone": "rɪˈzɜːvz",
+   "senses": [
+    "n. 储备的（the Federal Reserve's 美联储的，所有格；Reserve 大写时指美国联邦储备系统）"
+   ],
+   "lemma": ""
+  },
+  "latest": {
+   "phone": "ˈleɪtɪst",
+   "senses": [
+    "adj. 最近的，最新的（latest meeting 最近一次会议）"
+   ],
+   "lemma": ""
+  },
+  "meeting": {
+   "phone": "ˈmiːtɪŋ",
+   "senses": [
+    "n. 会议（此处指美联储的货币政策会议）"
+   ],
+   "lemma": ""
+  },
+  "which": {
+   "phone": "wɪtʃ",
+   "senses": [
+    "pron. 这（关系代词，引导非限制性定语从句修饰 meeting，在从句中作主语）"
+   ],
+   "lemma": ""
+  },
+  "may": {
+   "phone": "meɪ",
+   "senses": [
+    "modal v. 可能（情态动词，表示可能性）"
+   ],
+   "lemma": ""
+  },
+  "offer": {
+   "phone": "ˈɒfə(r)",
+   "senses": [
+    "v. 提供，带来（offer clues 提供线索）"
+   ],
+   "lemma": ""
+  },
+  "fresh": {
+   "phone": "freʃ",
+   "senses": [
+    "adj. 新的，新鲜的（fresh clues 新的线索）"
+   ],
+   "lemma": ""
+  },
+  "clues": {
+   "phone": "kluːz",
+   "senses": [
+    "n. 线索，提示（复数）"
+   ],
+   "lemma": ""
+  },
+  "to": {
+   "phone": "tuː; tə",
+   "senses": [
+    "prep. 关于；对于（clues to sth 关于某事的线索）"
+   ],
+   "lemma": ""
+  },
+  "central": {
+   "phone": "ˈsentrəl",
+   "senses": [
+    "adj. 中央的（central bank 中央银行）"
+   ],
+   "lemma": ""
+  },
+  "bank's": {
+   "phone": "bæŋks",
+   "senses": [
+    "n. 银行的（bank 的所有格；the central bank's thinking 央行的思路）"
+   ],
+   "lemma": ""
+  },
+  "thinking": {
+   "phone": "ˈθɪŋkɪŋ",
+   "senses": [
+    "n. 想法，思路（the central bank's thinking 央行的政策思路）"
+   ],
+   "lemma": ""
+  },
+  "fed": {
+   "phone": "fed",
+   "senses": [
+    "n. 美联储（the Federal Reserve 的简称）"
+   ],
+   "lemma": ""
+  },
+  "is": {
+   "phone": "ɪz",
+   "senses": [
+    "v. 是（be 的第三人称单数现在时）"
+   ],
+   "lemma": ""
+  },
+  "expected": {
+   "phone": "ɪkˈspektɪd",
+   "senses": [
+    "v. 预计，预期（expect 的过去分词；be expected to 预计会……）"
+   ],
+   "lemma": ""
+  },
+  "continue": {
+   "phone": "kənˈtɪnjuː",
+   "senses": [
+    "v. 继续（continue to do sth 继续做某事）"
+   ],
+   "lemma": ""
+  },
+  "raise": {
+   "phone": "reɪz",
+   "senses": [
+    "v. 提高，上调（raise rates 加息）"
+   ],
+   "lemma": ""
+  },
+  "rates": {
+   "phone": "reɪts",
+   "senses": [
+    "n. 利率（复数；interest rates 利率，raise rates 加息）"
+   ],
+   "lemma": ""
+  },
+  "as": {
+   "phone": "æz; əz",
+   "senses": [
+    "conj. 随着；因为（引导时间/原因状语从句）"
+   ],
+   "lemma": ""
+  },
+  "it": {
+   "phone": "ɪt",
+   "senses": [
+    "pron. 它（此处指美联储）"
+   ],
+   "lemma": ""
+  },
+  "battles": {
+   "phone": "ˈbætlz",
+   "senses": [
+    "v. 对抗，奋力应对（battle 的第三人称单数；battle inflation 抗通胀）"
+   ],
+   "lemma": ""
+  },
+  "elevated": {
+   "phone": "ˈelɪveɪtɪd",
+   "senses": [
+    "adj. 高企的，偏高的（elevated inflation 居高不下的通胀）"
+   ],
+   "lemma": ""
+  },
+  "inflation": {
+   "phone": "ɪnˈfleɪʃn",
+   "senses": [
+    "n. 通货膨胀，通胀"
+   ],
+   "lemma": ""
+  },
+  "provided": {
+   "phone": "prəˈvaɪdɪd",
+   "senses": [
+    "conj. 只要，假如（引导条件状语从句；注意此处不是动词 provide 的过去式）"
+   ],
+   "lemma": ""
+  },
+  "growth": {
+   "phone": "ɡrəʊθ",
+   "senses": [
+    "n. 增长（economic growth 经济增长）"
+   ],
+   "lemma": ""
+  },
+  "and": {
+   "phone": "ænd; ənd",
+   "senses": [
+    "conj. 和，并且（并列连词，连接两个并列成分）"
+   ],
+   "lemma": ""
+  },
+  "job": {
+   "phone": "dʒɒb",
+   "senses": [
+    "n. 工作，就业（the job market 就业市场）"
+   ],
+   "lemma": ""
+  },
+  "market": {
+   "phone": "ˈmɑːkɪt",
+   "senses": [
+    "n. 市场（job market 就业市场）"
+   ],
+   "lemma": ""
+  },
+  "remain": {
+   "phone": "rɪˈmeɪn",
+   "senses": [
+    "v. 保持，仍然是（系动词，后接形容词作表语）"
+   ],
+   "lemma": ""
+  },
+  "solid": {
+   "phone": "ˈsɒlɪd",
+   "senses": [
+    "adj. 稳健的，强劲的（指经济增长和就业保持稳固）"
+   ],
+   "lemma": ""
+  },
+  "lifted": {
+   "phone": "ˈlɪftɪd",
+   "senses": [
+    "v. 提高，上调（lift 的过去式；lift rates 加息）"
+   ],
+   "lemma": ""
+  },
+  "by": {
+   "phone": "baɪ",
+   "senses": [
+    "prep. 以……（表示幅度、差额；by a quarter of a percentage point 上调 0.25 个百分点）"
+   ],
+   "lemma": ""
+  },
+  "quarter": {
+   "phone": "ˈkwɔːtə(r)",
+   "senses": [
+    "n. 四分之一（a quarter of a percentage point 0.25 个百分点）"
+   ],
+   "lemma": ""
+  },
+  "percentage": {
+   "phone": "pəˈsentɪdʒ",
+   "senses": [
+    "n. 百分比（percentage point 百分点，是衡量利率等比率变化的单位）"
+   ],
+   "lemma": ""
+  },
+  "point": {
+   "phone": "pɔɪnt",
+   "senses": [
+    "n. 点（percentage point 百分点；half point 半个百分点，即 0.5 个百分点）"
+   ],
+   "lemma": ""
+  },
+  "earlier": {
+   "phone": "ˈɜːliə(r)",
+   "senses": [
+    "adv. 早些时候（earlier this month 本月早些时候）"
+   ],
+   "lemma": ""
+  },
+  "this": {
+   "phone": "ðɪs",
+   "senses": [
+    "det. 这个（this month 本月）"
+   ],
+   "lemma": ""
+  },
+  "new": {
+   "phone": "njuː",
+   "senses": [
+    "adj. 新的（new projections 新的预测）"
+   ],
+   "lemma": ""
+  },
+  "projections": {
+   "phone": "prəˈdʒekʃnz",
+   "senses": [
+    "n. 预测，预测数据（复数；此处指美联储官员的利率预测）"
+   ],
+   "lemma": ""
+  },
+  "show": {
+   "phone": "ʃəʊ",
+   "senses": [
+    "v. 显示，表明"
+   ],
+   "lemma": ""
+  },
+  "at": {
+   "phone": "æt; ət",
+   "senses": [
+    "prep. 在；达到（at least 至少）"
+   ],
+   "lemma": ""
+  },
+  "least": {
+   "phone": "liːst",
+   "senses": [
+    "adv. 最少（at least 至少，不少于）"
+   ],
+   "lemma": ""
+  },
+  "another": {
+   "phone": "əˈnʌðə(r)",
+   "senses": [
+    "det. 又一，再一（another half point 再加半个百分点）"
+   ],
+   "lemma": ""
+  },
+  "half": {
+   "phone": "hɑːf",
+   "senses": [
+    "adj./n. 一半的；一半（half point 半个百分点）"
+   ],
+   "lemma": ""
+  },
+  "increases": {
+   "phone": "ˈɪŋkriːsɪz",
+   "senses": [
+    "n. 增长，上调（increase 的复数；increases in 2027 2027 年的加息幅度）"
+   ],
+   "lemma": ""
+  },
+  "in": {
+   "phone": "ɪn",
+   "senses": [
+    "prep. 在……期间；在……方面（in 2027 在 2027 年）"
+   ],
+   "lemma": ""
+  },
+  "with": {
+   "phone": "wɪð; wɪθ",
+   "senses": [
+    "prep. 随着；带有（此处与名词、现在分词构成 with 复合结构，表伴随）"
+   ],
+   "lemma": ""
+  },
+  "officials": {
+   "phone": "əˈfɪʃlz",
+   "senses": [
+    "n. 官员（复数；此处指美联储官员）"
+   ],
+   "lemma": ""
+  },
+  "penciling": {
+   "phone": "ˈpenslɪŋ",
+   "senses": [
+    "v. 初步记下，预计（pencil 的现在分词；pencil in 原义「用铅笔写上」，引申为「初步预计、暂定」）"
+   ],
+   "lemma": ""
+  },
+  "third": {
+   "phone": "θɜːd",
+   "senses": [
+    "num. 第三（a third quarter-point move 第三次 0.25 个百分点的调整）"
+   ],
+   "lemma": ""
+  },
+  "quarter-point": {
+   "phone": "ˈkwɔːtə pɔɪnt",
+   "senses": [
+    "n. 25 个基点，四分之一个百分点（quarter-point move 0.25 个百分点的一次调整）"
+   ],
+   "lemma": ""
+  },
+  "move": {
+   "phone": "muːv",
+   "senses": [
+    "n. 举措，行动（此处指一次利率调整）"
+   ],
+   "lemma": ""
+  }
+ },
+ "sentences": [
+  {
+   "en": "The US dollar reached a 22-month high against the euro on Tuesday, ahead of Wednesday's release of minutes from the Federal Reserve's latest meeting, which may offer fresh clues to the US central bank's thinking.",
+   "zh": "美元兑欧元周二升至 22 个月新高，市场正等待周三公布的美联储最近一次会议纪要——这份纪要可能为了解这家美国央行的政策思路提供新线索。",
+   "grammar": "<b>主干</b>：The US dollar（主语）+ reached（谓语，及物动词）+ a 22-month high（宾语，升至 22 个月新高）。against the euro 是介词短语作比较对象状语（兑欧元）；on Tuesday 是时间状语；ahead of Wednesday's release of minutes from the Federal Reserve's latest meeting 是时间状语，说明「在……之前」，其中 of minutes 修饰 release，from the Federal Reserve's latest meeting 修饰 minutes。<br><b>定语从句</b>：which 引导非限制性定语从句修饰 latest meeting，which 在从句中作主语，may offer 是从句谓语（情态动词 + 动词原形），fresh clues 是从句宾语，to the US central bank's thinking 是介词短语作后置定语修饰 clues（关于央行思路的线索）。<br><b>难点</b>：minutes 此处是「会议纪要」而非「分钟」；ahead of 意为「在……之前」。<br><b>时态</b>：reached 用一般过去时，报道周二已发生的汇率行情。",
+   "parse": [
+    {
+     "t": "The US dollar ",
+     "r": "s",
+     "g": 0,
+     "lbl": "主语"
+    },
+    {
+     "t": "reached ",
+     "r": "v",
+     "g": 1,
+     "lbl": "谓语"
+    },
+    {
+     "t": "a 22-month high ",
+     "r": "o",
+     "g": 2,
+     "lbl": "宾语（升至 22 个月新高）"
+    },
+    {
+     "t": "against the euro ",
+     "r": "m",
+     "g": 3,
+     "lbl": "比较对象状语（兑欧元）"
+    },
+    {
+     "t": "on Tuesday, ",
+     "r": "m",
+     "g": 4,
+     "lbl": "时间状语"
+    },
+    {
+     "t": "ahead of ",
+     "r": "m",
+     "g": 5,
+     "lbl": "时间状语（在……之前）"
+    },
+    {
+     "t": "Wednesday's release ",
+     "r": "m",
+     "g": 5
+    },
+    {
+     "t": "of minutes ",
+     "r": "m",
+     "g": 6,
+     "lbl": "后置定语（修饰 release）"
+    },
+    {
+     "t": "from ",
+     "r": "m",
+     "g": 7,
+     "lbl": "后置定语（修饰 minutes）"
+    },
+    {
+     "t": "the Federal Reserve's latest meeting, ",
+     "r": "m",
+     "g": 7
+    },
+    {
+     "t": "which ",
+     "r": "c",
+     "g": 8,
+     "lbl": "定语从句引导词（修饰 meeting，在从句中作主语）"
+    },
+    {
+     "t": "may offer ",
+     "r": "cv",
+     "g": 9,
+     "lbl": "从谓"
+    },
+    {
+     "t": "fresh clues ",
+     "r": "co",
+     "g": 10,
+     "lbl": "从宾"
+    },
+    {
+     "t": "to ",
+     "r": "m",
+     "g": 11,
+     "lbl": "后置定语（修饰 clues）"
+    },
+    {
+     "t": "the US central bank's thinking.",
+     "r": "m",
+     "g": 11
+    }
+   ],
+   "audio": {
+    "us": "audio/2026-12-30/2e3b230cf0fb.mp3"
+   }
+  },
+  {
+   "en": "The Fed is expected to continue to raise rates as it battles elevated inflation, provided growth and the job market remain solid.",
+   "zh": "美联储预计将继续加息以对抗高企的通胀，前提是经济增长和就业市场保持稳健。",
+   "grammar": "<b>主干</b>：The Fed（主语）+ is expected（谓语，被动语态）+ to continue to raise rates（主语补足语，不定式短语说明对美联储的预期）。不定式里 continue 后接另一个不定式 to raise，raise 带宾语 rates。<br><b>状语从句 1</b>：as 引导时间/原因状语从句（随着、因为），从句主干：it（从主，指美联储）+ battles（从谓，意为「对抗」）+ elevated inflation（从宾，高企的通胀）。<br><b>状语从句 2</b>：provided 引导条件状语从句，意为「只要」，相当于 provided that。从句是主系表结构：growth 与 the job market 是两个并列主语（and 并列连词），remain 是系动词，solid 是形容词作表语。<br><b>难点</b>：provided 此处是连词「只要」，不是动词 provide 的过去式；rates 用复数指利率。",
+   "parse": [
+    {
+     "t": "The Fed ",
+     "r": "s",
+     "g": 0,
+     "lbl": "主语"
+    },
+    {
+     "t": "is expected ",
+     "r": "v",
+     "g": 1,
+     "lbl": "谓语（被动语态）"
+    },
+    {
+     "t": "to continue ",
+     "r": "m",
+     "g": 2,
+     "lbl": "主语补足语（不定式）"
+    },
+    {
+     "t": "to raise ",
+     "r": "m",
+     "g": 2
+    },
+    {
+     "t": "rates ",
+     "r": "m",
+     "g": 2
+    },
+    {
+     "t": "as ",
+     "r": "c",
+     "g": 3,
+     "lbl": "时间/原因状语从句引导词（随着）"
+    },
+    {
+     "t": "it ",
+     "r": "cs",
+     "g": 4,
+     "lbl": "从主（指美联储）"
+    },
+    {
+     "t": "battles ",
+     "r": "cv",
+     "g": 5,
+     "lbl": "从谓（对抗）"
+    },
+    {
+     "t": "elevated inflation, ",
+     "r": "co",
+     "g": 6,
+     "lbl": "从宾"
+    },
+    {
+     "t": "provided ",
+     "r": "c",
+     "g": 7,
+     "lbl": "条件状语从句引导词（只要）"
+    },
+    {
+     "t": "growth ",
+     "r": "cs",
+     "g": 8,
+     "lbl": "从主（并列主语之一）"
+    },
+    {
+     "t": "and ",
+     "r": "cc",
+     "g": 9,
+     "lbl": "并列连词"
+    },
+    {
+     "t": "the job market ",
+     "r": "cs",
+     "g": 10,
+     "lbl": "从主（并列主语之二）"
+    },
+    {
+     "t": "remain ",
+     "r": "cv",
+     "g": 11,
+     "lbl": "从谓（系动词）"
+    },
+    {
+     "t": "solid.",
+     "r": "cp",
+     "g": 12,
+     "lbl": "从表（形容词）"
+    }
+   ],
+   "audio": {
+    "us": "audio/2026-12-30/9a7f43152870.mp3"
+   }
+  },
+  {
+   "en": "It lifted rates by a quarter of a percentage point earlier this month, and new projections show at least another half point of increases in 2027, with 8 of 18 officials penciling in a third quarter-point move.",
+   "zh": "本月早些时候，美联储已将利率上调 0.25 个百分点；新的预测显示，2027 年至少还会再加息 0.5 个百分点，18 位官员中有 8 位预计还会有第三次 0.25 个百分点的加息。",
+   "grammar": "<b>并列句</b>：and 连接两个并列分句。第一分句主干：It（主语，指美联储）+ lifted（谓语）+ rates（宾语）；by a quarter of a percentage point 是介词短语作程度状语，说明上调的幅度（0.25 个百分点）；earlier this month 是时间状语。<br><b>第二分句</b>：new projections（主语）+ show（谓语）+ at least another half point（宾语，至少再加 0.5 个百分点）；of increases in 2027 是介词短语作后置定语修饰 point，说明是 2027 年的加息幅度。<br><b>with 复合结构</b>：with + 8 of 18 officials（逻辑主语）+ penciling in（现在分词，逻辑谓语）+ a third quarter-point move（分词宾语），整体作伴随状语，补充说明 18 位官员中有 8 位的预测。pencil in 原义「用铅笔写上」，引申为「初步预计、暂定」。<br><b>数字读法</b>：a quarter of a percentage point = 0.25 个百分点；half point = 0.5 个百分点；a third quarter-point move = 第三次 0.25 个百分点的调整。",
+   "parse": [
+    {
+     "t": "It ",
+     "r": "s",
+     "g": 0,
+     "lbl": "主语（指美联储）"
+    },
+    {
+     "t": "lifted ",
+     "r": "v",
+     "g": 1,
+     "lbl": "谓语"
+    },
+    {
+     "t": "rates ",
+     "r": "o",
+     "g": 2,
+     "lbl": "宾语"
+    },
+    {
+     "t": "by ",
+     "r": "m",
+     "g": 3,
+     "lbl": "程度状语（幅度）"
+    },
+    {
+     "t": "a quarter ",
+     "r": "m",
+     "g": 3
+    },
+    {
+     "t": "of a percentage point ",
+     "r": "m",
+     "g": 3
+    },
+    {
+     "t": "earlier this month, ",
+     "r": "m",
+     "g": 4,
+     "lbl": "时间状语"
+    },
+    {
+     "t": "and ",
+     "r": "cc",
+     "g": 5,
+     "lbl": "并列连词（连接两个分句）"
+    },
+    {
+     "t": "new projections ",
+     "r": "s",
+     "g": 6,
+     "lbl": "主语"
+    },
+    {
+     "t": "show ",
+     "r": "v",
+     "g": 7,
+     "lbl": "谓语"
+    },
+    {
+     "t": "at least ",
+     "r": "m",
+     "g": 8,
+     "lbl": "程度状语（至少）"
+    },
+    {
+     "t": "another half point ",
+     "r": "o",
+     "g": 9,
+     "lbl": "宾语（再加 0.5 个百分点）"
+    },
+    {
+     "t": "of increases ",
+     "r": "m",
+     "g": 10,
+     "lbl": "后置定语（修饰 point）"
+    },
+    {
+     "t": "in 2027, ",
+     "r": "m",
+     "g": 11,
+     "lbl": "时间状语"
+    },
+    {
+     "t": "with ",
+     "r": "m",
+     "g": 12,
+     "lbl": "伴随状语（with 复合结构）"
+    },
+    {
+     "t": "8 of 18 officials ",
+     "r": "m",
+     "g": 13,
+     "lbl": "复合结构名词（逻辑主语）"
+    },
+    {
+     "t": "penciling in ",
+     "r": "m",
+     "g": 14,
+     "lbl": "现在分词（逻辑谓语）"
+    },
+    {
+     "t": "a third quarter-point move.",
+     "r": "m",
+     "g": 15,
+     "lbl": "分词宾语"
+    }
+   ],
+   "audio": {
+    "us": "audio/2026-12-30/75b7cf1384d9.mp3"
+   }
+  }
+ ]
+}
