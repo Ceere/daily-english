@@ -1,0 +1,891 @@
+{
+ "title": "特朗普把加拿大汽车关税上调至 35%：8 月曾威胁加到 50%，贸易谈判至今进展甚微",
+ "date": "2027-01-01",
+ "topic": "经济 Economy",
+ "source": "AP · 2026-12-31",
+ "keywords": [
+  "raised",
+  "tariffs",
+  "imported",
+  "launched",
+  "duties",
+  "threatened",
+  "negotiate",
+  "progress"
+ ],
+ "phrases": [
+  {
+   "t": "raised tariffs on",
+   "phone": "reɪzd ˈtærɪfs ɒn",
+   "senses": [
+    "对……提高关税（raise tariffs on sth 对某类进口商品加征关税；on 引出征税对象）"
+   ],
+   "audio": {
+    "us": "audio/2027-01-01/b29a94c31e1e.mp3",
+    "uk": "audio/2027-01-01/15493ea6447b.mp3"
+   }
+  },
+  {
+   "t": "a trade war",
+   "phone": "ə treɪd wɔː(r)",
+   "senses": [
+    "贸易战（a trade war 一场贸易战；常与 launch / wage 搭配，表示发动贸易战）"
+   ],
+   "audio": {
+    "us": "audio/2027-01-01/0ac797e60cdb.mp3",
+    "uk": "audio/2027-01-01/a5b54dc701f3.mp3"
+   }
+  },
+  {
+   "t": "a fact sheet",
+   "phone": "ə fækt ʃiːt",
+   "senses": [
+    "情况说明书，事实清单（政府或机构发布的简短说明文件，列出关键事实与数据）"
+   ],
+   "audio": {
+    "us": "audio/2027-01-01/491abbcdf8c7.mp3",
+    "uk": "audio/2027-01-01/02c71b539084.mp3"
+   }
+  },
+  {
+   "t": "threatened to raise",
+   "phone": "ˈθretnd tuː reɪz",
+   "senses": [
+    "威胁要提高（threaten to do sth 扬言要做某事；此处曾威胁把关税提高到 50%）"
+   ],
+   "audio": {
+    "us": "audio/2027-01-01/e9c05135c7d0.mp3",
+    "uk": "audio/2027-01-01/80203ecc3ea3.mp3"
+   }
+  },
+  {
+   "t": "hosted by",
+   "phone": "ˈhəʊstɪd baɪ",
+   "senses": [
+    "由……主办（host 的过去分词短语作后置定语：a summit hosted by Trump 由特朗普主办的峰会）"
+   ],
+   "audio": {
+    "us": "audio/2027-01-01/6a03295df303.mp3",
+    "uk": "audio/2027-01-01/5c4e2587387e.mp3"
+   }
+  }
+ ],
+ "glosses": {
+  "president": {
+   "phone": "ˈprezɪdənt",
+   "senses": [
+    "n. 总统（President Donald Trump 美国总统唐纳德·特朗普）"
+   ],
+   "lemma": ""
+  },
+  "donald": {
+   "phone": "ˈdɒnld",
+   "senses": [
+    "n. 唐纳德（男子名；Donald Trump 唐纳德·特朗普）"
+   ],
+   "lemma": ""
+  },
+  "trump": {
+   "phone": "trʌmp",
+   "senses": [
+    "n. 特朗普（美国总统姓氏；此处指 Donald Trump）"
+   ],
+   "lemma": ""
+  },
+  "raised": {
+   "phone": "reɪzd",
+   "senses": [
+    "v. 提高，上调（raise 的过去式；raised tariffs on… 对……提高关税）"
+   ],
+   "lemma": ""
+  },
+  "tariffs": {
+   "phone": "ˈtærɪfs",
+   "senses": [
+    "n. 关税（复数；对进口商品征收的税）"
+   ],
+   "lemma": ""
+  },
+  "on": {
+   "phone": "ɒn",
+   "senses": [
+    "prep. 对，针对（on cars 对汽车）；在（某一天，on Thursday 在周四）"
+   ],
+   "lemma": ""
+  },
+  "cars": {
+   "phone": "kɑːz",
+   "senses": [
+    "n. 汽车（car 的复数）"
+   ],
+   "lemma": ""
+  },
+  "imported": {
+   "phone": "ɪmˈpɔːtɪd",
+   "senses": [
+    "adj. 进口的（import 的过去分词作后置定语修饰 cars；imported from Canada 从加拿大进口的）"
+   ],
+   "lemma": ""
+  },
+  "from": {
+   "phone": "frɒm; frəm",
+   "senses": [
+    "prep. 从，来自（imported from Canada 从加拿大进口；from 25% 从 25% 起）"
+   ],
+   "lemma": ""
+  },
+  "canada": {
+   "phone": "ˈkænədə",
+   "senses": [
+    "n. 加拿大（北美洲国家，美国的重要贸易伙伴）"
+   ],
+   "lemma": ""
+  },
+  "thursday": {
+   "phone": "ˈθɜːzdeɪ",
+   "senses": [
+    "n. 星期四（此处指 2026 年 12 月 31 日）"
+   ],
+   "lemma": ""
+  },
+  "in": {
+   "phone": "ɪn",
+   "senses": [
+    "prep. 在……中；在……（时间/地点/方面；in August 在 8 月，in Florida 在佛罗里达州）"
+   ],
+   "lemma": ""
+  },
+  "the": {
+   "phone": "ðə; ði",
+   "senses": [
+    "art. 这，那（定冠词，特指双方已知的人或事物）"
+   ],
+   "lemma": ""
+  },
+  "latest": {
+   "phone": "ˈleɪtɪst",
+   "senses": [
+    "adj. 最新的，最近的（the latest round 最新一轮）"
+   ],
+   "lemma": ""
+  },
+  "round": {
+   "phone": "raʊnd",
+   "senses": [
+    "n. 轮，回合（in the latest round of a trade war 在最新一轮贸易战中；注意不是形容词「圆的」）"
+   ],
+   "lemma": ""
+  },
+  "of": {
+   "phone": "ɒv; əv",
+   "senses": [
+    "prep. ……的（表示所属、限定或同位关系）"
+   ],
+   "lemma": ""
+  },
+  "a": {
+   "phone": "ə; eɪ",
+   "senses": [
+    "art. 一（个）"
+   ],
+   "lemma": ""
+  },
+  "trade": {
+   "phone": "treɪd",
+   "senses": [
+    "n. 贸易（trade war 贸易战；trade talks 贸易谈判）"
+   ],
+   "lemma": ""
+  },
+  "war": {
+   "phone": "wɔː(r)",
+   "senses": [
+    "n. 战争（trade war 贸易战）"
+   ],
+   "lemma": ""
+  },
+  "white": {
+   "phone": "waɪt",
+   "senses": [
+    "adj. 白的（White House 白宫，美国总统官邸及政府所在地）"
+   ],
+   "lemma": ""
+  },
+  "house": {
+   "phone": "haʊs",
+   "senses": [
+    "n. 房子；议院（the White House 白宫，此处指美国政府）"
+   ],
+   "lemma": ""
+  },
+  "has": {
+   "phone": "hæz; həz",
+   "senses": [
+    "aux. 已经（助动词，与过去分词构成现在完成时 has launched）"
+   ],
+   "lemma": ""
+  },
+  "launched": {
+   "phone": "lɔːntʃt",
+   "senses": [
+    "v. 发动，发起（launch 的过去分词；launched a trade war 发动贸易战）"
+   ],
+   "lemma": ""
+  },
+  "against": {
+   "phone": "əˈɡenst",
+   "senses": [
+    "prep. 针对，反对（launched against… 对……发动）"
+   ],
+   "lemma": ""
+  },
+  "close": {
+   "phone": "kləʊs",
+   "senses": [
+    "adj. 亲近的，关系密切的（a close neighbor 关系密切的邻国）"
+   ],
+   "lemma": ""
+  },
+  "neighbor": {
+   "phone": "ˈneɪbə(r)",
+   "senses": [
+    "n. 邻国，邻居（此处指加拿大）"
+   ],
+   "lemma": ""
+  },
+  "and": {
+   "phone": "ænd; ənd",
+   "senses": [
+    "conj. 和，并且（并列连词，连接两个并列成分）"
+   ],
+   "lemma": ""
+  },
+  "one": {
+   "phone": "wʌn",
+   "senses": [
+    "pron. 一个（one of… ……之一）"
+   ],
+   "lemma": ""
+  },
+  "united": {
+   "phone": "juˈnaɪtɪd",
+   "senses": [
+    "adj. 联合的，统一的（the United States 美国）"
+   ],
+   "lemma": ""
+  },
+  "states'": {
+   "phone": "steɪts",
+   "senses": [
+    "n. 州；国家（States 的所有格；the United States’ 美国的，注意不是动词 state）"
+   ],
+   "lemma": ""
+  },
+  "largest": {
+   "phone": "ˈlɑːdʒɪst",
+   "senses": [
+    "adj. 最大的（large 的最高级；one of the largest… 最大的……之一）"
+   ],
+   "lemma": ""
+  },
+  "export": {
+   "phone": "ˈekspɔːt",
+   "senses": [
+    "n. 出口（export markets 出口市场）"
+   ],
+   "lemma": ""
+  },
+  "markets": {
+   "phone": "ˈmɑːkɪts",
+   "senses": [
+    "n. 市场（market 的复数；export markets 出口市场）"
+   ],
+   "lemma": ""
+  },
+  "duties": {
+   "phone": "ˈdjuːtiz",
+   "senses": [
+    "n. 关税（duty 的复数；此处指对进口汽车及零部件征收的关税，不是「职责」）"
+   ],
+   "lemma": ""
+  },
+  "passenger": {
+   "phone": "ˈpæsɪndʒə(r)",
+   "senses": [
+    "adj. 载客的；n. 乘客（passenger cars 乘用车、载客汽车）"
+   ],
+   "lemma": ""
+  },
+  "car": {
+   "phone": "kɑː(r)",
+   "senses": [
+    "n. 汽车（car parts 汽车零部件）"
+   ],
+   "lemma": ""
+  },
+  "parts": {
+   "phone": "pɑːts",
+   "senses": [
+    "n. 零件，部件（part 的复数；car parts 汽车零部件）"
+   ],
+   "lemma": ""
+  },
+  "will": {
+   "phone": "wɪl",
+   "senses": [
+    "modal v. 将，将会（表示将来）"
+   ],
+   "lemma": ""
+  },
+  "increase": {
+   "phone": "ɪnˈkriːs",
+   "senses": [
+    "v. 增加，提高（increase to… from… 从……提高到……）"
+   ],
+   "lemma": ""
+  },
+  "to": {
+   "phone": "tuː; tə",
+   "senses": [
+    "prep. 到，达到（to 35% 提高到 35%）；不定式符号（to raise 提高）"
+   ],
+   "lemma": ""
+  },
+  "said": {
+   "phone": "sed",
+   "senses": [
+    "v. 说，表示（say 的过去式；the White House said 白宫表示）"
+   ],
+   "lemma": ""
+  },
+  "fact": {
+   "phone": "fækt",
+   "senses": [
+    "n. 事实（fact sheet 情况说明书，事实清单）"
+   ],
+   "lemma": ""
+  },
+  "sheet": {
+   "phone": "ʃiːt",
+   "senses": [
+    "n. 一张（纸）；表单（fact sheet 情况说明书）"
+   ],
+   "lemma": ""
+  },
+  "august": {
+   "phone": "ˈɔːɡəst",
+   "senses": [
+    "n. 八月（August；此处指 2026 年 8 月）"
+   ],
+   "lemma": ""
+  },
+  "had": {
+   "phone": "hæd; həd",
+   "senses": [
+    "aux. 已经（助动词，与过去分词构成过去完成时 had threatened）"
+   ],
+   "lemma": ""
+  },
+  "threatened": {
+   "phone": "ˈθretnd",
+   "senses": [
+    "v. 威胁，扬言（threaten 的过去分词；had threatened to do sth 曾威胁要做某事）"
+   ],
+   "lemma": ""
+  },
+  "raise": {
+   "phone": "reɪz",
+   "senses": [
+    "v. 提高，上调（raise the duty to 50% 把关税提高到 50%）"
+   ],
+   "lemma": ""
+  },
+  "duty": {
+   "phone": "ˈdjuːti",
+   "senses": [
+    "n. 关税（此处指对加拿大汽车征收的进口税；注意不是「职责」）"
+   ],
+   "lemma": ""
+  },
+  "by": {
+   "phone": "baɪ",
+   "senses": [
+    "prep. 到……为止（by Jan. 1 到 1 月 1 日为止）；由，被（hosted by Trump 由特朗普主办）"
+   ],
+   "lemma": ""
+  },
+  "jan": {
+   "phone": "dʒæn",
+   "senses": [
+    "abbr. 一月（January 的缩写；Jan. 1 1 月 1 日）"
+   ],
+   "lemma": ""
+  },
+  "unless": {
+   "phone": "ənˈles",
+   "senses": [
+    "conj. 除非，如果不（引导条件状语从句）"
+   ],
+   "lemma": ""
+  },
+  "two": {
+   "phone": "tuː",
+   "senses": [
+    "num. 两，两个（the two countries 这两个国家）"
+   ],
+   "lemma": ""
+  },
+  "countries": {
+   "phone": "ˈkʌntriz",
+   "senses": [
+    "n. 国家（country 的复数；此处指美国和加拿大）"
+   ],
+   "lemma": ""
+  },
+  "could": {
+   "phone": "kʊd; kəd",
+   "senses": [
+    "modal v. 能够，可以（can 的过去式，此处表示过去的能力/可能性）"
+   ],
+   "lemma": ""
+  },
+  "negotiate": {
+   "phone": "nɪˈɡəʊʃieɪt",
+   "senses": [
+    "v. 谈判，协商（negotiate a trade agreement 谈判达成贸易协定）"
+   ],
+   "lemma": ""
+  },
+  "broader": {
+   "phone": "ˈbrɔːdə(r)",
+   "senses": [
+    "adj. 更广泛的，更大范围的（broad 的比较级）"
+   ],
+   "lemma": ""
+  },
+  "agreement": {
+   "phone": "əˈɡriːmənt",
+   "senses": [
+    "n. 协议，协定（a broader trade agreement 更广泛的贸易协定）"
+   ],
+   "lemma": ""
+  },
+  "yet": {
+   "phone": "jet",
+   "senses": [
+    "conj. 然而，但是（位于句首的转折连词，相当于 but）"
+   ],
+   "lemma": ""
+  },
+  "little": {
+   "phone": "ˈlɪtl",
+   "senses": [
+    "det. 几乎没有，很少（little progress 几乎没有进展；修饰不可数名词）"
+   ],
+   "lemma": ""
+  },
+  "progress": {
+   "phone": "ˈprəʊɡres",
+   "senses": [
+    "n. 进展，进步（不可数名词；little progress 几乎没有进展）"
+   ],
+   "lemma": ""
+  },
+  "was": {
+   "phone": "wɒz; wəz",
+   "senses": [
+    "v. 是（be 的过去式第三人称单数；was made 被取得，构成被动语态）"
+   ],
+   "lemma": ""
+  },
+  "made": {
+   "phone": "meɪd",
+   "senses": [
+    "v. 取得，做出（make 的过去分词；progress was made 取得了进展）"
+   ],
+   "lemma": ""
+  },
+  "talks": {
+   "phone": "tɔːks",
+   "senses": [
+    "n. 会谈，谈判（复数；trade talks 贸易谈判）"
+   ],
+   "lemma": ""
+  },
+  "december": {
+   "phone": "dɪˈsembə(r)",
+   "senses": [
+    "n. 十二月"
+   ],
+   "lemma": ""
+  },
+  "at": {
+   "phone": "æt; ət",
+   "senses": [
+    "prep. 在（某地/某场合；at a summit 在峰会上）"
+   ],
+   "lemma": ""
+  },
+  "group": {
+   "phone": "ɡruːp",
+   "senses": [
+    "n. 集团，组织（Group of 20 二十国集团，即 G20）"
+   ],
+   "lemma": ""
+  },
+  "summit": {
+   "phone": "ˈsʌmɪt",
+   "senses": [
+    "n. 峰会，首脑会议（a Group of 20 summit 二十国集团峰会）"
+   ],
+   "lemma": ""
+  },
+  "hosted": {
+   "phone": "ˈhəʊstɪd",
+   "senses": [
+    "v. 主办，主持（host 的过去分词；hosted by Trump 由特朗普主办，过去分词短语作后置定语）"
+   ],
+   "lemma": ""
+  },
+  "his": {
+   "phone": "hɪz",
+   "senses": [
+    "det. 他的"
+   ],
+   "lemma": ""
+  },
+  "doral": {
+   "phone": "dəˈræl",
+   "senses": [
+    "n. 多拉尔（美国佛罗里达州地名；Doral golf resort 多拉尔高尔夫度假村，特朗普名下产业）"
+   ],
+   "lemma": ""
+  },
+  "golf": {
+   "phone": "ɡɒlf",
+   "senses": [
+    "n. 高尔夫球（golf resort 高尔夫度假村）"
+   ],
+   "lemma": ""
+  },
+  "resort": {
+   "phone": "rɪˈzɔːt",
+   "senses": [
+    "n. 度假胜地，度假村（golf resort 高尔夫度假村）"
+   ],
+   "lemma": ""
+  },
+  "florida": {
+   "phone": "ˈflɒrɪdə",
+   "senses": [
+    "n. 佛罗里达州（美国东南部州，Doral 位于该州）"
+   ],
+   "lemma": ""
+  }
+ },
+ "sentences": [
+  {
+   "en": "President Donald Trump raised tariffs on cars imported from Canada on Thursday, in the latest round of a trade war the White House has launched against a close neighbor and one of the United States’ largest export markets.",
+   "zh": "美国总统唐纳德·特朗普周四提高了从加拿大进口的汽车关税，这是白宫对这位关系密切的邻国、也是美国最大出口市场之一发动的贸易战的最新一轮。",
+   "grammar": "<b>主干</b>：President Donald Trump（主语）+ raised（谓语，及物动词）+ tariffs（宾语）。on cars 是介词短语说明对什么商品加税，imported from Canada 是过去分词短语作后置定语修饰 cars（从加拿大进口的汽车）。<br><b>状语</b>：on Thursday 是时间状语；in the latest round of a trade war 是范围/背景状语，其中 of a trade war 修饰 round。<br><b>定语从句</b>：the White House has launched against a close neighbor and one of the United States’ largest export markets 是省略了关系代词 that/which 的定语从句，修饰 a trade war：the White House 是从句主语，has launched 是从句谓语（现在完成时），against... 是状语，and 连接两个并列的介词宾语 a close neighbor 与 one of...。<br><b>难点</b>：tariffs on cars 对汽车征收关税；the United States’ 是复数名词所有格「美国的」；one of the + 最高级 + 复数名词 表示「最……的……之一」。<br><b>时态</b>：raised 用一般过去时，报道周四宣布的动作；has launched 用现在完成时，强调贸易战从过去持续至今。",
+   "parse": [
+    {
+     "t": "President Donald Trump ",
+     "r": "s",
+     "g": 0,
+     "lbl": "主语"
+    },
+    {
+     "t": "raised ",
+     "r": "v",
+     "g": 1,
+     "lbl": "谓语"
+    },
+    {
+     "t": "tariffs ",
+     "r": "o",
+     "g": 2,
+     "lbl": "宾语"
+    },
+    {
+     "t": "on cars ",
+     "r": "m",
+     "g": 3,
+     "lbl": "后置定语（修饰 tariffs，说明对什么商品加税）"
+    },
+    {
+     "t": "imported from Canada ",
+     "r": "m",
+     "g": 4,
+     "lbl": "过去分词后置定语（修饰 cars）"
+    },
+    {
+     "t": "on Thursday, ",
+     "r": "m",
+     "g": 5,
+     "lbl": "时间状语"
+    },
+    {
+     "t": "in the latest round ",
+     "r": "m",
+     "g": 6,
+     "lbl": "范围状语（在最新一轮……中）"
+    },
+    {
+     "t": "of a trade war ",
+     "r": "m",
+     "g": 7,
+     "lbl": "后置定语（修饰 round）"
+    },
+    {
+     "t": "the White House ",
+     "r": "cs",
+     "g": 8,
+     "lbl": "定语从句主语（省略了 that/which，修饰 a trade war）"
+    },
+    {
+     "t": "has launched ",
+     "r": "cv",
+     "g": 9,
+     "lbl": "定语从句谓语（现在完成时）"
+    },
+    {
+     "t": "against a close neighbor ",
+     "r": "m",
+     "g": 10,
+     "lbl": "状语（针对一个关系密切的邻国）"
+    },
+    {
+     "t": "and ",
+     "r": "cc",
+     "g": 11,
+     "lbl": "并列连词（连接两个介词宾语）"
+    },
+    {
+     "t": "one of the United States’ largest export markets.",
+     "r": "m",
+     "g": 12,
+     "lbl": "介词宾语（并列宾语之二）"
+    }
+   ],
+   "audio": {
+    "us": "audio/2027-01-01/351a10573352.mp3"
+   }
+  },
+  {
+   "en": "Duties on passenger cars and car parts from Canada will increase to 35% from 25%, the White House said in a fact sheet.",
+   "zh": "白宫在一份情况说明书中表示，对加拿大乘用车和汽车零部件征收的关税将从 25% 提高到 35%。",
+   "grammar": "<b>主干</b>：Duties（主语）+ will increase（谓语，一般将来时）+ to 35%（结果状语）+ from 25%（来源状语）。on passenger cars and car parts from Canada 是介词短语作后置定语修饰 Duties，and 连接 passenger cars 与 car parts 两个并列成分；from Canada 修饰 cars and car parts。<br><b>转述结构</b>：the White House said in a fact sheet 是主句（主语 the White House + 谓语 said + 状语 in a fact sheet），前面整句是 said 的宾语（宾语从句，省略了 that）。<br><b>难点</b>：duties 此处意为「关税」，不是「职责」；passenger cars 指乘用车（载客汽车）；fact sheet 指情况说明书、事实清单。",
+   "parse": [
+    {
+     "t": "Duties ",
+     "r": "s",
+     "g": 0,
+     "lbl": "主语"
+    },
+    {
+     "t": "on passenger cars ",
+     "r": "m",
+     "g": 1,
+     "lbl": "后置定语（修饰 Duties，说明对什么征税）"
+    },
+    {
+     "t": "and ",
+     "r": "cc",
+     "g": 2,
+     "lbl": "并列连词"
+    },
+    {
+     "t": "car parts ",
+     "r": "m",
+     "g": 3,
+     "lbl": "后置定语（并列宾语之二）"
+    },
+    {
+     "t": "from Canada ",
+     "r": "m",
+     "g": 4,
+     "lbl": "后置定语（修饰 cars 和 parts）"
+    },
+    {
+     "t": "will increase ",
+     "r": "v",
+     "g": 5,
+     "lbl": "谓语（一般将来时）"
+    },
+    {
+     "t": "to 35% ",
+     "r": "m",
+     "g": 6,
+     "lbl": "结果状语（提高到 35%）"
+    },
+    {
+     "t": "from 25%, ",
+     "r": "m",
+     "g": 7,
+     "lbl": "来源状语（从 25% 起）"
+    },
+    {
+     "t": "the White House ",
+     "r": "s",
+     "g": 8,
+     "lbl": "主语（转述分句的主语）"
+    },
+    {
+     "t": "said ",
+     "r": "v",
+     "g": 9,
+     "lbl": "谓语（转述分句的谓语）"
+    },
+    {
+     "t": "in a fact sheet.",
+     "r": "m",
+     "g": 10,
+     "lbl": "状语（方式/出处：在情况说明书中）"
+    }
+   ],
+   "audio": {
+    "us": "audio/2027-01-01/3cffa3064591.mp3"
+   }
+  },
+  {
+   "en": "Trump in August had threatened to raise the duty to 50% by Jan. 1 unless the two countries could negotiate a broader trade agreement.",
+   "zh": "特朗普曾在 8 月威胁说，除非两国能谈成一项更广泛的贸易协定，否则将在 1 月 1 日前把关税提高到 50%。",
+   "grammar": "<b>主干</b>：Trump（主语）+ had threatened（谓语，过去完成时）+ to raise the duty to 50%（不定式短语作宾语），by Jan. 1 是时间状语（到 1 月 1 日为止）；in August 是时间状语。<br><b>条件状语从句</b>：unless 引导条件状语从句，意为「除非」，从句主干：the two countries（从主）+ could negotiate（从谓，情态动词 + 动词原形）+ a broader trade agreement（从宾）。<br><b>时态</b>：had threatened 用过去完成时，表示在周四宣布加税之前（8 月）就已经发出的威胁，即「过去的过去」；could negotiate 表示当时可能达成的谈判能力。<br><b>难点</b>：raise the duty to 50% 把关税提高到 50%；duty 此处同样是「关税」。",
+   "parse": [
+    {
+     "t": "Trump ",
+     "r": "s",
+     "g": 0,
+     "lbl": "主语"
+    },
+    {
+     "t": "in August ",
+     "r": "m",
+     "g": 1,
+     "lbl": "时间状语"
+    },
+    {
+     "t": "had threatened ",
+     "r": "v",
+     "g": 2,
+     "lbl": "谓语（过去完成时）"
+    },
+    {
+     "t": "to raise ",
+     "r": "o",
+     "g": 3,
+     "lbl": "宾语（不定式短语）"
+    },
+    {
+     "t": "the duty ",
+     "r": "o",
+     "g": 3
+    },
+    {
+     "t": "to 50% ",
+     "r": "m",
+     "g": 4,
+     "lbl": "结果状语（提高到 50%）"
+    },
+    {
+     "t": "by Jan. 1 ",
+     "r": "m",
+     "g": 5,
+     "lbl": "时间状语（到 1 月 1 日为止）"
+    },
+    {
+     "t": "unless ",
+     "r": "c",
+     "g": 6,
+     "lbl": "条件状语从句引导词（除非）"
+    },
+    {
+     "t": "the two countries ",
+     "r": "cs",
+     "g": 7,
+     "lbl": "从主"
+    },
+    {
+     "t": "could negotiate ",
+     "r": "cv",
+     "g": 8,
+     "lbl": "从谓"
+    },
+    {
+     "t": "a broader trade agreement.",
+     "r": "co",
+     "g": 9,
+     "lbl": "从宾"
+    }
+   ],
+   "audio": {
+    "us": "audio/2027-01-01/f04c20f67fd8.mp3"
+   }
+  },
+  {
+   "en": "Yet little progress was made in trade talks in December at a Group of 20 summit hosted by Trump at his Doral golf resort in Florida.",
+   "zh": "然而，12 月在特朗普于其佛罗里达州多拉尔高尔夫度假村主办的二十国集团峰会上举行的贸易谈判几乎没有取得进展。",
+   "grammar": "<b>主干</b>：little progress（主语，little 表示「几乎没有」）+ was made（谓语，一般过去时被动语态，make progress 变被动时 progress 作主语）+ in trade talks（方面/范围状语）。<br><b>状语</b>：in December 是时间状语；at a Group of 20 summit 是地点/场合状语；hosted by Trump 是过去分词短语作后置定语修饰 summit（由特朗普主办的）；at his Doral golf resort 和 in Florida 是地点状语，说明峰会举办地。<br><b>连接</b>：Yet 位于句首，是转折连词，相当于 but，表示「然而」；little 修饰不可数名词 progress，表示否定意义「几乎没有进展」。<br><b>难点</b>：Group of 20 = 二十国集团（G20）；Doral 是佛罗里达州地名，特朗普名下高尔夫度假村所在地。",
+   "parse": [
+    {
+     "t": "Yet ",
+     "r": "cc",
+     "g": 0,
+     "lbl": "转折连词（然而）"
+    },
+    {
+     "t": "little progress ",
+     "r": "s",
+     "g": 1,
+     "lbl": "主语"
+    },
+    {
+     "t": "was made ",
+     "r": "v",
+     "g": 2,
+     "lbl": "谓语（被动语态）"
+    },
+    {
+     "t": "in trade talks ",
+     "r": "m",
+     "g": 3,
+     "lbl": "方面/范围状语（在贸易谈判方面）"
+    },
+    {
+     "t": "in December ",
+     "r": "m",
+     "g": 4,
+     "lbl": "时间状语"
+    },
+    {
+     "t": "at a Group of 20 summit ",
+     "r": "m",
+     "g": 5,
+     "lbl": "地点/场合状语（在二十国集团峰会上）"
+    },
+    {
+     "t": "hosted by Trump ",
+     "r": "m",
+     "g": 6,
+     "lbl": "过去分词后置定语（修饰 summit）"
+    },
+    {
+     "t": "at his Doral golf resort ",
+     "r": "m",
+     "g": 7,
+     "lbl": "地点状语（说明峰会举办地）"
+    },
+    {
+     "t": "in Florida.",
+     "r": "m",
+     "g": 8,
+     "lbl": "地点状语"
+    }
+   ],
+   "audio": {
+    "us": "audio/2027-01-01/10e774cacef8.mp3"
+   }
+  }
+ ]
+}
